@@ -2612,7 +2612,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.9952,
             "F1a~~F2": 0.6882,
-            "F1b~~F2": 0.8107
+            "F2~~F1b": 0.8107
           }
         },
         "Group_0": {
@@ -2624,7 +2624,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.6673,
             "F1a~~F2": 0.661,
-            "F1b~~F2": 0.6207
+            "F2~~F1b": 0.6207
           }
         }
       },
@@ -3300,12 +3300,12 @@
             "total_criteria": 4
           }
         },
-        "last_run_utc": "2026-11-28T10:33:46.478412+00:00"
+        "last_run_utc": "2026-11-29T10:34:21.080593+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-11-28T10:33:46.478820+00:00",
+        "last_run_utc": "2026-11-29T10:34:21.081004+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -5198,7 +5198,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.985,
             "F1a~~F2": 0.6286,
-            "F1b~~F2": 0.6818
+            "F2~~F1b": 0.6818
           }
         },
         "Group_0": {
@@ -5210,7 +5210,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.8087,
             "F1a~~F2": 0.7202,
-            "F1b~~F2": 0.5866
+            "F2~~F1b": 0.5866
           }
         }
       },
@@ -5843,12 +5843,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-11-28T10:35:20.080861+00:00"
+        "last_run_utc": "2026-11-29T10:36:20.979643+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-11-28T10:35:20.081192+00:00",
+        "last_run_utc": "2026-11-29T10:36:20.979958+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -7763,7 +7763,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.9533,
             "F1a~~F2": 0.5694,
-            "F1b~~F2": 0.6275
+            "F2~~F1b": 0.6275
           }
         },
         "Group_0": {
@@ -7775,7 +7775,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.8218,
             "F1a~~F2": 0.7029,
-            "F1b~~F2": 0.6707
+            "F2~~F1b": 0.6707
           }
         }
       },
@@ -8408,12 +8408,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-11-28T10:36:58.804851+00:00"
+        "last_run_utc": "2026-11-29T10:38:26.576751+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-11-28T10:36:58.805179+00:00",
+        "last_run_utc": "2026-11-29T10:38:26.577064+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -10328,7 +10328,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.918,
             "F1a~~F2": 0.7034,
-            "F1b~~F2": 0.7122
+            "F2~~F1b": 0.7122
           }
         },
         "Group_0": {
@@ -10340,7 +10340,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.8879,
             "F1a~~F2": 0.7769,
-            "F1b~~F2": 0.7745
+            "F2~~F1b": 0.7745
           }
         }
       },
@@ -10973,12 +10973,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-11-28T10:38:42.107312+00:00"
+        "last_run_utc": "2026-11-29T10:40:37.697469+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-11-28T10:38:42.107616+00:00",
+        "last_run_utc": "2026-11-29T10:40:37.697773+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -12893,7 +12893,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.9209,
             "F1a~~F2": 0.7024,
-            "F1b~~F2": 0.7155
+            "F2~~F1b": 0.7155
           }
         },
         "Group_0": {
@@ -12905,7 +12905,7 @@
           "latent_correlations": {
             "F1a~~F1b": 0.8878,
             "F1a~~F2": 0.776,
-            "F1b~~F2": 0.7779
+            "F2~~F1b": 0.7779
           }
         }
       },
@@ -13538,12 +13538,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-11-28T10:40:25.168696+00:00"
+        "last_run_utc": "2026-11-29T10:42:48.460716+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-11-28T10:40:25.169041+00:00",
+        "last_run_utc": "2026-11-29T10:42:48.461019+00:00",
         "all_passing": null
       },
       "factor_analysis": {
