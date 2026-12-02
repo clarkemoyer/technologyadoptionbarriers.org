@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T10:55:55.796362+00:00",
-  "last_updated": "2026-12-01T10:55:55.796364+00:00",
+  "updatedAt": "2026-12-02T10:52:08.865646+00:00",
+  "last_updated": "2026-12-02T10:52:08.865648+00:00",
   "study": {
     "id": "69c17630acada6abeead2da5",
     "name": "Technology Adoption Barriers Survey (2026)",
@@ -100,7 +100,7 @@
   },
   "autoApproveRunway": {
     "thresholdDays": 21,
-    "computedAt": "2026-12-01T10:55:55.796265+00:00",
+    "computedAt": "2026-12-02T10:52:08.865545+00:00",
     "totalAwaitingReview": 2,
     "evaluatedCount": 2,
     "skippedMissingCompletedAt": 0,
@@ -124,21 +124,27 @@
         "risk": "elevated",
         "minDaysRemaining": 2.0,
         "maxDaysRemainingExclusive": 5.0,
-        "count": 2
+        "count": 0
       },
       {
         "label": "HIGH RISK",
         "risk": "high",
         "minDaysRemaining": null,
         "maxDaysRemainingExclusive": 2.0,
-        "count": 0
+        "count": 2
       }
     ],
-    "highRiskCount": 0,
-    "highRiskByDisposition": {}
+    "highRiskCount": 2,
+    "highRiskByDisposition": {
+      "FLAG-SINGLE-IRI": 1,
+      "FLAG-PARTIAL-STRAIGHTLINING": 1
+    }
   },
-  "highRiskCount": 0,
-  "highRiskByDisposition": {},
+  "highRiskCount": 2,
+  "highRiskByDisposition": {
+    "FLAG-SINGLE-IRI": 1,
+    "FLAG-PARTIAL-STRAIGHTLINING": 1
+  },
   "studyId": "69c17630acada6abeead2da5",
   "studyName": "Technology Adoption Barriers Survey (2026)"
 }
