@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-08-18T09:10:27.423Z",
-    "sessions": 111639,
-    "impressions": 42752,
-    "clicks": 320,
-    "averagePosition": 8.6
-  },
-  {
     "date": "2026-08-19T09:11:58.171Z",
     "sessions": 111072,
     "impressions": 41836,
@@ -726,5 +719,12 @@
     "impressions": 27359,
     "clicks": 866,
     "averagePosition": 7.5
+  },
+  {
+    "date": "2026-12-04T09:07:14.070Z",
+    "sessions": 122738,
+    "impressions": 27958,
+    "clicks": 872,
+    "averagePosition": 7.6
   }
 ]

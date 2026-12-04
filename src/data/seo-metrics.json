@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-03T09:09:04.975Z",
-  "dashboardSyncedAt": "2026-12-03T09:09:04.975Z",
+  "generatedAt": "2026-12-04T09:07:14.070Z",
+  "dashboardSyncedAt": "2026-12-04T09:07:14.070Z",
   "dateRange": {
-    "startDate": "2026-11-05",
-    "endDate": "2026-12-03"
+    "startDate": "2026-11-06",
+    "endDate": "2026-12-04"
   },
   "overview": {
-    "organicSessions": 120935,
-    "organicSessionsChange": -337,
-    "totalImpressions": 27359,
-    "totalImpressionsChange": 637,
-    "totalClicks": 866,
+    "organicSessions": 122738,
+    "organicSessionsChange": 1803,
+    "totalImpressions": 27958,
+    "totalImpressionsChange": 599,
+    "totalClicks": 872,
     "totalClicksChange": 6,
-    "averageCTR": 3.17,
+    "averageCTR": 3.12,
     "averageCTRUnit": "percent",
     "averageCTRChange": -0.05,
     "averageCTRChangeUnit": "percentagePoints",
-    "averagePosition": 7.5,
+    "averagePosition": 7.6,
     "averagePositionChange": 0.1,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
@@ -27,31 +27,31 @@
   },
   "topKeywords": [
     {
-      "keyword": "toe framework",
-      "position": 5.3,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 19,
-      "impressions": 1247,
-      "ctr": 1.5
-    },
-    {
       "keyword": "toe framework tornatzky and fleischer 1990",
       "position": 2.1,
       "previousPosition": null,
       "volume": 0,
+      "clicks": 20,
+      "impressions": 44,
+      "ctr": 45.5
+    },
+    {
+      "keyword": "toe framework",
+      "position": 5.2,
+      "previousPosition": null,
+      "volume": 0,
       "clicks": 19,
-      "impressions": 43,
-      "ctr": 44.2
+      "impressions": 1254,
+      "ctr": 1.5
     },
     {
       "keyword": "tornatzky and fleischer (1990)",
-      "position": 4,
+      "position": 4.1,
       "previousPosition": null,
       "volume": 0,
       "clicks": 9,
-      "impressions": 64,
-      "ctr": 14.1
+      "impressions": 68,
+      "ctr": 13.2
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
@@ -59,17 +59,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 8,
-      "impressions": 78,
-      "ctr": 10.3
-    },
-    {
-      "keyword": "tornatzky & fleischer, 1990",
-      "position": 3.6,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 7,
-      "impressions": 34,
-      "ctr": 20.6
+      "impressions": 77,
+      "ctr": 10.4
     },
     {
       "keyword": "tam3",
@@ -77,21 +68,21 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 343,
+      "impressions": 345,
       "ctr": 1.7
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990)",
-      "position": 2.2,
+      "position": 2.1,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 34,
-      "ctr": 17.6
+      "impressions": 35,
+      "ctr": 17.1
     },
     {
       "keyword": "tornatzky & fleischer (1990)",
-      "position": 2.9,
+      "position": 3,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
@@ -108,13 +99,22 @@
       "ctr": 50
     },
     {
-      "keyword": "tam2",
-      "position": 5.6,
+      "keyword": "tornatzky & fleischer, 1990",
+      "position": 3.6,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 5,
-      "impressions": 256,
-      "ctr": 2
+      "clicks": 6,
+      "impressions": 35,
+      "ctr": 17.1
+    },
+    {
+      "keyword": "tornatzky and fleischer 1990 toe framework",
+      "position": 2.6,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 6,
+      "impressions": 17,
+      "ctr": 35.3
     }
   ],
   "topPages": [
