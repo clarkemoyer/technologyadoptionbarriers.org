@@ -153,14 +153,36 @@ function tryAgentTaskList(): AgentTask[] | null {
 }
 
 /**
- * Fall back to the GitHub Issues API to list open issues assigned to
- * `copilot` (the Copilot coding agent's login).
+ * Assignee logins the Copilot coding agent has used. The Issues API rejects
+ * `assignee=copilot` and `assignee=Copilot` with HTTP 422; the bot account
+ * `copilot-swe-agent[bot]` is the one that works today.
+ */
+export const COPILOT_ASSIGNEE_LOGINS = ['copilot-swe-agent[bot]', 'copilot-swe-agent']
+
+/**
+ * Fall back to the GitHub Issues API to list open issues assigned to the
+ * Copilot coding agent. Tries each known login and merges the results, so a
+ * rejected login (422) no longer crashes the monitor.
  */
 function listViaIssuesApi(): AgentTask[] {
   console.log('  (gh agent-task not available - using Issues API fallback)')
-  const raw = ghJsonArray<any>(
-    `api "repos/${REPO}/issues?assignee=copilot&state=open&per_page=100" --paginate`
-  )
+  const byNumber = new Map<number, any>()
+  let anySucceeded = false
+  for (const login of COPILOT_ASSIGNEE_LOGINS) {
+    try {
+      const items = ghJsonArray<any>(
+        `api "repos/${REPO}/issues?assignee=${encodeURIComponent(login)}&state=open&per_page=100" --paginate`
+      )
+      anySucceeded = true
+      for (const item of items) byNumber.set(item.number, item)
+    } catch (err) {
+      console.warn(`  ⚠ assignee "${login}" lookup failed: ${(err as Error).message.trim()}`)
+    }
+  }
+  if (!anySucceeded) {
+    throw new Error('Could not list Copilot-assigned issues with any known assignee login')
+  }
+  const raw = [...byNumber.values()]
   return raw
     .filter((issue: any) => !issue.pull_request)
     .map((issue: any) => ({
@@ -311,9 +333,13 @@ function retriggerTask(task: AgentTask): void {
   const tmpFile = join(tmpdir(), `agent-task-retrigger-${task.number}-${Date.now()}.md`)
   try {
     // Remove copilot assignee
-    gh(`api repos/${REPO}/issues/${task.number}/assignees -X DELETE -f "assignees[]=copilot"`)
+    gh(
+      `api repos/${REPO}/issues/${task.number}/assignees -X DELETE -f "assignees[]=${COPILOT_ASSIGNEE_LOGINS[0]}"`
+    )
     // Re-add copilot assignee to trigger a new agent session
-    gh(`api repos/${REPO}/issues/${task.number}/assignees -X POST -f "assignees[]=copilot"`)
+    gh(
+      `api repos/${REPO}/issues/${task.number}/assignees -X POST -f "assignees[]=${COPILOT_ASSIGNEE_LOGINS[0]}"`
+    )
     // Add a comment so the history is clear - write body to temp file to avoid shell escaping issues
     const body =
       `**Agent Task Monitor:** This task was automatically re-triggered because ` +

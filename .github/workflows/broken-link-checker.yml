@@ -151,10 +151,20 @@ jobs:
           ---
           **Workflow:** [View run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
 
-          gh issue create \
+          NEW_URL=$(gh issue create \
             --title "Broken links detected - $(date -u +%Y-%m-%d)" \
             --body "$BODY" \
-            --label "bug"
+            --label "bug")
+          NEW_NUM="${NEW_URL##*/}"
+
+          # Close earlier weekly reports: this run re-checks every link, so
+          # older reports are superseded and only the latest stays open.
+          OLD=$(gh issue list --state open --search '"Broken links detected" in:title' \
+            --limit 100 --json number,title \
+            --jq ".[] | select(.title | startswith(\"Broken links detected - \")) | select(.number != ${NEW_NUM:-0}) | .number" || echo "")
+          for N in $OLD; do
+            gh issue close "$N" --comment "Superseded by #${NEW_NUM}, which re-checked every link." || true
+          done
 
       - name: Summary
         run: |
