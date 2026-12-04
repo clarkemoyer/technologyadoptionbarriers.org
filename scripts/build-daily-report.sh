@@ -1094,3 +1094,21 @@ for ISSUE_NUM in $OLD_ISSUES; do
   gh issue edit "$ISSUE_NUM" --add-label "auto-closed" --remove-label "auto-close-eligible"
   gh issue close "$ISSUE_NUM"
 done
+
+# --- Close superseded reports (including ones with critical findings) ---
+# Each report re-derives the full current state from live Prolific data, so
+# yesterday's report is superseded by today's. Without this, reports with
+# critical findings were never closed and ~80 piled up (Sep-Dec 2026).
+NEW_ISSUE_NUM="${ISSUE_URL##*/}"
+if [[ "$NEW_ISSUE_NUM" =~ ^[0-9]+$ ]]; then
+  ensure_label "superseded" "ededed" "Daily report replaced by a newer report"
+  SUPERSEDED=$(gh issue list --state open --search "\"Daily Disposition Report\" in:title" \
+    --limit 200 --json number,title \
+    --jq ".[] | select(.title | test(\"Daily Disposition Report -- \")) | select(.number < $NEW_ISSUE_NUM) | .number" || echo "")
+  for ISSUE_NUM in $SUPERSEDED; do
+    echo "Closing superseded report #$ISSUE_NUM"
+    gh issue comment "$ISSUE_NUM" --body "Superseded by #$NEW_ISSUE_NUM, which reflects the current state." || true
+    gh issue edit "$ISSUE_NUM" --add-label "superseded" || true
+    gh issue close "$ISSUE_NUM" || true
+  done
+fi
