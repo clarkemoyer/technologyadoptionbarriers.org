@@ -1354,31 +1354,31 @@
       },
       "bifactor_rm": {
         "fit": {
-          "chi2": 168.947,
+          "chi2": 168.962,
           "df": 250,
           "cfi": 1.0281,
           "tli": 1.0337,
           "rmsea": 0.0
         },
         "n_listwise": 137,
-        "ecv_general": 0.7093,
-        "ecv_r_specific": 0.1213,
-        "ecv_m_specific": 0.1694,
+        "ecv_general": 0.7094,
+        "ecv_r_specific": 0.1211,
+        "ecv_m_specific": 0.1695,
         "omega_t": 0.9136,
-        "omega_h_general": 0.8251,
-        "omega_h_r_specific": 0.0287,
+        "omega_h_general": 0.8253,
+        "omega_h_r_specific": 0.0285,
         "omega_h_m_specific": 0.0599,
         "puc": 0.4533,
         "g_loadings": [
-          0.5773, 0.5251, 0.4098, 0.4647, 0.5382, 0.4615, 0.6669, 0.6159, 0.5397, 0.5404, 0.4224,
-          0.3733, 0.5066, 0.4993, 0.4824, 0.5768, 0.4973, 0.5631, 0.5797, 0.3716, 0.3475, 0.2366,
-          0.5574, 0.5411, 0.4883
+          0.5775, 0.5253, 0.4102, 0.465, 0.5384, 0.4617, 0.6671, 0.616, 0.5399, 0.5405, 0.423,
+          0.3733, 0.5069, 0.4993, 0.4825, 0.5769, 0.4968, 0.5629, 0.5795, 0.3714, 0.3474, 0.2366,
+          0.5572, 0.5409, 0.4881
         ],
         "r_specific_loadings": [
-          0.0075, -0.0354, -0.4805, 0.0625, 0.013, -0.2486, -0.114, -0.0801, -0.1935, 0.0193,
-          -0.6633, -0.239, -0.3043, 0.0625, -0.1656, -0.208, 0.2573
+          0.0082, -0.0344, -0.4799, 0.0646, 0.0149, -0.2484, -0.1131, -0.0796, -0.1931, 0.0201,
+          -0.6628, -0.2399, -0.3037, 0.0633, -0.1652, -0.2079, 0.2563
         ],
-        "m_specific_loadings": [0.3372, 0.3069, 0.4379, 0.5623, 0.5658, 0.5656, 0.3254, 0.2346],
+        "m_specific_loadings": [0.3376, 0.3073, 0.438, 0.5622, 0.5656, 0.5658, 0.3256, 0.235],
         "note": "Reise/Rodriguez interpretation: ECV>.70 + omega_h>.80 + small omega_h_s implies general factor dominates; specific subscale scores are unreliable in isolation."
       },
       "second_order_barriers_cfa": {
@@ -2577,29 +2577,29 @@
       },
       "bifactor_barriers": {
         "fit": {
-          "chi2": 70.934,
+          "chi2": 70.983,
           "df": 117,
           "cfi": 1.0263,
-          "tli": 1.0344,
+          "tli": 1.0343,
           "rmsea": 0.0
         },
         "n_listwise": 151,
         "ecv_general": 0.6851,
         "ecv_specifics": {
-          "F1a": 0.0937,
-          "F1b": 0.0656,
-          "F2": 0.1556
+          "F1a": 0.0941,
+          "F1b": 0.0652,
+          "F2": 0.1557
         },
-        "omega_h_general": 0.8178,
+        "omega_h_general": 0.8176,
         "omega_h_specifics": {
-          "F1a": 0.0304,
+          "F1a": 0.0306,
           "F1b": 0.0157,
           "F2": 0.0247
         },
         "omega_t": 0.8885,
         "g_loadings": [
-          0.5867, 0.5452, 0.5858, 0.7021, 0.6075, 0.3164, 0.5033, 0.5757, 0.4304, 0.6026, 0.5283,
-          0.4764, 0.3503, 0.3973, 0.5232, 0.4814, 0.45, 0.3709
+          0.5867, 0.5446, 0.5858, 0.7022, 0.607, 0.3163, 0.5034, 0.5757, 0.4304, 0.6015, 0.528,
+          0.4761, 0.3504, 0.3974, 0.5246, 0.4814, 0.4493, 0.371
         ]
       },
       "multigroup_3f_smb_vs_ent": {
@@ -2610,9 +2610,9 @@
           "cfi": 1.0406,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F2": 0.6882,
-            "F1b~~F1a": 0.9952,
-            "F1b~~F2": 0.8107
+            "F1a~~F1b": 0.9952,
+            "F2~~F1a": 0.6882,
+            "F2~~F1b": 0.8107
           }
         },
         "Group_0": {
@@ -2622,9 +2622,9 @@
           "cfi": 1.029,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F2": 0.661,
-            "F1b~~F1a": 0.6673,
-            "F1b~~F2": 0.6207
+            "F1a~~F1b": 0.6673,
+            "F2~~F1a": 0.661,
+            "F2~~F1b": 0.6207
           }
         }
       },
@@ -3300,12 +3300,12 @@
             "total_criteria": 4
           }
         },
-        "last_run_utc": "2026-12-03T10:39:48.766352+00:00"
+        "last_run_utc": "2026-12-04T10:33:32.002993+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-03T10:39:48.766810+00:00",
+        "last_run_utc": "2026-12-04T10:33:32.003412+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -3854,47 +3854,47 @@
         "aic": 161.99,
         "bic": 464.43,
         "standardized_loadings": {
-          "Q10_28_Barriers_1": 0.6453,
-          "Q10_28_Barriers_2": 0.6362,
+          "Q10_28_Barriers_1": 0.6454,
+          "Q10_28_Barriers_2": 0.6361,
           "Q10_28_Barriers_3": 0.6642,
           "Q10_28_Barriers_4": 0.753,
           "Q10_28_Barriers_5": 0.6738,
           "Q10_28_Barriers_6": 0.473,
           "Q10_28_Barriers_7": 0.5885,
           "Q10_28_Barriers_8": 0.6289,
-          "Q10_28_Barriers_9": 0.5773,
+          "Q10_28_Barriers_9": 0.5774,
           "Q10_28_Barriers_10": 0.6924,
           "Q10_28_Barriers_11": 0.537,
           "Q10_28_Barriers_12": 0.5129,
-          "Q10_28_Barriers_13": 0.3934,
-          "Q10_28_Barriers_14": 0.4402,
+          "Q10_28_Barriers_13": 0.3935,
+          "Q10_28_Barriers_14": 0.4403,
           "Q10_28_Barriers_15": 0.5679,
           "Q10_28_Barriers_16": 0.4037,
           "Q10_28_Barriers_17": 0.4992,
-          "Q10_28_Barriers_18": 0.4363,
-          "Q47_64_Readiness_1": 0.7146,
-          "Q47_64_Readiness_2": 0.6328,
-          "Q47_64_Readiness_3": 0.6791,
-          "Q47_64_Readiness_4": 0.5222,
+          "Q10_28_Barriers_18": 0.4364,
+          "Q47_64_Readiness_1": 0.7144,
+          "Q47_64_Readiness_2": 0.6326,
+          "Q47_64_Readiness_3": 0.679,
+          "Q47_64_Readiness_4": 0.5221,
           "Q47_64_Readiness_5": 0.5992,
-          "Q47_64_Readiness_6": 0.6673,
+          "Q47_64_Readiness_6": 0.6672,
           "Q47_64_Readiness_7": 0.714,
-          "Q47_64_Readiness_8": 0.6375,
-          "Q47_64_Readiness_9": 0.6675,
-          "Q47_64_Readiness_10": 0.5984,
-          "Q47_64_Readiness_11": 0.6521,
-          "Q47_64_Readiness_12": 0.5402,
+          "Q47_64_Readiness_8": 0.6373,
+          "Q47_64_Readiness_9": 0.6674,
+          "Q47_64_Readiness_10": 0.5983,
+          "Q47_64_Readiness_11": 0.652,
+          "Q47_64_Readiness_12": 0.5401,
           "Q47_64_Readiness_13": 0.6471,
           "Q47_64_Readiness_14": 0.6083,
-          "Q47_64_Readiness_15": 0.563,
-          "Q47_64_Readiness_16": 0.7043,
+          "Q47_64_Readiness_15": 0.5629,
+          "Q47_64_Readiness_16": 0.704,
           "Q47_64_Readiness_17": 0.4537,
-          "Q65_73_Maturity_1": 0.7944,
-          "Q65_73_Maturity_2": 0.7776,
-          "Q65_73_Maturity_3": 0.6904,
-          "Q65_73_Maturity_4": 0.6782,
-          "Q65_73_Maturity_5": 0.6239,
-          "Q65_73_Maturity_6": 0.8243,
+          "Q65_73_Maturity_1": 0.7943,
+          "Q65_73_Maturity_2": 0.7775,
+          "Q65_73_Maturity_3": 0.6903,
+          "Q65_73_Maturity_4": 0.6781,
+          "Q65_73_Maturity_5": 0.6238,
+          "Q65_73_Maturity_6": 0.8242,
           "Q65_73_Maturity_7": 0.6482,
           "Q65_73_Maturity_8": 0.6706
         }
@@ -5163,29 +5163,29 @@
       },
       "bifactor_barriers": {
         "fit": {
-          "chi2": 96.062,
+          "chi2": 96.078,
           "df": 117,
           "cfi": 1.0057,
           "tli": 1.0074,
           "rmsea": 0.0
         },
         "n_listwise": 246,
-        "ecv_general": 0.6705,
+        "ecv_general": 0.6684,
         "ecv_specifics": {
-          "F1a": 0.1052,
-          "F1b": 0.0836,
-          "F2": 0.1407
+          "F1a": 0.1061,
+          "F1b": 0.0852,
+          "F2": 0.1403
         },
-        "omega_h_general": 0.8476,
+        "omega_h_general": 0.8467,
         "omega_h_specifics": {
-          "F1a": 0.0197,
-          "F1b": 0.0139,
+          "F1a": 0.0207,
+          "F1b": 0.0141,
           "F2": 0.0289
         },
-        "omega_t": 0.9102,
+        "omega_t": 0.9104,
         "g_loadings": [
-          0.6404, 0.5312, 0.6237, 0.7386, 0.67, 0.4503, 0.538, 0.6107, 0.5482, 0.633, 0.5287, 0.518,
-          0.3312, 0.3768, 0.5675, 0.4122, 0.5155, 0.4524
+          0.641, 0.529, 0.6223, 0.7389, 0.6689, 0.4504, 0.5383, 0.6106, 0.5485, 0.6315, 0.5285,
+          0.5192, 0.3315, 0.3771, 0.5671, 0.4126, 0.5144, 0.4528
         ]
       },
       "multigroup_3f_smb_vs_ent": {
@@ -5196,9 +5196,9 @@
           "cfi": 1.006,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F2": 0.6286,
-            "F1b~~F1a": 0.985,
-            "F1b~~F2": 0.6818
+            "F1a~~F1b": 0.985,
+            "F2~~F1a": 0.6286,
+            "F2~~F1b": 0.6818
           }
         },
         "Group_0": {
@@ -5208,9 +5208,9 @@
           "cfi": 1.0146,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F2": 0.7297,
-            "F1b~~F1a": 0.8106,
-            "F1b~~F2": 0.5838
+            "F1a~~F1b": 0.8106,
+            "F2~~F1a": 0.7297,
+            "F2~~F1b": 0.5838
           }
         }
       },
@@ -5843,12 +5843,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-03T10:42:19.539132+00:00"
+        "last_run_utc": "2026-12-04T10:34:52.531127+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-03T10:42:19.539466+00:00",
+        "last_run_utc": "2026-12-04T10:34:52.531445+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -6224,7 +6224,7 @@
         "kmo_bartlett": {
           "kmo_overall": 0.9207,
           "bartlett_chi2": 1546.69,
-          "bartlett_p": 7.981420839388244e-309
+          "bartlett_p": 7.981420839387334e-309
         },
         "parallel_analysis": {
           "n_factors": 1,
@@ -6419,33 +6419,33 @@
         "aic": 167.28,
         "bic": 527.29,
         "standardized_loadings": {
-          "Q10_28_Barriers_1": 0.5793,
-          "Q10_28_Barriers_2": 0.6352,
+          "Q10_28_Barriers_1": 0.5792,
+          "Q10_28_Barriers_2": 0.6353,
           "Q10_28_Barriers_3": 0.625,
           "Q10_28_Barriers_4": 0.7035,
           "Q10_28_Barriers_5": 0.6218,
-          "Q10_28_Barriers_6": 0.5006,
+          "Q10_28_Barriers_6": 0.5007,
           "Q10_28_Barriers_7": 0.5944,
-          "Q10_28_Barriers_8": 0.5929,
+          "Q10_28_Barriers_8": 0.593,
           "Q10_28_Barriers_9": 0.5624,
           "Q10_28_Barriers_10": 0.6896,
-          "Q10_28_Barriers_11": 0.5659,
-          "Q10_28_Barriers_12": 0.5533,
+          "Q10_28_Barriers_11": 0.566,
+          "Q10_28_Barriers_12": 0.5534,
           "Q10_28_Barriers_13": 0.3694,
           "Q10_28_Barriers_14": 0.3986,
           "Q10_28_Barriers_15": 0.5338,
           "Q10_28_Barriers_16": 0.4349,
-          "Q10_28_Barriers_17": 0.5359,
-          "Q10_28_Barriers_18": 0.4852,
-          "Q47_64_Readiness_1": 0.6746,
+          "Q10_28_Barriers_17": 0.536,
+          "Q10_28_Barriers_18": 0.4853,
+          "Q47_64_Readiness_1": 0.6745,
           "Q47_64_Readiness_2": 0.6181,
           "Q47_64_Readiness_3": 0.6605,
           "Q47_64_Readiness_4": 0.5223,
           "Q47_64_Readiness_5": 0.5624,
-          "Q47_64_Readiness_6": 0.6685,
+          "Q47_64_Readiness_6": 0.6686,
           "Q47_64_Readiness_7": 0.6925,
           "Q47_64_Readiness_8": 0.6577,
-          "Q47_64_Readiness_9": 0.6075,
+          "Q47_64_Readiness_9": 0.6076,
           "Q47_64_Readiness_10": 0.5825,
           "Q47_64_Readiness_11": 0.6234,
           "Q47_64_Readiness_12": 0.5845,
@@ -6453,15 +6453,15 @@
           "Q47_64_Readiness_14": 0.5939,
           "Q47_64_Readiness_15": 0.5927,
           "Q47_64_Readiness_16": 0.6896,
-          "Q47_64_Readiness_17": 0.4811,
-          "Q65_73_Maturity_1": 0.7558,
+          "Q47_64_Readiness_17": 0.4812,
+          "Q65_73_Maturity_1": 0.7559,
           "Q65_73_Maturity_2": 0.7627,
-          "Q65_73_Maturity_3": 0.6471,
-          "Q65_73_Maturity_4": 0.6681,
-          "Q65_73_Maturity_5": 0.6334,
+          "Q65_73_Maturity_3": 0.6473,
+          "Q65_73_Maturity_4": 0.6682,
+          "Q65_73_Maturity_5": 0.6335,
           "Q65_73_Maturity_6": 0.787,
           "Q65_73_Maturity_7": 0.6934,
-          "Q65_73_Maturity_8": 0.6466
+          "Q65_73_Maturity_8": 0.6467
         }
       },
       "barrier_model_comparison": {
@@ -7728,29 +7728,29 @@
       },
       "bifactor_barriers": {
         "fit": {
-          "chi2": 132.034,
+          "chi2": 129.525,
           "df": 117,
-          "cfi": 0.9978,
-          "tli": 0.9972,
-          "rmsea": 0.0166
+          "cfi": 0.9982,
+          "tli": 0.9976,
+          "rmsea": 0.0152
         },
         "n_listwise": 467,
-        "ecv_general": 0.6777,
+        "ecv_general": 0.6685,
         "ecv_specifics": {
-          "F1a": 0.1053,
-          "F1b": 0.0516,
-          "F2": 0.1653
+          "F1a": 0.0999,
+          "F1b": 0.0681,
+          "F2": 0.1635
         },
-        "omega_h_general": 0.8316,
+        "omega_h_general": 0.8283,
         "omega_h_specifics": {
-          "F1a": 0.029,
-          "F1b": 0.0128,
-          "F2": 0.034
+          "F1a": 0.034,
+          "F1b": 0.0119,
+          "F2": 0.0338
         },
-        "omega_t": 0.9074,
+        "omega_t": 0.908,
         "g_loadings": [
-          0.5401, 0.5186, 0.5811, 0.6908, 0.634, 0.4759, 0.5516, 0.5912, 0.5342, 0.628, 0.5788,
-          0.5681, 0.3142, 0.3418, 0.5433, 0.4397, 0.5702, 0.4861
+          0.5238, 0.5118, 0.5713, 0.7013, 0.6306, 0.4834, 0.5577, 0.5992, 0.5256, 0.6174, 0.5786,
+          0.5718, 0.3158, 0.343, 0.5383, 0.4408, 0.5694, 0.4881
         ]
       },
       "multigroup_3f_smb_vs_ent": {
@@ -7761,9 +7761,9 @@
           "cfi": 0.9824,
           "rmsea": 0.0455,
           "latent_correlations": {
-            "F1a~~F2": 0.5694,
-            "F1b~~F1a": 0.9533,
-            "F1b~~F2": 0.6275
+            "F1a~~F1b": 0.9533,
+            "F2~~F1a": 0.5694,
+            "F2~~F1b": 0.6275
           }
         },
         "Group_0": {
@@ -7773,9 +7773,9 @@
           "cfi": 1.0033,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F2": 0.7135,
-            "F1b~~F1a": 0.8217,
-            "F1b~~F2": 0.6709
+            "F1a~~F1b": 0.8217,
+            "F2~~F1a": 0.7135,
+            "F2~~F1b": 0.6709
           }
         }
       },
@@ -8062,7 +8062,7 @@
               "id": "R16",
               "name": "Performance Monitoring",
               "discrimination_group_1": 2.1284,
-              "discrimination_group_0": 1.6188,
+              "discrimination_group_0": 1.6187,
               "delta": 0.5096,
               "flag_dif": true
             },
@@ -8156,8 +8156,8 @@
         "cumulative_variance": 0.3521,
         "factor_correlations": [
           [1.0, 0.3769, 0.6587],
-          [0.3769, 1.0, 0.1838],
-          [0.6587, 0.1838, 1.0]
+          [0.3769, 1.0, 0.1839],
+          [0.6587, 0.1839, 1.0]
         ],
         "items": {
           "B1": {
@@ -8197,7 +8197,7 @@
             "primary_factor": "F2"
           },
           "B10": {
-            "loadings": [0.1481, 0.6196, 0.0585],
+            "loadings": [0.148, 0.6196, 0.0585],
             "primary_factor": "F2"
           },
           "B11": {
@@ -8217,7 +8217,7 @@
             "primary_factor": "F3"
           },
           "B15": {
-            "loadings": [0.2808, 0.2151, 0.1758],
+            "loadings": [0.2808, 0.2152, 0.1758],
             "primary_factor": "F1"
           },
           "B16": {
@@ -8408,12 +8408,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-03T10:44:57.719501+00:00"
+        "last_run_utc": "2026-12-04T10:36:17.102700+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-03T10:44:57.719861+00:00",
+        "last_run_utc": "2026-12-04T10:36:17.103012+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -8984,49 +8984,49 @@
         "aic": 170.23,
         "bic": 571.51,
         "standardized_loadings": {
-          "Q10_28_Barriers_1": 0.5995,
+          "Q10_28_Barriers_1": 0.5997,
           "Q10_28_Barriers_2": 0.6466,
           "Q10_28_Barriers_3": 0.6357,
-          "Q10_28_Barriers_4": 0.6898,
-          "Q10_28_Barriers_5": 0.6481,
-          "Q10_28_Barriers_6": 0.5314,
-          "Q10_28_Barriers_7": 0.5814,
-          "Q10_28_Barriers_8": 0.619,
-          "Q10_28_Barriers_9": 0.6233,
-          "Q10_28_Barriers_10": 0.713,
-          "Q10_28_Barriers_11": 0.6101,
-          "Q10_28_Barriers_12": 0.5794,
-          "Q10_28_Barriers_13": 0.4464,
-          "Q10_28_Barriers_14": 0.4604,
-          "Q10_28_Barriers_15": 0.5909,
-          "Q10_28_Barriers_16": 0.5085,
+          "Q10_28_Barriers_4": 0.6899,
+          "Q10_28_Barriers_5": 0.6482,
+          "Q10_28_Barriers_6": 0.5315,
+          "Q10_28_Barriers_7": 0.5816,
+          "Q10_28_Barriers_8": 0.6191,
+          "Q10_28_Barriers_9": 0.6234,
+          "Q10_28_Barriers_10": 0.7131,
+          "Q10_28_Barriers_11": 0.6102,
+          "Q10_28_Barriers_12": 0.5795,
+          "Q10_28_Barriers_13": 0.4466,
+          "Q10_28_Barriers_14": 0.4606,
+          "Q10_28_Barriers_15": 0.591,
+          "Q10_28_Barriers_16": 0.5086,
           "Q10_28_Barriers_17": 0.588,
-          "Q10_28_Barriers_18": 0.5403,
-          "Q47_64_Readiness_1": 0.6921,
+          "Q10_28_Barriers_18": 0.5404,
+          "Q47_64_Readiness_1": 0.692,
           "Q47_64_Readiness_2": 0.6474,
           "Q47_64_Readiness_3": 0.6896,
           "Q47_64_Readiness_4": 0.5788,
           "Q47_64_Readiness_5": 0.589,
-          "Q47_64_Readiness_6": 0.6748,
+          "Q47_64_Readiness_6": 0.6747,
           "Q47_64_Readiness_7": 0.7081,
-          "Q47_64_Readiness_8": 0.6793,
+          "Q47_64_Readiness_8": 0.6792,
           "Q47_64_Readiness_9": 0.6647,
-          "Q47_64_Readiness_10": 0.6409,
+          "Q47_64_Readiness_10": 0.6408,
           "Q47_64_Readiness_11": 0.6431,
           "Q47_64_Readiness_12": 0.6398,
-          "Q47_64_Readiness_13": 0.6881,
+          "Q47_64_Readiness_13": 0.688,
           "Q47_64_Readiness_14": 0.6455,
-          "Q47_64_Readiness_15": 0.6693,
-          "Q47_64_Readiness_16": 0.7059,
-          "Q47_64_Readiness_17": 0.5469,
-          "Q65_73_Maturity_1": 0.7542,
-          "Q65_73_Maturity_2": 0.7839,
+          "Q47_64_Readiness_15": 0.6692,
+          "Q47_64_Readiness_16": 0.7058,
+          "Q47_64_Readiness_17": 0.5468,
+          "Q65_73_Maturity_1": 0.7541,
+          "Q65_73_Maturity_2": 0.7838,
           "Q65_73_Maturity_3": 0.675,
-          "Q65_73_Maturity_4": 0.6798,
-          "Q65_73_Maturity_5": 0.656,
-          "Q65_73_Maturity_6": 0.7729,
+          "Q65_73_Maturity_4": 0.6797,
+          "Q65_73_Maturity_5": 0.6559,
+          "Q65_73_Maturity_6": 0.773,
           "Q65_73_Maturity_7": 0.7045,
-          "Q65_73_Maturity_8": 0.6774
+          "Q65_73_Maturity_8": 0.6773
         }
       },
       "barrier_model_comparison": {
@@ -10293,29 +10293,29 @@
       },
       "bifactor_barriers": {
         "fit": {
-          "chi2": 173.815,
+          "chi2": 173.736,
           "df": 117,
           "cfi": 0.996,
           "tli": 0.9947,
           "rmsea": 0.0256
         },
         "n_listwise": 742,
-        "ecv_general": 0.7523,
+        "ecv_general": 0.7525,
         "ecv_specifics": {
-          "F1a": 0.0663,
-          "F1b": 0.0481,
-          "F2": 0.1332
+          "F1a": 0.0664,
+          "F1b": 0.0478,
+          "F2": 0.1333
         },
-        "omega_h_general": 0.87,
+        "omega_h_general": 0.8703,
         "omega_h_specifics": {
-          "F1a": 0.0167,
+          "F1a": 0.0164,
           "F1b": 0.0097,
           "F2": 0.0245
         },
         "omega_t": 0.9209,
         "g_loadings": [
-          0.6077, 0.5822, 0.6039, 0.6838, 0.669, 0.5062, 0.5608, 0.6129, 0.603, 0.6854, 0.6154,
-          0.5881, 0.4101, 0.42, 0.605, 0.5022, 0.6035, 0.5527
+          0.6076, 0.5828, 0.6046, 0.6836, 0.6693, 0.5063, 0.5604, 0.6126, 0.6036, 0.6848, 0.6155,
+          0.5877, 0.4099, 0.4199, 0.6058, 0.5021, 0.6038, 0.5525
         ]
       },
       "multigroup_3f_smb_vs_ent": {
@@ -10326,9 +10326,9 @@
           "cfi": 0.9871,
           "rmsea": 0.0445,
           "latent_correlations": {
-            "F1a~~F2": 0.7034,
-            "F1b~~F1a": 0.918,
-            "F1b~~F2": 0.7122
+            "F1a~~F1b": 0.918,
+            "F2~~F1a": 0.7034,
+            "F2~~F1b": 0.7122
           }
         },
         "Group_0": {
@@ -10338,9 +10338,9 @@
           "cfi": 0.9966,
           "rmsea": 0.0211,
           "latent_correlations": {
-            "F1a~~F2": 0.7769,
-            "F1b~~F1a": 0.8879,
-            "F1b~~F2": 0.7745
+            "F1a~~F1b": 0.8879,
+            "F2~~F1a": 0.7769,
+            "F2~~F1b": 0.7745
           }
         }
       },
@@ -10973,12 +10973,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-03T10:47:41.033478+00:00"
+        "last_run_utc": "2026-12-04T10:37:45.596731+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-03T10:47:41.033824+00:00",
+        "last_run_utc": "2026-12-04T10:37:45.597047+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -11549,49 +11549,49 @@
         "aic": 170.23,
         "bic": 571.51,
         "standardized_loadings": {
-          "Q10_28_Barriers_1": 0.5995,
+          "Q10_28_Barriers_1": 0.5997,
           "Q10_28_Barriers_2": 0.6466,
           "Q10_28_Barriers_3": 0.6357,
-          "Q10_28_Barriers_4": 0.6898,
-          "Q10_28_Barriers_5": 0.6481,
-          "Q10_28_Barriers_6": 0.5314,
-          "Q10_28_Barriers_7": 0.5814,
-          "Q10_28_Barriers_8": 0.619,
-          "Q10_28_Barriers_9": 0.6233,
-          "Q10_28_Barriers_10": 0.713,
-          "Q10_28_Barriers_11": 0.6101,
-          "Q10_28_Barriers_12": 0.5794,
-          "Q10_28_Barriers_13": 0.4464,
-          "Q10_28_Barriers_14": 0.4604,
-          "Q10_28_Barriers_15": 0.5909,
-          "Q10_28_Barriers_16": 0.5085,
+          "Q10_28_Barriers_4": 0.6899,
+          "Q10_28_Barriers_5": 0.6482,
+          "Q10_28_Barriers_6": 0.5315,
+          "Q10_28_Barriers_7": 0.5816,
+          "Q10_28_Barriers_8": 0.6191,
+          "Q10_28_Barriers_9": 0.6234,
+          "Q10_28_Barriers_10": 0.7131,
+          "Q10_28_Barriers_11": 0.6102,
+          "Q10_28_Barriers_12": 0.5795,
+          "Q10_28_Barriers_13": 0.4466,
+          "Q10_28_Barriers_14": 0.4606,
+          "Q10_28_Barriers_15": 0.591,
+          "Q10_28_Barriers_16": 0.5086,
           "Q10_28_Barriers_17": 0.588,
-          "Q10_28_Barriers_18": 0.5403,
-          "Q47_64_Readiness_1": 0.6921,
+          "Q10_28_Barriers_18": 0.5404,
+          "Q47_64_Readiness_1": 0.692,
           "Q47_64_Readiness_2": 0.6474,
           "Q47_64_Readiness_3": 0.6896,
           "Q47_64_Readiness_4": 0.5788,
           "Q47_64_Readiness_5": 0.589,
-          "Q47_64_Readiness_6": 0.6748,
+          "Q47_64_Readiness_6": 0.6747,
           "Q47_64_Readiness_7": 0.7081,
-          "Q47_64_Readiness_8": 0.6793,
+          "Q47_64_Readiness_8": 0.6792,
           "Q47_64_Readiness_9": 0.6647,
-          "Q47_64_Readiness_10": 0.6409,
+          "Q47_64_Readiness_10": 0.6408,
           "Q47_64_Readiness_11": 0.6431,
           "Q47_64_Readiness_12": 0.6398,
-          "Q47_64_Readiness_13": 0.6881,
+          "Q47_64_Readiness_13": 0.688,
           "Q47_64_Readiness_14": 0.6455,
-          "Q47_64_Readiness_15": 0.6693,
-          "Q47_64_Readiness_16": 0.7059,
-          "Q47_64_Readiness_17": 0.5469,
-          "Q65_73_Maturity_1": 0.7542,
-          "Q65_73_Maturity_2": 0.7839,
+          "Q47_64_Readiness_15": 0.6692,
+          "Q47_64_Readiness_16": 0.7058,
+          "Q47_64_Readiness_17": 0.5468,
+          "Q65_73_Maturity_1": 0.7541,
+          "Q65_73_Maturity_2": 0.7838,
           "Q65_73_Maturity_3": 0.675,
-          "Q65_73_Maturity_4": 0.6798,
-          "Q65_73_Maturity_5": 0.656,
-          "Q65_73_Maturity_6": 0.7729,
+          "Q65_73_Maturity_4": 0.6797,
+          "Q65_73_Maturity_5": 0.6559,
+          "Q65_73_Maturity_6": 0.773,
           "Q65_73_Maturity_7": 0.7045,
-          "Q65_73_Maturity_8": 0.6774
+          "Q65_73_Maturity_8": 0.6773
         }
       },
       "barrier_model_comparison": {
@@ -12858,29 +12858,29 @@
       },
       "bifactor_barriers": {
         "fit": {
-          "chi2": 179.948,
+          "chi2": 179.458,
           "df": 117,
           "cfi": 0.9956,
-          "tli": 0.9942,
-          "rmsea": 0.0267
+          "tli": 0.9943,
+          "rmsea": 0.0266
         },
         "n_listwise": 754,
-        "ecv_general": 0.748,
+        "ecv_general": 0.7464,
         "ecv_specifics": {
-          "F1a": 0.0682,
-          "F1b": 0.0517,
-          "F2": 0.1321
+          "F1a": 0.0703,
+          "F1b": 0.0515,
+          "F2": 0.1319
         },
-        "omega_h_general": 0.8743,
+        "omega_h_general": 0.8734,
         "omega_h_specifics": {
-          "F1a": 0.0122,
+          "F1a": 0.0133,
           "F1b": 0.0101,
-          "F2": 0.0248
+          "F2": 0.0247
         },
         "omega_t": 0.9214,
         "g_loadings": [
-          0.5954, 0.5914, 0.6096, 0.6767, 0.6621, 0.5075, 0.5607, 0.6157, 0.599, 0.6964, 0.6281,
-          0.5845, 0.4059, 0.4217, 0.6159, 0.4999, 0.6084, 0.5504
+          0.5957, 0.5877, 0.6083, 0.6771, 0.6622, 0.5082, 0.5611, 0.6157, 0.5995, 0.695, 0.6264,
+          0.5849, 0.4063, 0.4221, 0.6151, 0.5003, 0.6071, 0.5509
         ]
       },
       "multigroup_3f_smb_vs_ent": {
@@ -12891,9 +12891,9 @@
           "cfi": 0.9867,
           "rmsea": 0.0451,
           "latent_correlations": {
-            "F1a~~F2": 0.7024,
-            "F1b~~F1a": 0.9209,
-            "F1b~~F2": 0.7155
+            "F1a~~F1b": 0.9209,
+            "F2~~F1a": 0.7024,
+            "F2~~F1b": 0.7155
           }
         },
         "Group_0": {
@@ -12903,9 +12903,9 @@
           "cfi": 0.9958,
           "rmsea": 0.0235,
           "latent_correlations": {
-            "F1a~~F2": 0.776,
-            "F1b~~F1a": 0.8878,
-            "F1b~~F2": 0.7779
+            "F1a~~F1b": 0.8878,
+            "F2~~F1a": 0.776,
+            "F2~~F1b": 0.7779
           }
         }
       },
@@ -13001,7 +13001,7 @@
               "name": "Insufficient Governance",
               "discrimination_group_1": 1.5815,
               "discrimination_group_0": 1.496,
-              "delta": 0.0855,
+              "delta": 0.0856,
               "flag_dif": false
             },
             {
@@ -13282,7 +13282,7 @@
       "esem_3factor": {
         "n_listwise": 754,
         "n_factors": 3,
-        "variance_explained_per_factor": [0.1959, 0.0911, 0.0802],
+        "variance_explained_per_factor": [0.196, 0.0911, 0.0802],
         "cumulative_variance": 0.3672,
         "factor_correlations": [
           [1.0, 0.4959, 0.6694],
@@ -13291,7 +13291,7 @@
         ],
         "items": {
           "B1": {
-            "loadings": [0.4314, -0.0749, 0.2736],
+            "loadings": [0.4315, -0.0749, 0.2736],
             "primary_factor": "F1"
           },
           "B2": {
@@ -13538,12 +13538,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-03T10:50:24.658111+00:00"
+        "last_run_utc": "2026-12-04T10:39:15.059001+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-03T10:50:24.658441+00:00",
+        "last_run_utc": "2026-12-04T10:39:15.059317+00:00",
         "all_passing": null
       },
       "factor_analysis": {
