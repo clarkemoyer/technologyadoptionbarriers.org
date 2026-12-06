@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-05T09:05:59.677Z",
-  "dashboardSyncedAt": "2026-12-05T09:05:59.677Z",
+  "generatedAt": "2026-12-06T09:06:05.105Z",
+  "dashboardSyncedAt": "2026-12-06T09:06:05.105Z",
   "dateRange": {
-    "startDate": "2026-11-07",
-    "endDate": "2026-12-05"
+    "startDate": "2026-11-08",
+    "endDate": "2026-12-06"
   },
   "overview": {
-    "organicSessions": 123094,
-    "organicSessionsChange": 356,
-    "totalImpressions": 28100,
-    "totalImpressionsChange": 142,
-    "totalClicks": 870,
-    "totalClicksChange": -2,
-    "averageCTR": 3.1,
+    "organicSessions": 121145,
+    "organicSessionsChange": -1949,
+    "totalImpressions": 28679,
+    "totalImpressionsChange": 579,
+    "totalClicks": 875,
+    "totalClicksChange": 5,
+    "averageCTR": 3.05,
     "averageCTRUnit": "percent",
-    "averageCTRChange": -0.02,
+    "averageCTRChange": -0.05,
     "averageCTRChangeUnit": "percentagePoints",
-    "averagePosition": 7.7,
+    "averagePosition": 7.8,
     "averagePositionChange": 0.1,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
@@ -28,11 +28,11 @@
   "topKeywords": [
     {
       "keyword": "toe framework",
-      "position": 5.2,
+      "position": 5.1,
       "previousPosition": null,
       "volume": 0,
       "clicks": 21,
-      "impressions": 1274,
+      "impressions": 1281,
       "ctr": 1.6
     },
     {
@@ -40,18 +40,18 @@
       "position": 2.1,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 20,
-      "impressions": 45,
-      "ctr": 44.4
+      "clicks": 18,
+      "impressions": 42,
+      "ctr": 42.9
     },
     {
       "keyword": "tornatzky and fleischer (1990)",
-      "position": 4,
+      "position": 4.1,
       "previousPosition": null,
       "volume": 0,
       "clicks": 8,
-      "impressions": 61,
-      "ctr": 13.1
+      "impressions": 60,
+      "ctr": 13.3
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
@@ -68,7 +68,7 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 349,
+      "impressions": 356,
       "ctr": 1.7
     },
     {
@@ -77,8 +77,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 34,
-      "ctr": 17.6
+      "impressions": 35,
+      "ctr": 17.1
     },
     {
       "keyword": "tornatzky & fleischer 1990 toe framework",
@@ -100,12 +100,12 @@
     },
     {
       "keyword": "tornatzky, l. g., & fleischer, m. (1990). the processes of technological innovation. lexington books.",
-      "position": 6.4,
+      "position": 6.2,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 91,
-      "ctr": 6.6
+      "impressions": 93,
+      "ctr": 6.5
     },
     {
       "keyword": "tam2",
@@ -113,8 +113,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 5,
-      "impressions": 280,
-      "ctr": 1.8
+      "impressions": 289,
+      "ctr": 1.7
     }
   ],
   "topPages": [
