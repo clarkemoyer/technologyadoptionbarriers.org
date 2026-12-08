@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-07T09:08:48.858Z",
-  "dashboardSyncedAt": "2026-12-07T09:08:48.858Z",
+  "generatedAt": "2026-12-08T09:07:04.702Z",
+  "dashboardSyncedAt": "2026-12-08T09:07:04.702Z",
   "dateRange": {
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-07"
+    "startDate": "2026-11-10",
+    "endDate": "2026-12-08"
   },
   "overview": {
-    "organicSessions": 122031,
-    "organicSessionsChange": 886,
-    "totalImpressions": 28930,
-    "totalImpressionsChange": 251,
-    "totalClicks": 879,
-    "totalClicksChange": 4,
-    "averageCTR": 3.04,
+    "organicSessions": 123337,
+    "organicSessionsChange": 1306,
+    "totalImpressions": 29615,
+    "totalImpressionsChange": 685,
+    "totalClicks": 903,
+    "totalClicksChange": 24,
+    "averageCTR": 3.05,
     "averageCTRUnit": "percent",
-    "averageCTRChange": -0.01,
+    "averageCTRChange": 0.01,
     "averageCTRChangeUnit": "percentagePoints",
-    "averagePosition": 7.8,
-    "averagePositionChange": 0,
+    "averagePosition": 7.9,
+    "averagePositionChange": 0.1,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
     "indexedPages": 47,
@@ -31,45 +31,54 @@
       "position": 5,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 22,
-      "impressions": 1272,
-      "ctr": 1.7
+      "clicks": 23,
+      "impressions": 1262,
+      "ctr": 1.8
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990",
       "position": 2.1,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 17,
+      "clicks": 16,
       "impressions": 41,
-      "ctr": 41.5
-    },
-    {
-      "keyword": "toe framework (tornatzky and fleischer 1990)",
-      "position": 2,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 8,
-      "impressions": 35,
-      "ctr": 22.9
-    },
-    {
-      "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
-      "position": 3.2,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 7,
-      "impressions": 70,
-      "ctr": 10
+      "ctr": 39
     },
     {
       "keyword": "tornatzky and fleischer (1990)",
-      "position": 4,
+      "position": 3.6,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 7,
-      "impressions": 61,
-      "ctr": 11.5
+      "clicks": 9,
+      "impressions": 62,
+      "ctr": 14.5
+    },
+    {
+      "keyword": "toe framework (tornatzky and fleischer 1990)",
+      "position": 1.8,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 8,
+      "impressions": 31,
+      "ctr": 25.8
+    },
+    {
+      "keyword": "technology organization environment framework",
+      "position": 4.5,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 6,
+      "impressions": 122,
+      "ctr": 4.9
+    },
+    {
+      "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
+      "position": 3.1,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 6,
+      "impressions": 68,
+      "ctr": 8.8
     },
     {
       "keyword": "tornatzky & fleischer 1990 toe framework",
@@ -82,39 +91,30 @@
     },
     {
       "keyword": "tornatzky & fleischer, 1990",
-      "position": 3.5,
+      "position": 3.6,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 32,
-      "ctr": 18.8
+      "impressions": 31,
+      "ctr": 19.4
     },
     {
       "keyword": "tornatzky, l. g., & fleischer, m. (1990). the processes of technological innovation. lexington books.",
-      "position": 6.1,
+      "position": 5.9,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 91,
-      "ctr": 6.6
+      "impressions": 94,
+      "ctr": 6.4
     },
     {
       "keyword": "tam 2",
-      "position": 4.5,
+      "position": 4.4,
       "previousPosition": null,
       "volume": 0,
       "clicks": 5,
-      "impressions": 132,
-      "ctr": 3.8
-    },
-    {
-      "keyword": "tam2",
-      "position": 5.4,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 5,
-      "impressions": 302,
-      "ctr": 1.7
+      "impressions": 136,
+      "ctr": 3.7
     }
   ],
   "topPages": [
