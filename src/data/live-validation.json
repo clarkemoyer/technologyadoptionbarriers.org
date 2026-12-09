@@ -2610,9 +2610,9 @@
           "cfi": 1.0406,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F1b": 0.9952,
-            "F1a~~F2": 0.6882,
-            "F1b~~F2": 0.8107
+            "F1b~~F1a": 0.9952,
+            "F2~~F1a": 0.6882,
+            "F2~~F1b": 0.8107
           }
         },
         "Group_0": {
@@ -2622,9 +2622,9 @@
           "cfi": 1.029,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F1b": 0.6673,
-            "F1a~~F2": 0.661,
-            "F1b~~F2": 0.6207
+            "F1b~~F1a": 0.6673,
+            "F2~~F1a": 0.661,
+            "F2~~F1b": 0.6207
           }
         }
       },
@@ -3300,12 +3300,12 @@
             "total_criteria": 4
           }
         },
-        "last_run_utc": "2026-12-08T10:33:34.184939+00:00"
+        "last_run_utc": "2026-12-09T10:35:46.828496+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-08T10:33:34.185378+00:00",
+        "last_run_utc": "2026-12-09T10:35:46.828879+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -5196,9 +5196,9 @@
           "cfi": 1.006,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F1b": 0.985,
-            "F1a~~F2": 0.6286,
-            "F1b~~F2": 0.6818
+            "F1b~~F1a": 0.985,
+            "F2~~F1a": 0.6286,
+            "F2~~F1b": 0.6818
           }
         },
         "Group_0": {
@@ -5208,9 +5208,9 @@
           "cfi": 1.0146,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F1b": 0.8106,
-            "F1a~~F2": 0.7297,
-            "F1b~~F2": 0.5838
+            "F1b~~F1a": 0.8106,
+            "F2~~F1a": 0.7297,
+            "F2~~F1b": 0.5838
           }
         }
       },
@@ -5843,12 +5843,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-08T10:34:52.824590+00:00"
+        "last_run_utc": "2026-12-09T10:36:57.029030+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-08T10:34:52.824917+00:00",
+        "last_run_utc": "2026-12-09T10:36:57.029305+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -7761,9 +7761,9 @@
           "cfi": 0.9824,
           "rmsea": 0.0455,
           "latent_correlations": {
-            "F1a~~F1b": 0.9533,
-            "F1a~~F2": 0.5694,
-            "F1b~~F2": 0.6275
+            "F1b~~F1a": 0.9533,
+            "F2~~F1a": 0.5694,
+            "F2~~F1b": 0.6275
           }
         },
         "Group_0": {
@@ -7773,9 +7773,9 @@
           "cfi": 1.0033,
           "rmsea": 0.0,
           "latent_correlations": {
-            "F1a~~F1b": 0.8217,
-            "F1a~~F2": 0.7135,
-            "F1b~~F2": 0.6709
+            "F1b~~F1a": 0.8217,
+            "F2~~F1a": 0.7135,
+            "F2~~F1b": 0.6709
           }
         }
       },
@@ -8408,12 +8408,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-08T10:36:16.958714+00:00"
+        "last_run_utc": "2026-12-09T10:38:10.561025+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-08T10:36:16.959050+00:00",
+        "last_run_utc": "2026-12-09T10:38:10.561289+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -10326,9 +10326,9 @@
           "cfi": 0.9871,
           "rmsea": 0.0445,
           "latent_correlations": {
-            "F1a~~F1b": 0.918,
-            "F1a~~F2": 0.7034,
-            "F1b~~F2": 0.7122
+            "F1b~~F1a": 0.918,
+            "F2~~F1a": 0.7034,
+            "F2~~F1b": 0.7122
           }
         },
         "Group_0": {
@@ -10338,9 +10338,9 @@
           "cfi": 0.9966,
           "rmsea": 0.0211,
           "latent_correlations": {
-            "F1a~~F1b": 0.8879,
-            "F1a~~F2": 0.7769,
-            "F1b~~F2": 0.7745
+            "F1b~~F1a": 0.8879,
+            "F2~~F1a": 0.7769,
+            "F2~~F1b": 0.7745
           }
         }
       },
@@ -10973,12 +10973,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-08T10:37:45.739417+00:00"
+        "last_run_utc": "2026-12-09T10:39:27.533529+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-08T10:37:45.739719+00:00",
+        "last_run_utc": "2026-12-09T10:39:27.533841+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -12891,9 +12891,9 @@
           "cfi": 0.9867,
           "rmsea": 0.0451,
           "latent_correlations": {
-            "F1a~~F1b": 0.9209,
-            "F1a~~F2": 0.7024,
-            "F1b~~F2": 0.7155
+            "F1b~~F1a": 0.9209,
+            "F2~~F1a": 0.7024,
+            "F2~~F1b": 0.7155
           }
         },
         "Group_0": {
@@ -12903,9 +12903,9 @@
           "cfi": 0.9958,
           "rmsea": 0.0235,
           "latent_correlations": {
-            "F1a~~F1b": 0.8878,
-            "F1a~~F2": 0.776,
-            "F1b~~F2": 0.7779
+            "F1b~~F1a": 0.8878,
+            "F2~~F1a": 0.776,
+            "F2~~F1b": 0.7779
           }
         }
       },
@@ -13538,12 +13538,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-08T10:39:14.621476+00:00"
+        "last_run_utc": "2026-12-09T10:40:44.822225+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-08T10:39:14.621787+00:00",
+        "last_run_utc": "2026-12-09T10:40:44.822498+00:00",
         "all_passing": null
       },
       "factor_analysis": {
