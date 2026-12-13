@@ -1934,6 +1934,17 @@ def sensitivity_to_json(cuts, idx):
 
     result["top3_pick_counts"] = _build_top3_pick_counts(primary_rows, idx)
     result["item_descriptives"] = _build_item_descriptives(primary_rows, idx)
+
+    # Per-sample item descriptives (aggregate mean/SD/N per item, never
+    # per-respondent values). Feeds the "Per-Item Statistics" section on
+    # /results/findings and /results/crp-2026/findings, which compares every
+    # item across the result groups. Built after the primary-cut guard above
+    # so the fail-fast RuntimeError for a missing primary cut still fires
+    # first; a missing scale column raises ValueError from the builder.
+    for sample_label, rows in cuts:
+        sample_key = sample_meta.get(sample_label, {}).get("key", sample_label.lower().replace(" ", "_"))
+        result["sample_details"].setdefault(sample_key, {})["item_descriptives"] = \
+            _build_item_descriptives(rows, idx)
     result["construct_grand"] = _build_construct_grand(primary_rows, idx)
     result["demographics_detailed"] = _build_demographics_detailed(primary_rows, idx)
 
