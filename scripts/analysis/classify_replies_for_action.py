@@ -150,7 +150,7 @@ def load_stale_triage(path: str | None) -> dict | None:
                 data.get("message_stale_hours") or data.get("stale_hours") or 48
             ),
         }
-    except (OSError, ValueError, TypeError) as e:
+    except (OSError, ValueError, TypeError, AttributeError) as e:
         print(f"::warning::could not read STALE_TRIAGE_JSON at {path}: {e}", file=sys.stderr)
         return None
 

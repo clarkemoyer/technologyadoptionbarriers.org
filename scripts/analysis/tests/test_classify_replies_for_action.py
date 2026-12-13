@@ -480,6 +480,14 @@ class TestStaleTriageSplit:
         assert result["bucket_counts"]["no_reply_high_tier_in_window"] == 0
 
 
+    def test_malformed_stale_triage_falls_back_to_legacy(self, tmp_path):
+        # A top-level list, null, or non-dict records must not crash the
+        # classifier; load_stale_triage returns None (legacy behavior).
+        for payload in ("[]", "null", '{"buckets": {"stale_no_reply_to_rr": ["not-a-dict"]}}'):
+            path = tmp_path / "stale-triage.json"
+            path.write_text(payload, encoding="utf-8")
+            assert classifier.load_stale_triage(str(path)) is None
+
 # ---------------------------------------------------------------------------
 # Multi-reply tracking
 # ---------------------------------------------------------------------------
