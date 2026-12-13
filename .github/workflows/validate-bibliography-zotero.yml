@@ -86,9 +86,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Zotero toolkit dependencies
-        # requirements.txt comes from the trusted base-branch checkout above.
-        run: python -m pip install -r scripts/zotero/requirements.txt
+      - name: Install pyzotero
+        # Pinned inline (not read from scripts/zotero/requirements.txt) so this
+        # privileged pull_request_target job installs nothing based on files in
+        # the checkout. Keep in sync with scripts/zotero/requirements.txt.
+        run: python -m pip install pyzotero==1.11.0
 
       - name: Run bibliography-Zotero validation
         id: validate
