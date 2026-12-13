@@ -1,103 +1,103 @@
 {
   "disposition_counts": {
-    "INCOMPLETE": 114,
-    "CLEAN": 156,
-    "FLAG-SMEAL": 108,
+    "INCOMPLETE": 117,
+    "CLEAN": 166,
+    "FLAG-SMEAL": 120,
     "FLAG-SPEED": 15,
-    "FLAG-PARTIAL-STRAIGHTLINING": 65,
-    "FLAG-SINGLE-IRI": 157,
-    "AUTO-EXCLUDE": 223,
-    "FLAG-RECAPTCHA": 17,
+    "FLAG-PARTIAL-STRAIGHTLINING": 70,
+    "FLAG-SINGLE-IRI": 169,
+    "AUTO-EXCLUDE": 243,
+    "FLAG-RECAPTCHA": 18,
     "FLAG-STRAIGHTLINING": 1
   },
   "iri_pass_rates": {
-    "barrier": 0.5245327102803738,
-    "readiness": 0.6016355140186916,
-    "maturity": 0.7126168224299065
+    "barrier": 0.5223068552774756,
+    "readiness": 0.6060935799782372,
+    "maturity": 0.7170837867247007
   },
   "duration_stats": {
-    "mean": 639.6764018691589,
-    "median": 534,
-    "q25": 341,
-    "q75": 783,
+    "mean": 635.4276387377585,
+    "median": 531,
+    "q25": 344,
+    "q75": 781,
     "min": 2,
     "max": 5935
   },
   "straightlining_stats": {
-    "full_block_flagged": 28,
-    "partial_flagged": 254
+    "full_block_flagged": 29,
+    "partial_flagged": 275
   },
   "sample_sizes": {
-    "total": 856,
-    "complete": 742,
-    "clean": 156
+    "total": 919,
+    "complete": 802,
+    "clean": 166
   },
   "waterfall_steps": [
     {
       "step": 0,
       "name": "INCOMPLETE",
-      "count": 114,
-      "cumulative_excluded": 114
+      "count": 117,
+      "cumulative_excluded": 117
     },
     {
       "step": 1,
       "name": "FLAG-AUTH-FAIL",
       "count": 0,
-      "cumulative_excluded": 114
+      "cumulative_excluded": 117
     },
     {
       "step": 2,
       "name": "FLAG-AUTH-MIXED",
       "count": 0,
-      "cumulative_excluded": 114
+      "cumulative_excluded": 117
     },
     {
       "step": 3,
       "name": "AUTO-EXCLUDE",
-      "count": 223,
-      "cumulative_excluded": 337
+      "count": 243,
+      "cumulative_excluded": 360
     },
     {
       "step": 4,
       "name": "FLAG-SPEED",
       "count": 15,
-      "cumulative_excluded": 352
+      "cumulative_excluded": 375
     },
     {
       "step": 5,
       "name": "FLAG-SINGLE-IRI",
-      "count": 157,
-      "cumulative_excluded": 509
+      "count": 169,
+      "cumulative_excluded": 544
     },
     {
       "step": 6,
       "name": "FLAG-SMEAL",
-      "count": 108,
-      "cumulative_excluded": 617
+      "count": 120,
+      "cumulative_excluded": 664
     },
     {
       "step": 7,
       "name": "FLAG-RECAPTCHA",
-      "count": 17,
-      "cumulative_excluded": 634
+      "count": 18,
+      "cumulative_excluded": 682
     },
     {
       "step": 8,
       "name": "FLAG-STRAIGHTLINING",
       "count": 1,
-      "cumulative_excluded": 635
+      "cumulative_excluded": 683
     },
     {
       "step": 9,
       "name": "FLAG-PARTIAL-STRAIGHTLINING",
-      "count": 65,
-      "cumulative_excluded": 700
+      "count": 70,
+      "cumulative_excluded": 753
     },
     {
       "step": 10,
       "name": "CLEAN",
-      "count": 156,
-      "cumulative_excluded": 156
+      "count": 166,
+      "cumulative_excluded": 166
     }
   ]
 }

@@ -4,31 +4,31 @@
       "key": "conservative_clean",
       "label": "Conservative Clean",
       "description": "Prolific APPROVED + all quality checks (IRI, duration >= 540s, reCAPTCHA, straightlining, auth)",
-      "n": 153
+      "n": 164
     },
     {
       "key": "flexible_clean",
       "label": "Flexible Clean",
       "description": "Prolific APPROVED + basic quality (all 3 IRIs + duration >= 480s)",
-      "n": 249
+      "n": 267
     },
     {
       "key": "prolific_accepted",
       "label": "Prolific Accepted",
       "description": "All deduplicated V2 rows with Prolific APPROVED status",
-      "n": 469
+      "n": 502
     },
     {
       "key": "v2_finished",
       "label": "All V2 Finished",
       "description": "Finished + duration >= 120s (extreme speeders excluded)",
-      "n": 742
+      "n": 802
     },
     {
       "key": "v2_all",
       "label": "All V2",
       "description": "All V2 responses including incomplete",
-      "n": 856
+      "n": 919
     }
   ],
   "metrics": [
@@ -36,132 +36,132 @@
       "key": "barrier_mean",
       "label": "Barrier Grand Mean",
       "values": {
-        "conservative_clean": 2.8732,
-        "flexible_clean": 2.8917,
-        "prolific_accepted": 2.8939,
-        "v2_finished": 2.8981,
-        "v2_all": 2.8988
+        "conservative_clean": 2.8815,
+        "flexible_clean": 2.8772,
+        "prolific_accepted": 2.8884,
+        "v2_finished": 2.8944,
+        "v2_all": 2.8956
       }
     },
     {
       "key": "barrier_sd",
       "label": "Barrier SD",
       "values": {
-        "conservative_clean": 0.6714,
-        "flexible_clean": 0.7249,
-        "prolific_accepted": 0.7236,
-        "v2_finished": 0.7808,
-        "v2_all": 0.7803
+        "conservative_clean": 0.6733,
+        "flexible_clean": 0.729,
+        "prolific_accepted": 0.7225,
+        "v2_finished": 0.7766,
+        "v2_all": 0.7758
       }
     },
     {
       "key": "readiness_mean",
       "label": "Readiness Grand Mean",
       "values": {
-        "conservative_clean": 3.0356,
-        "flexible_clean": 3.0596,
-        "prolific_accepted": 3.0958,
-        "v2_finished": 3.2077,
-        "v2_all": 3.2073
+        "conservative_clean": 3.0423,
+        "flexible_clean": 3.0841,
+        "prolific_accepted": 3.1067,
+        "v2_finished": 3.2116,
+        "v2_all": 3.2112
       }
     },
     {
       "key": "readiness_sd",
       "label": "Readiness SD",
       "values": {
-        "conservative_clean": 0.5978,
-        "flexible_clean": 0.6634,
-        "prolific_accepted": 0.6521,
-        "v2_finished": 0.7193,
-        "v2_all": 0.7175
+        "conservative_clean": 0.5918,
+        "flexible_clean": 0.6803,
+        "prolific_accepted": 0.662,
+        "v2_finished": 0.722,
+        "v2_all": 0.7203
       }
     },
     {
       "key": "maturity_mean",
       "label": "Maturity Grand Mean",
       "values": {
-        "conservative_clean": 3.0592,
-        "flexible_clean": 3.064,
-        "prolific_accepted": 3.1193,
-        "v2_finished": 3.2312,
-        "v2_all": 3.2314
+        "conservative_clean": 3.0757,
+        "flexible_clean": 3.0872,
+        "prolific_accepted": 3.1291,
+        "v2_finished": 3.226,
+        "v2_all": 3.2261
       }
     },
     {
       "key": "maturity_sd",
       "label": "Maturity SD",
       "values": {
-        "conservative_clean": 0.7052,
-        "flexible_clean": 0.806,
-        "prolific_accepted": 0.7855,
-        "v2_finished": 0.8039,
-        "v2_all": 0.8034
+        "conservative_clean": 0.7055,
+        "flexible_clean": 0.8259,
+        "prolific_accepted": 0.7935,
+        "v2_finished": 0.809,
+        "v2_all": 0.8085
       }
     },
     {
       "key": "corr_br",
       "label": "B-R Correlation",
       "values": {
-        "conservative_clean": -0.3951,
-        "flexible_clean": -0.4256,
-        "prolific_accepted": -0.3234,
-        "v2_finished": -0.2554,
-        "v2_all": -0.2546
+        "conservative_clean": -0.3919,
+        "flexible_clean": -0.4414,
+        "prolific_accepted": -0.3252,
+        "v2_finished": -0.2523,
+        "v2_all": -0.2515
       }
     },
     {
       "key": "corr_bm",
       "label": "B-M Correlation",
       "values": {
-        "conservative_clean": -0.1508,
-        "flexible_clean": -0.27,
-        "prolific_accepted": -0.2349,
-        "v2_finished": -0.2257,
-        "v2_all": -0.2257
+        "conservative_clean": -0.159,
+        "flexible_clean": -0.2871,
+        "prolific_accepted": -0.2443,
+        "v2_finished": -0.2271,
+        "v2_all": -0.2272
       }
     },
     {
       "key": "corr_rm",
       "label": "R-M Correlation",
       "values": {
-        "conservative_clean": 0.5645,
-        "flexible_clean": 0.6922,
-        "prolific_accepted": 0.7131,
-        "v2_finished": 0.7142,
-        "v2_all": 0.7142
+        "conservative_clean": 0.58,
+        "flexible_clean": 0.7127,
+        "prolific_accepted": 0.7208,
+        "v2_finished": 0.7171,
+        "v2_all": 0.7171
       }
     },
     {
       "key": "alpha_barriers",
       "label": "Alpha Barriers",
       "values": {
-        "conservative_clean": 0.8674,
-        "flexible_clean": 0.8854,
-        "prolific_accepted": 0.8872,
-        "v2_finished": 0.907,
-        "v2_all": 0.907
+        "conservative_clean": 0.8695,
+        "flexible_clean": 0.8872,
+        "prolific_accepted": 0.8861,
+        "v2_finished": 0.9056,
+        "v2_all": 0.9054
       }
     },
     {
       "key": "alpha_readiness",
       "label": "Alpha Readiness",
       "values": {
-        "conservative_clean": 0.8718,
-        "flexible_clean": 0.9101,
-        "prolific_accepted": 0.9104,
-        "v2_finished": 0.9262,
-        "v2_all": 0.9262
+        "conservative_clean": 0.8693,
+        "flexible_clean": 0.9143,
+        "prolific_accepted": 0.9115,
+        "v2_finished": 0.9264,
+        "v2_all": 0.9264
       }
     },
     {
       "key": "alpha_maturity",
       "label": "Alpha Maturity",
       "values": {
-        "conservative_clean": 0.818,
-        "flexible_clean": 0.8815,
-        "prolific_accepted": 0.8789,
-        "v2_finished": 0.8869,
-        "v2_all": 0.8869
+        "conservative_clean": 0.8195,
+        "flexible_clean": 0.8876,
+        "prolific_accepted": 0.8805,
+        "v2_finished": 0.8889,
+        "v2_all": 0.8889
       }
     }
   ],
@@ -304,42 +304,42 @@
     "conservative_clean": {
       "demographics": {
         "roles": {
-          "Other": 31,
-          "CEO": 25,
+          "CEO": 32,
+          "Other": 32,
           "COO": 19,
           "CIO": 16,
           "CHRO": 13,
+          "CSO": 13,
           "CMO": 12,
-          "CSO": 12,
-          "CFO": 8,
+          "CFO": 10,
           "CTO": 8,
           "CRO": 7,
           "CISO": 2
         },
         "org_sizes": {
-          "<100": 26,
-          "100-499": 51,
-          "500-999": 15,
+          "<100": 30,
+          "100-499": 53,
+          "500-999": 18,
           "1000-4999": 31,
           "5000-9999": 11,
-          "10000+": 19
+          "10000+": 21
         },
         "profit_models": {
-          "For-Profit": 108,
+          "For-Profit": 117,
           "Non-Profit": 23,
-          "Government/Public Sector": 22
+          "Government/Public Sector": 24
         },
         "tech_vs_nontech": {
           "technical": 30,
-          "non_technical": 123,
+          "non_technical": 134,
           "other": 0
         },
         "other_roles": {
-          "total": 31,
+          "total": 32,
           "categories": {
             "Director": 13,
             "Uncategorized": 9,
-            "VP / SVP": "<5",
+            "VP / SVP": 5,
             "Owner / Founder / President": "<5",
             "Manager / Program Lead": "<5",
             "C-Suite Adjacent": "<5",
@@ -350,68 +350,68 @@
       "effect_sizes": {
         "tech_vs_nontech": {
           "tech_n": 30,
-          "nontech_n": 123,
+          "nontech_n": 134,
           "constructs": {
             "barriers": {
               "tech_mean": 2.8241,
               "tech_mean_ci_lower": 2.5633,
               "tech_mean_ci_upper": 3.0848,
-              "nontech_mean": 2.8852,
-              "nontech_mean_ci_lower": 2.7661,
-              "nontech_mean_ci_upper": 3.0043,
-              "d": -0.0908,
-              "d_ci_lower": -0.5115,
-              "d_ci_upper": 0.3225
+              "nontech_mean": 2.8943,
+              "nontech_mean_ci_lower": 2.7799,
+              "nontech_mean_ci_upper": 3.0087,
+              "d": -0.1041,
+              "d_ci_lower": -0.5193,
+              "d_ci_upper": 0.2908
             },
             "readiness": {
               "tech_mean": 3.2782,
               "tech_mean_ci_lower": 3.0383,
               "tech_mean_ci_upper": 3.5181,
-              "nontech_mean": 2.9764,
-              "nontech_mean_ci_lower": 2.874,
-              "nontech_mean_ci_upper": 3.0788,
-              "d": 0.5136,
-              "d_ci_lower": 0.0994,
-              "d_ci_upper": 0.9541
+              "nontech_mean": 2.9895,
+              "nontech_mean_ci_lower": 2.8923,
+              "nontech_mean_ci_upper": 3.0868,
+              "d": 0.4952,
+              "d_ci_lower": 0.0759,
+              "d_ci_upper": 0.9428
             },
             "maturity": {
               "tech_mean": 3.1667,
               "tech_mean_ci_lower": 2.8775,
               "tech_mean_ci_upper": 3.4558,
-              "nontech_mean": 3.033,
-              "nontech_mean_ci_lower": 2.9102,
-              "nontech_mean_ci_upper": 3.1558,
-              "d": 0.1895,
-              "d_ci_lower": -0.2393,
-              "d_ci_upper": 0.6231
+              "nontech_mean": 3.0553,
+              "nontech_mean_ci_lower": 2.9373,
+              "nontech_mean_ci_upper": 3.1733,
+              "d": 0.1576,
+              "d_ci_lower": -0.2838,
+              "d_ci_upper": 0.5816
             }
           }
         },
         "large_vs_small": {
-          "large_n": 30,
-          "small_medium_n": 123,
+          "large_n": 32,
+          "small_medium_n": 132,
           "constructs": {
             "barriers": {
-              "large_mean": 3.0892,
-              "large_mean_ci_lower": 2.8555,
-              "large_mean_ci_upper": 3.3228,
-              "small_medium_mean": 2.8205,
-              "small_medium_mean_ci_lower": 2.7002,
-              "small_medium_mean_ci_upper": 2.9408,
-              "d": 0.404,
-              "d_ci_lower": 0.026,
-              "d_ci_upper": 0.7962
+              "large_mean": 3.1339,
+              "large_mean_ci_lower": 2.9067,
+              "large_mean_ci_upper": 3.3612,
+              "small_medium_mean": 2.8203,
+              "small_medium_mean_ci_lower": 2.7047,
+              "small_medium_mean_ci_upper": 2.9359,
+              "d": 0.4726,
+              "d_ci_lower": 0.0886,
+              "d_ci_upper": 0.8876
             },
             "readiness": {
-              "large_mean": 2.9313,
-              "large_mean_ci_lower": 2.6813,
-              "large_mean_ci_upper": 3.1813,
-              "small_medium_mean": 3.0611,
-              "small_medium_mean_ci_lower": 2.9577,
-              "small_medium_mean_ci_upper": 3.1644,
-              "d": -0.2172,
-              "d_ci_lower": -0.6382,
-              "d_ci_upper": 0.2288
+              "large_mean": 2.9447,
+              "large_mean_ci_lower": 2.7079,
+              "large_mean_ci_upper": 3.1816,
+              "small_medium_mean": 3.066,
+              "small_medium_mean_ci_lower": 2.9669,
+              "small_medium_mean_ci_upper": 3.165,
+              "d": -0.2049,
+              "d_ci_lower": -0.6492,
+              "d_ci_upper": 0.1951
             }
           }
         }
@@ -427,147 +427,147 @@
           },
           {
             "group": "Non-Technical",
-            "n": 123,
-            "barrier_mean": 2.8852,
-            "readiness_mean": 2.9764,
-            "maturity_mean": 3.033
+            "n": 134,
+            "barrier_mean": 2.8943,
+            "readiness_mean": 2.9895,
+            "maturity_mean": 3.0553
           }
         ],
         "by_org_size": [
           {
             "group": "Small (<500)",
-            "n": 77,
-            "barrier_mean": 2.8181,
-            "readiness_mean": 3.0942,
-            "maturity_mean": 3.0195
+            "n": 83,
+            "barrier_mean": 2.8167,
+            "readiness_mean": 3.0831,
+            "maturity_mean": 3.012
           },
           {
             "group": "Medium (500-4999)",
-            "n": 46,
-            "barrier_mean": 2.8246,
-            "readiness_mean": 3.0056,
-            "maturity_mean": 3.0912
+            "n": 49,
+            "barrier_mean": 2.8262,
+            "readiness_mean": 3.037,
+            "maturity_mean": 3.1414
           },
           {
             "group": "Large (5000+)",
-            "n": 30,
-            "barrier_mean": 3.0892,
-            "readiness_mean": 2.9313,
-            "maturity_mean": 3.112
+            "n": 32,
+            "barrier_mean": 3.1339,
+            "readiness_mean": 2.9447,
+            "maturity_mean": 3.1402
           }
         ]
       },
       "inferential": {
         "t_tests_tech_vs_nontech": {
           "tech_n": 30,
-          "nontech_n": 123,
+          "nontech_n": 134,
           "constructs": {
             "barriers": {
-              "t": -0.4336,
-              "p": 0.6667,
-              "df": 42.84,
-              "mean_diff_ci_lower": -0.3454,
-              "mean_diff_ci_upper": 0.2232,
+              "t": -0.5017,
+              "p": 0.6185,
+              "df": 41.78,
+              "mean_diff_ci_lower": -0.3528,
+              "mean_diff_ci_upper": 0.2123,
               "sig": false
             },
             "readiness": {
-              "t": 2.3538,
-              "p": 0.0235,
-              "df": 41.01,
-              "mean_diff_ci_lower": 0.0429,
-              "mean_diff_ci_upper": 0.5606,
+              "t": 2.2697,
+              "p": 0.0287,
+              "df": 39.82,
+              "mean_diff_ci_lower": 0.0316,
+              "mean_diff_ci_upper": 0.5458,
               "sig": true
             },
             "maturity": {
-              "t": 0.8659,
-              "p": 0.3916,
-              "df": 40.89,
-              "mean_diff_ci_lower": -0.1781,
-              "mean_diff_ci_upper": 0.4455,
+              "t": 0.7256,
+              "p": 0.4723,
+              "df": 39.98,
+              "mean_diff_ci_lower": -0.1988,
+              "mean_diff_ci_upper": 0.4214,
               "sig": false
             }
           }
         },
         "t_tests_large_vs_small": {
-          "large_n": 30,
-          "small_medium_n": 123,
+          "large_n": 32,
+          "small_medium_n": 132,
           "constructs": {
             "barriers": {
-              "t": 2.0759,
-              "p": 0.0434,
-              "df": 46.84,
-              "mean_diff_ci_lower": 0.0083,
-              "mean_diff_ci_upper": 0.529,
+              "t": 2.493,
+              "p": 0.0161,
+              "df": 49.51,
+              "mean_diff_ci_lower": 0.0609,
+              "mean_diff_ci_upper": 0.5665,
               "sig": true
             },
             "readiness": {
-              "t": -0.9765,
-              "p": 0.3347,
-              "df": 40.23,
-              "mean_diff_ci_lower": -0.3984,
-              "mean_diff_ci_upper": 0.1388,
+              "t": -0.9586,
+              "p": 0.3431,
+              "df": 43.24,
+              "mean_diff_ci_lower": -0.3762,
+              "mean_diff_ci_upper": 0.1338,
               "sig": false
             },
             "maturity": {
-              "t": 0.3935,
-              "p": 0.6962,
-              "df": 38.1,
-              "mean_diff_ci_lower": -0.2724,
-              "mean_diff_ci_upper": 0.4038,
+              "t": 0.4996,
+              "p": 0.62,
+              "df": 40.95,
+              "mean_diff_ci_lower": -0.2437,
+              "mean_diff_ci_upper": 0.404,
               "sig": false
             }
           }
         },
         "anova_by_role": {
           "groups": ["Technical", "Non-Technical"],
-          "group_ns": [30, 123],
+          "group_ns": [30, 134],
           "constructs": {
             "barriers": {
-              "f": 0.1989,
-              "p": 0.6562,
+              "f": 0.2655,
+              "p": 0.6071,
               "df_between": 1,
-              "df_within": 151,
+              "df_within": 162,
               "sig": false
             },
             "readiness": {
-              "f": 6.3624,
-              "p": 0.0127,
+              "f": 6.0114,
+              "p": 0.0153,
               "df_between": 1,
-              "df_within": 151,
+              "df_within": 162,
               "sig": true
             },
             "maturity": {
-              "f": 0.866,
-              "p": 0.3535,
+              "f": 0.609,
+              "p": 0.4363,
               "df_between": 1,
-              "df_within": 151,
+              "df_within": 162,
               "sig": false
             }
           }
         },
         "anova_by_org_size": {
           "groups": ["Small (<500)", "Medium (500-4999)", "Large (5000+)"],
-          "group_ns": [77, 46, 30],
+          "group_ns": [83, 49, 32],
           "constructs": {
             "barriers": {
-              "f": 1.9562,
-              "p": 0.145,
+              "f": 2.862,
+              "p": 0.0601,
               "df_between": 2,
-              "df_within": 150,
+              "df_within": 161,
               "sig": false
             },
             "readiness": {
-              "f": 0.8829,
-              "p": 0.4157,
+              "f": 0.6311,
+              "p": 0.5333,
               "df_between": 2,
-              "df_within": 150,
+              "df_within": 161,
               "sig": false
             },
             "maturity": {
-              "f": 0.2513,
-              "p": 0.7781,
+              "f": 0.6812,
+              "p": 0.5074,
               "df_between": 2,
-              "df_within": 150,
+              "df_within": 161,
               "sig": false
             }
           }
@@ -577,114 +577,114 @@
     "flexible_clean": {
       "demographics": {
         "roles": {
-          "Other": 46,
-          "CEO": 36,
-          "CIO": 34,
+          "Other": 49,
+          "CEO": 45,
+          "CIO": 35,
           "COO": 27,
+          "CSO": 20,
           "CHRO": 19,
-          "CSO": 19,
+          "CFO": 19,
           "CMO": 18,
           "CTO": 17,
           "CRO": 16,
-          "CFO": 15,
           "CISO": 2
         },
         "org_sizes": {
-          "<100": 39,
-          "100-499": 81,
-          "500-999": 35,
-          "1000-4999": 49,
+          "<100": 45,
+          "100-499": 84,
+          "500-999": 39,
+          "1000-4999": 50,
           "5000-9999": 14,
-          "10000+": 31
+          "10000+": 35
         },
         "profit_models": {
-          "For-Profit": 174,
+          "For-Profit": 189,
           "Non-Profit": 42,
-          "Government/Public Sector": 33
+          "Government/Public Sector": 36
         },
         "tech_vs_nontech": {
-          "technical": 57,
-          "non_technical": 192,
+          "technical": 58,
+          "non_technical": 209,
           "other": 0
         },
         "other_roles": {
-          "total": 46,
+          "total": 49,
           "categories": {
             "Director": 21,
             "Uncategorized": 9,
-            "VP / SVP": 7,
+            "VP / SVP": 9,
             "Manager / Program Lead": "<5",
-            "C-Suite Adjacent": "<5",
             "Owner / Founder / President": "<5",
+            "C-Suite Adjacent": "<5",
             "Technical Specialist": "<5"
           }
         }
       },
       "effect_sizes": {
         "tech_vs_nontech": {
-          "tech_n": 57,
-          "nontech_n": 192,
+          "tech_n": 58,
+          "nontech_n": 209,
           "constructs": {
             "barriers": {
-              "tech_mean": 2.8171,
-              "tech_mean_ci_lower": 2.6234,
-              "tech_mean_ci_upper": 3.0108,
-              "nontech_mean": 2.9138,
-              "nontech_mean_ci_lower": 2.8108,
-              "nontech_mean_ci_upper": 3.0169,
-              "d": -0.1334,
-              "d_ci_lower": -0.4397,
-              "d_ci_upper": 0.17
+              "tech_mean": 2.7982,
+              "tech_mean_ci_lower": 2.6043,
+              "tech_mean_ci_upper": 2.9922,
+              "nontech_mean": 2.8991,
+              "nontech_mean_ci_lower": 2.8,
+              "nontech_mean_ci_upper": 2.9982,
+              "d": -0.1383,
+              "d_ci_lower": -0.4232,
+              "d_ci_upper": 0.1464
             },
             "readiness": {
-              "tech_mean": 3.364,
-              "tech_mean_ci_lower": 3.1953,
-              "tech_mean_ci_upper": 3.5327,
-              "nontech_mean": 2.9692,
-              "nontech_mean_ci_lower": 2.8773,
-              "nontech_mean_ci_upper": 3.0611,
-              "d": 0.6136,
-              "d_ci_lower": 0.3369,
-              "d_ci_upper": 0.9223
+              "tech_mean": 3.3567,
+              "tech_mean_ci_lower": 3.1904,
+              "tech_mean_ci_upper": 3.5231,
+              "nontech_mean": 3.0084,
+              "nontech_mean_ci_lower": 2.9163,
+              "nontech_mean_ci_upper": 3.1005,
+              "d": 0.5229,
+              "d_ci_lower": 0.2504,
+              "d_ci_upper": 0.8162
             },
             "maturity": {
-              "tech_mean": 3.2741,
-              "tech_mean_ci_lower": 3.0712,
-              "tech_mean_ci_upper": 3.4771,
-              "nontech_mean": 3.0016,
-              "nontech_mean_ci_lower": 2.8864,
-              "nontech_mean_ci_upper": 3.1168,
-              "d": 0.3409,
-              "d_ci_lower": 0.0615,
-              "d_ci_upper": 0.6399
+              "tech_mean": 3.2543,
+              "tech_mean_ci_lower": 3.051,
+              "tech_mean_ci_upper": 3.4576,
+              "nontech_mean": 3.0409,
+              "nontech_mean_ci_lower": 2.9269,
+              "nontech_mean_ci_upper": 3.1548,
+              "d": 0.2594,
+              "d_ci_lower": -0.0211,
+              "d_ci_upper": 0.5319
             }
           }
         },
         "large_vs_small": {
-          "large_n": 45,
-          "small_medium_n": 204,
+          "large_n": 49,
+          "small_medium_n": 218,
           "constructs": {
             "barriers": {
-              "large_mean": 3.0743,
-              "large_mean_ci_lower": 2.8626,
-              "large_mean_ci_upper": 3.2859,
-              "small_medium_mean": 2.8514,
-              "small_medium_mean_ci_lower": 2.7514,
-              "small_medium_mean_ci_upper": 2.9515,
-              "d": 0.309,
-              "d_ci_lower": -0.0206,
-              "d_ci_upper": 0.6398
+              "large_mean": 3.0739,
+              "large_mean_ci_lower": 2.87,
+              "large_mean_ci_upper": 3.2777,
+              "small_medium_mean": 2.833,
+              "small_medium_mean_ci_lower": 2.7359,
+              "small_medium_mean_ci_upper": 2.9301,
+              "d": 0.3325,
+              "d_ci_lower": 0.0285,
+              "d_ci_upper": 0.6403
             },
             "readiness": {
-              "large_mean": 2.9594,
-              "large_mean_ci_lower": 2.7516,
-              "large_mean_ci_upper": 3.1672,
-              "small_medium_mean": 3.0817,
-              "small_medium_mean_ci_lower": 2.991,
-              "small_medium_mean_ci_upper": 3.1723,
-              "d": -0.1844,
-              "d_ci_lower": -0.5345,
-              "d_ci_upper": 0.1431
+              "large_mean": 3.0299,
+              "large_mean_ci_lower": 2.8189,
+              "large_mean_ci_upper": 3.241,
+              "small_medium_mean": 3.0962,
+              "small_medium_mean_ci_lower": 3.007,
+              "small_medium_mean_ci_upper": 3.1855,
+              "d": -0.0973,
+              "d_ci_lower": -0.4285,
+              "d_ci_upper": 0.2225
             }
           }
         }
@@ -693,154 +693,154 @@
         "by_role": [
           {
             "group": "Technical",
-            "n": 57,
-            "barrier_mean": 2.8171,
-            "readiness_mean": 3.364,
-            "maturity_mean": 3.2741
+            "n": 58,
+            "barrier_mean": 2.7982,
+            "readiness_mean": 3.3567,
+            "maturity_mean": 3.2543
           },
           {
             "group": "Non-Technical",
-            "n": 192,
-            "barrier_mean": 2.9138,
-            "readiness_mean": 2.9692,
-            "maturity_mean": 3.0016
+            "n": 209,
+            "barrier_mean": 2.8991,
+            "readiness_mean": 3.0084,
+            "maturity_mean": 3.0409
           }
         ],
         "by_org_size": [
           {
             "group": "Small (<500)",
-            "n": 120,
-            "barrier_mean": 2.7904,
-            "readiness_mean": 3.1008,
-            "maturity_mean": 2.9885
+            "n": 129,
+            "barrier_mean": 2.7749,
+            "readiness_mean": 3.1047,
+            "maturity_mean": 2.9806
           },
           {
             "group": "Medium (500-4999)",
-            "n": 84,
-            "barrier_mean": 2.9387,
-            "readiness_mean": 3.0543,
-            "maturity_mean": 3.1467
+            "n": 89,
+            "barrier_mean": 2.9171,
+            "readiness_mean": 3.0839,
+            "maturity_mean": 3.1846
           },
           {
             "group": "Large (5000+)",
-            "n": 45,
-            "barrier_mean": 3.0743,
-            "readiness_mean": 2.9594,
-            "maturity_mean": 3.1108
+            "n": 49,
+            "barrier_mean": 3.0739,
+            "readiness_mean": 3.0299,
+            "maturity_mean": 3.191
           }
         ]
       },
       "inferential": {
         "t_tests_tech_vs_nontech": {
-          "tech_n": 57,
-          "nontech_n": 192,
+          "tech_n": 58,
+          "nontech_n": 209,
           "constructs": {
             "barriers": {
-              "t": -0.8801,
-              "p": 0.3811,
-              "df": 91.19,
-              "mean_diff_ci_lower": -0.315,
-              "mean_diff_ci_upper": 0.1216,
+              "t": -0.9243,
+              "p": 0.3578,
+              "df": 90.06,
+              "mean_diff_ci_lower": -0.3177,
+              "mean_diff_ci_upper": 0.1159,
               "sig": false
             },
             "readiness": {
-              "t": 4.102,
-              "p": 0.0001,
-              "df": 92.99,
-              "mean_diff_ci_lower": 0.2037,
-              "mean_diff_ci_upper": 0.586,
+              "t": 3.6552,
+              "p": 0.0004,
+              "df": 96.08,
+              "mean_diff_ci_lower": 0.1592,
+              "mean_diff_ci_upper": 0.5375,
               "sig": true
             },
             "maturity": {
-              "t": 2.3304,
-              "p": 0.0219,
-              "df": 96.29,
-              "mean_diff_ci_lower": 0.0404,
-              "mean_diff_ci_upper": 0.5046,
-              "sig": true
+              "t": 1.8273,
+              "p": 0.0707,
+              "df": 97.19,
+              "mean_diff_ci_lower": -0.0184,
+              "mean_diff_ci_upper": 0.4453,
+              "sig": false
             }
           }
         },
         "t_tests_large_vs_small": {
-          "large_n": 45,
-          "small_medium_n": 204,
+          "large_n": 49,
+          "small_medium_n": 218,
           "constructs": {
             "barriers": {
-              "t": 1.9102,
-              "p": 0.0604,
-              "df": 66.16,
-              "mean_diff_ci_lower": -0.0101,
-              "mean_diff_ci_upper": 0.4557,
-              "sig": false
+              "t": 2.1371,
+              "p": 0.036,
+              "df": 72.47,
+              "mean_diff_ci_lower": 0.0162,
+              "mean_diff_ci_upper": 0.4655,
+              "sig": true
             },
             "readiness": {
-              "t": -1.0832,
-              "p": 0.2829,
-              "df": 62.7,
-              "mean_diff_ci_lower": -0.3479,
-              "mean_diff_ci_upper": 0.1033,
+              "t": -0.5799,
+              "p": 0.5639,
+              "df": 67.02,
+              "mean_diff_ci_lower": -0.2945,
+              "mean_diff_ci_upper": 0.1619,
               "sig": false
             },
             "maturity": {
-              "t": 0.4018,
-              "p": 0.6892,
-              "df": 60.73,
-              "mean_diff_ci_lower": -0.2272,
-              "mean_diff_ci_upper": 0.3415,
+              "t": 0.9062,
+              "p": 0.3681,
+              "df": 66.28,
+              "mean_diff_ci_lower": -0.153,
+              "mean_diff_ci_upper": 0.4073,
               "sig": false
             }
           }
         },
         "anova_by_role": {
           "groups": ["Technical", "Non-Technical"],
-          "group_ns": [57, 192],
+          "group_ns": [58, 209],
           "constructs": {
             "barriers": {
-              "f": 0.7818,
-              "p": 0.3775,
+              "f": 0.8688,
+              "p": 0.3521,
               "df_between": 1,
-              "df_within": 247,
+              "df_within": 265,
               "sig": false
             },
             "readiness": {
-              "f": 16.5462,
-              "p": 0.0001,
+              "f": 12.4128,
+              "p": 0.0005,
               "df_between": 1,
-              "df_within": 247,
+              "df_within": 265,
               "sig": true
             },
             "maturity": {
-              "f": 5.1079,
-              "p": 0.0247,
+              "f": 3.0557,
+              "p": 0.0816,
               "df_between": 1,
-              "df_within": 247,
-              "sig": true
+              "df_within": 265,
+              "sig": false
             }
           }
         },
         "anova_by_org_size": {
           "groups": ["Small (<500)", "Medium (500-4999)", "Large (5000+)"],
-          "group_ns": [120, 84, 45],
+          "group_ns": [129, 89, 49],
           "constructs": {
             "barriers": {
-              "f": 2.8165,
-              "p": 0.0617,
+              "f": 3.2393,
+              "p": 0.0408,
               "df_between": 2,
-              "df_within": 246,
-              "sig": false
+              "df_within": 264,
+              "sig": true
             },
             "readiness": {
-              "f": 0.7463,
-              "p": 0.4752,
+              "f": 0.2134,
+              "p": 0.808,
               "df_between": 2,
-              "df_within": 246,
+              "df_within": 264,
               "sig": false
             },
             "maturity": {
-              "f": 1.0441,
-              "p": 0.3536,
+              "f": 2.0971,
+              "p": 0.1249,
               "df_between": 2,
-              "df_within": 246,
+              "df_within": 264,
               "sig": false
             }
           }
@@ -850,44 +850,44 @@
     "prolific_accepted": {
       "demographics": {
         "roles": {
-          "Other": 106,
-          "CIO": 61,
-          "CEO": 60,
-          "COO": 55,
-          "CSO": 37,
-          "CTO": 30,
+          "Other": 112,
+          "CEO": 72,
+          "CIO": 63,
+          "COO": 58,
+          "CSO": 38,
+          "CTO": 34,
+          "CFO": 32,
           "CRO": 30,
-          "CHRO": 28,
-          "CFO": 28,
+          "CHRO": 29,
           "CMO": 26,
           "CISO": 8
         },
         "org_sizes": {
-          "<100": 81,
-          "100-499": 141,
-          "500-999": 68,
-          "1000-4999": 86,
-          "5000-9999": 37,
-          "10000+": 56
+          "<100": 88,
+          "100-499": 148,
+          "500-999": 73,
+          "1000-4999": 89,
+          "5000-9999": 41,
+          "10000+": 63
         },
         "profit_models": {
-          "For-Profit": 335,
+          "For-Profit": 363,
           "Non-Profit": 82,
-          "Government/Public Sector": 52
+          "Government/Public Sector": 57
         },
         "tech_vs_nontech": {
-          "technical": 104,
-          "non_technical": 365,
+          "technical": 110,
+          "non_technical": 392,
           "other": 0
         },
         "other_roles": {
-          "total": 106,
+          "total": 112,
           "categories": {
             "Director": 45,
-            "Uncategorized": 18,
-            "VP / SVP": 18,
-            "Owner / Founder / President": 9,
-            "Manager / Program Lead": 7,
+            "VP / SVP": 21,
+            "Uncategorized": 19,
+            "Owner / Founder / President": 10,
+            "Manager / Program Lead": 8,
             "C-Suite Adjacent": 7,
             "Technical Specialist": "<5"
           }
@@ -895,69 +895,69 @@
       },
       "effect_sizes": {
         "tech_vs_nontech": {
-          "tech_n": 104,
-          "nontech_n": 365,
+          "tech_n": 110,
+          "nontech_n": 392,
           "constructs": {
             "barriers": {
-              "tech_mean": 2.885,
-              "tech_mean_ci_lower": 2.7409,
-              "tech_mean_ci_upper": 3.0292,
-              "nontech_mean": 2.8964,
-              "nontech_mean_ci_lower": 2.8223,
-              "nontech_mean_ci_upper": 2.9705,
-              "d": -0.0157,
-              "d_ci_lower": -0.2319,
-              "d_ci_upper": 0.2037
+              "tech_mean": 2.8866,
+              "tech_mean_ci_lower": 2.7476,
+              "tech_mean_ci_upper": 3.0256,
+              "nontech_mean": 2.8889,
+              "nontech_mean_ci_lower": 2.8174,
+              "nontech_mean_ci_upper": 2.9603,
+              "d": -0.0032,
+              "d_ci_lower": -0.2138,
+              "d_ci_upper": 0.2099
             },
             "readiness": {
-              "tech_mean": 3.389,
-              "tech_mean_ci_lower": 3.2694,
-              "tech_mean_ci_upper": 3.5085,
-              "nontech_mean": 3.0123,
-              "nontech_mean_ci_lower": 2.9465,
-              "nontech_mean_ci_upper": 3.0781,
-              "d": 0.5944,
-              "d_ci_lower": 0.374,
-              "d_ci_upper": 0.8214
+              "tech_mean": 3.3774,
+              "tech_mean_ci_lower": 3.2623,
+              "tech_mean_ci_upper": 3.4925,
+              "nontech_mean": 3.0307,
+              "nontech_mean_ci_lower": 2.9655,
+              "nontech_mean_ci_upper": 3.096,
+              "d": 0.5358,
+              "d_ci_lower": 0.3329,
+              "d_ci_upper": 0.7598
             },
             "maturity": {
-              "tech_mean": 3.3384,
-              "tech_mean_ci_lower": 3.1897,
-              "tech_mean_ci_upper": 3.487,
-              "nontech_mean": 3.0569,
-              "nontech_mean_ci_lower": 2.9764,
-              "nontech_mean_ci_upper": 3.1373,
-              "d": 0.3621,
-              "d_ci_lower": 0.1351,
-              "d_ci_upper": 0.5827
+              "tech_mean": 3.3188,
+              "tech_mean_ci_lower": 3.1733,
+              "tech_mean_ci_upper": 3.4643,
+              "nontech_mean": 3.0759,
+              "nontech_mean_ci_lower": 2.9971,
+              "nontech_mean_ci_upper": 3.1546,
+              "d": 0.3083,
+              "d_ci_lower": 0.106,
+              "d_ci_upper": 0.525
             }
           }
         },
         "large_vs_small": {
-          "large_n": 93,
-          "small_medium_n": 376,
+          "large_n": 104,
+          "small_medium_n": 398,
           "constructs": {
             "barriers": {
-              "large_mean": 2.9422,
-              "large_mean_ci_lower": 2.8003,
-              "large_mean_ci_upper": 3.0841,
-              "small_medium_mean": 2.8819,
-              "small_medium_mean_ci_lower": 2.8077,
-              "small_medium_mean_ci_upper": 2.9562,
-              "d": 0.0832,
-              "d_ci_lower": -0.1334,
-              "d_ci_upper": 0.2985
+              "large_mean": 2.9275,
+              "large_mean_ci_lower": 2.7941,
+              "large_mean_ci_upper": 3.0609,
+              "small_medium_mean": 2.8781,
+              "small_medium_mean_ci_lower": 2.806,
+              "small_medium_mean_ci_upper": 2.9503,
+              "d": 0.0682,
+              "d_ci_lower": -0.1578,
+              "d_ci_upper": 0.2882
             },
             "readiness": {
-              "large_mean": 3.0907,
-              "large_mean_ci_lower": 2.948,
-              "large_mean_ci_upper": 3.2334,
-              "small_medium_mean": 3.0971,
-              "small_medium_mean_ci_lower": 3.0319,
-              "small_medium_mean_ci_upper": 3.1623,
-              "d": -0.0098,
-              "d_ci_lower": -0.2418,
-              "d_ci_upper": 0.2463
+              "large_mean": 3.1134,
+              "large_mean_ci_lower": 2.9747,
+              "large_mean_ci_upper": 3.2521,
+              "small_medium_mean": 3.1049,
+              "small_medium_mean_ci_lower": 3.041,
+              "small_medium_mean_ci_upper": 3.1689,
+              "d": 0.0128,
+              "d_ci_lower": -0.2159,
+              "d_ci_upper": 0.2401
             }
           }
         }
@@ -966,154 +966,154 @@
         "by_role": [
           {
             "group": "Technical",
-            "n": 104,
-            "barrier_mean": 2.885,
-            "readiness_mean": 3.389,
-            "maturity_mean": 3.3384
+            "n": 110,
+            "barrier_mean": 2.8866,
+            "readiness_mean": 3.3774,
+            "maturity_mean": 3.3188
           },
           {
             "group": "Non-Technical",
-            "n": 365,
-            "barrier_mean": 2.8964,
-            "readiness_mean": 3.0123,
-            "maturity_mean": 3.0569
+            "n": 392,
+            "barrier_mean": 2.8889,
+            "readiness_mean": 3.0307,
+            "maturity_mean": 3.0759
           }
         ],
         "by_org_size": [
           {
             "group": "Small (<500)",
-            "n": 222,
-            "barrier_mean": 2.8364,
-            "readiness_mean": 3.0585,
-            "maturity_mean": 3.008
+            "n": 236,
+            "barrier_mean": 2.8329,
+            "readiness_mean": 3.0592,
+            "maturity_mean": 2.9985
           },
           {
             "group": "Medium (500-4999)",
-            "n": 154,
-            "barrier_mean": 2.9476,
-            "readiness_mean": 3.1528,
-            "maturity_mean": 3.2136
+            "n": 162,
+            "barrier_mean": 2.944,
+            "readiness_mean": 3.1715,
+            "maturity_mean": 3.2338
           },
           {
             "group": "Large (5000+)",
-            "n": 93,
-            "barrier_mean": 2.9422,
-            "readiness_mean": 3.0907,
-            "maturity_mean": 3.2289
+            "n": 104,
+            "barrier_mean": 2.9275,
+            "readiness_mean": 3.1134,
+            "maturity_mean": 3.2623
           }
         ]
       },
       "inferential": {
         "t_tests_tech_vs_nontech": {
-          "tech_n": 104,
-          "nontech_n": 365,
+          "tech_n": 110,
+          "nontech_n": 392,
           "constructs": {
             "barriers": {
-              "t": -0.1388,
-              "p": 0.8898,
-              "df": 162.42,
-              "mean_diff_ci_lower": -0.173,
-              "mean_diff_ci_upper": 0.1503,
+              "t": -0.0291,
+              "p": 0.9768,
+              "df": 171.99,
+              "mean_diff_ci_lower": -0.1582,
+              "mean_diff_ci_upper": 0.1536,
               "sig": false
             },
             "readiness": {
-              "t": 5.4636,
+              "t": 5.1821,
               "p": 0.0,
-              "df": 171.56,
-              "mean_diff_ci_lower": 0.2406,
-              "mean_diff_ci_upper": 0.5127,
+              "df": 186.26,
+              "mean_diff_ci_lower": 0.2147,
+              "mean_diff_ci_upper": 0.4786,
               "sig": true
             },
             "maturity": {
-              "t": 3.2975,
-              "p": 0.0012,
-              "df": 169.22,
-              "mean_diff_ci_lower": 0.113,
-              "mean_diff_ci_upper": 0.45,
+              "t": 2.9049,
+              "p": 0.0041,
+              "df": 179.08,
+              "mean_diff_ci_lower": 0.0779,
+              "mean_diff_ci_upper": 0.4079,
               "sig": true
             }
           }
         },
         "t_tests_large_vs_small": {
-          "large_n": 93,
-          "small_medium_n": 376,
+          "large_n": 104,
+          "small_medium_n": 398,
           "constructs": {
             "barriers": {
-              "t": 0.7456,
-              "p": 0.4571,
-              "df": 147.79,
-              "mean_diff_ci_lower": -0.0994,
-              "mean_diff_ci_upper": 0.2199,
+              "t": 0.6437,
+              "p": 0.5206,
+              "df": 169.58,
+              "mean_diff_ci_lower": -0.1019,
+              "mean_diff_ci_upper": 0.2006,
               "sig": false
             },
             "readiness": {
-              "t": -0.081,
-              "p": 0.9356,
-              "df": 133.84,
-              "mean_diff_ci_lower": -0.1629,
-              "mean_diff_ci_upper": 0.1501,
+              "t": 0.1097,
+              "p": 0.9128,
+              "df": 150.52,
+              "mean_diff_ci_lower": -0.1439,
+              "mean_diff_ci_upper": 0.1609,
               "sig": false
             },
             "maturity": {
-              "t": 1.4264,
-              "p": 0.1561,
-              "df": 132.7,
-              "mean_diff_ci_lower": -0.0528,
-              "mean_diff_ci_upper": 0.3262,
+              "t": 1.8435,
+              "p": 0.0672,
+              "df": 152.34,
+              "mean_diff_ci_lower": -0.012,
+              "mean_diff_ci_upper": 0.3482,
               "sig": false
             }
           }
         },
         "anova_by_role": {
           "groups": ["Technical", "Non-Technical"],
-          "group_ns": [104, 365],
+          "group_ns": [110, 392],
           "constructs": {
             "barriers": {
-              "f": 0.0199,
-              "p": 0.8878,
+              "f": 0.0009,
+              "p": 0.9765,
               "df_between": 1,
-              "df_within": 467,
+              "df_within": 500,
               "sig": false
             },
             "readiness": {
-              "f": 28.5944,
+              "f": 24.6629,
               "p": 0.0,
               "df_between": 1,
-              "df_within": 467,
+              "df_within": 500,
               "sig": true
             },
             "maturity": {
-              "f": 10.6103,
-              "p": 0.0012,
+              "f": 8.1652,
+              "p": 0.0044,
               "df_between": 1,
-              "df_within": 467,
+              "df_within": 500,
               "sig": true
             }
           }
         },
         "anova_by_org_size": {
           "groups": ["Small (<500)", "Medium (500-4999)", "Large (5000+)"],
-          "group_ns": [222, 154, 93],
+          "group_ns": [236, 162, 104],
           "constructs": {
             "barriers": {
-              "f": 1.3348,
-              "p": 0.2642,
+              "f": 1.3301,
+              "p": 0.2654,
               "df_between": 2,
-              "df_within": 466,
+              "df_within": 499,
               "sig": false
             },
             "readiness": {
-              "f": 0.9541,
-              "p": 0.3859,
+              "f": 1.3903,
+              "p": 0.25,
               "df_between": 2,
-              "df_within": 466,
+              "df_within": 499,
               "sig": false
             },
             "maturity": {
-              "f": 4.3024,
-              "p": 0.0141,
+              "f": 6.197,
+              "p": 0.0022,
               "df_between": 2,
-              "df_within": 466,
+              "df_within": 499,
               "sig": true
             }
           }
@@ -1123,114 +1123,114 @@
     "v2_finished": {
       "demographics": {
         "roles": {
-          "Other": 144,
-          "CEO": 115,
-          "CIO": 102,
-          "COO": 76,
-          "CTO": 65,
-          "CSO": 51,
-          "CFO": 50,
-          "CRO": 46,
-          "CHRO": 41,
-          "CMO": 39,
+          "Other": 156,
+          "CEO": 140,
+          "CIO": 105,
+          "COO": 80,
+          "CTO": 68,
+          "CFO": 58,
+          "CSO": 52,
+          "CRO": 47,
+          "CHRO": 42,
+          "CMO": 41,
           "CISO": 13
         },
         "org_sizes": {
-          "<100": 118,
-          "100-499": 221,
-          "500-999": 118,
-          "1000-4999": 137,
-          "5000-9999": 58,
-          "10000+": 90
+          "<100": 135,
+          "100-499": 230,
+          "500-999": 126,
+          "1000-4999": 147,
+          "5000-9999": 63,
+          "10000+": 101
         },
         "profit_models": {
-          "For-Profit": 544,
-          "Non-Profit": 116,
-          "Government/Public Sector": 82
+          "For-Profit": 595,
+          "Non-Profit": 120,
+          "Government/Public Sector": 87
         },
         "tech_vs_nontech": {
-          "technical": 186,
-          "non_technical": 556,
+          "technical": 192,
+          "non_technical": 610,
           "other": 0
         },
         "other_roles": {
-          "total": 144,
+          "total": 156,
           "categories": {
             "Director": 58,
-            "VP / SVP": 25,
-            "Uncategorized": 24,
-            "Manager / Program Lead": 12,
+            "VP / SVP": 32,
+            "Uncategorized": 26,
+            "Manager / Program Lead": 14,
+            "Owner / Founder / President": 12,
             "C-Suite Adjacent": 11,
-            "Owner / Founder / President": 11,
             "Technical Specialist": "<5"
           }
         }
       },
       "effect_sizes": {
         "tech_vs_nontech": {
-          "tech_n": 186,
-          "nontech_n": 556,
+          "tech_n": 192,
+          "nontech_n": 610,
           "constructs": {
             "barriers": {
-              "tech_mean": 2.8574,
-              "tech_mean_ci_lower": 2.7389,
-              "tech_mean_ci_upper": 2.976,
-              "nontech_mean": 2.9116,
-              "nontech_mean_ci_lower": 2.8476,
-              "nontech_mean_ci_upper": 2.9757,
-              "d": -0.0694,
-              "d_ci_lower": -0.2358,
-              "d_ci_upper": 0.0985
+              "tech_mean": 2.8577,
+              "tech_mean_ci_lower": 2.7418,
+              "tech_mean_ci_upper": 2.9736,
+              "nontech_mean": 2.9059,
+              "nontech_mean_ci_lower": 2.845,
+              "nontech_mean_ci_upper": 2.9669,
+              "d": -0.0621,
+              "d_ci_lower": -0.2254,
+              "d_ci_upper": 0.1094
             },
             "readiness": {
-              "tech_mean": 3.4687,
-              "tech_mean_ci_lower": 3.37,
-              "tech_mean_ci_upper": 3.5673,
-              "nontech_mean": 3.1204,
-              "nontech_mean_ci_lower": 3.061,
-              "nontech_mean_ci_upper": 3.1798,
-              "d": 0.4949,
-              "d_ci_lower": 0.3342,
-              "d_ci_upper": 0.6614
+              "tech_mean": 3.4549,
+              "tech_mean_ci_lower": 3.3582,
+              "tech_mean_ci_upper": 3.5516,
+              "nontech_mean": 3.135,
+              "nontech_mean_ci_lower": 3.0777,
+              "nontech_mean_ci_upper": 3.1923,
+              "d": 0.4509,
+              "d_ci_lower": 0.2965,
+              "d_ci_upper": 0.6118
             },
             "maturity": {
-              "tech_mean": 3.451,
-              "tech_mean_ci_lower": 3.3393,
-              "tech_mean_ci_upper": 3.5628,
-              "nontech_mean": 3.1577,
-              "nontech_mean_ci_lower": 3.0907,
-              "nontech_mean_ci_upper": 3.2247,
-              "d": 0.3693,
-              "d_ci_lower": 0.2055,
-              "d_ci_upper": 0.537
+              "tech_mean": 3.4356,
+              "tech_mean_ci_lower": 3.3249,
+              "tech_mean_ci_upper": 3.5462,
+              "nontech_mean": 3.16,
+              "nontech_mean_ci_lower": 3.0955,
+              "nontech_mean_ci_upper": 3.2245,
+              "d": 0.344,
+              "d_ci_lower": 0.1855,
+              "d_ci_upper": 0.509
             }
           }
         },
         "large_vs_small": {
-          "large_n": 148,
-          "small_medium_n": 594,
+          "large_n": 164,
+          "small_medium_n": 638,
           "constructs": {
             "barriers": {
-              "large_mean": 2.926,
-              "large_mean_ci_lower": 2.8012,
-              "large_mean_ci_upper": 3.0509,
-              "small_medium_mean": 2.8911,
-              "small_medium_mean_ci_lower": 2.8278,
-              "small_medium_mean_ci_upper": 2.9544,
-              "d": 0.0447,
-              "d_ci_lower": -0.1342,
-              "d_ci_upper": 0.2159
+              "large_mean": 2.9084,
+              "large_mean_ci_lower": 2.7899,
+              "large_mean_ci_upper": 3.0268,
+              "small_medium_mean": 2.8908,
+              "small_medium_mean_ci_lower": 2.8302,
+              "small_medium_mean_ci_upper": 2.9515,
+              "d": 0.0225,
+              "d_ci_lower": -0.1441,
+              "d_ci_upper": 0.1899
             },
             "readiness": {
-              "large_mean": 3.2189,
-              "large_mean_ci_lower": 3.0983,
-              "large_mean_ci_upper": 3.3395,
-              "small_medium_mean": 3.2049,
-              "small_medium_mean_ci_lower": 3.1471,
-              "small_medium_mean_ci_upper": 3.2626,
-              "d": 0.0195,
-              "d_ci_lower": -0.1647,
-              "d_ci_upper": 0.2146
+              "large_mean": 3.246,
+              "large_mean_ci_lower": 3.1294,
+              "large_mean_ci_upper": 3.3626,
+              "small_medium_mean": 3.2027,
+              "small_medium_mean_ci_lower": 3.147,
+              "small_medium_mean_ci_upper": 3.2583,
+              "d": 0.06,
+              "d_ci_lower": -0.1141,
+              "d_ci_upper": 0.2377
             }
           }
         }
@@ -1239,154 +1239,154 @@
         "by_role": [
           {
             "group": "Technical",
-            "n": 186,
-            "barrier_mean": 2.8574,
-            "readiness_mean": 3.4687,
-            "maturity_mean": 3.451
+            "n": 192,
+            "barrier_mean": 2.8577,
+            "readiness_mean": 3.4549,
+            "maturity_mean": 3.4356
           },
           {
             "group": "Non-Technical",
-            "n": 556,
-            "barrier_mean": 2.9116,
-            "readiness_mean": 3.1204,
-            "maturity_mean": 3.1577
+            "n": 610,
+            "barrier_mean": 2.9059,
+            "readiness_mean": 3.135,
+            "maturity_mean": 3.16
           }
         ],
         "by_org_size": [
           {
             "group": "Small (<500)",
-            "n": 339,
-            "barrier_mean": 2.82,
-            "readiness_mean": 3.1264,
-            "maturity_mean": 3.0851
+            "n": 365,
+            "barrier_mean": 2.822,
+            "readiness_mean": 3.1165,
+            "maturity_mean": 3.0598
           },
           {
             "group": "Medium (500-4999)",
-            "n": 255,
-            "barrier_mean": 2.9857,
-            "readiness_mean": 3.3094,
-            "maturity_mean": 3.3801
+            "n": 273,
+            "barrier_mean": 2.9829,
+            "readiness_mean": 3.318,
+            "maturity_mean": 3.3855
           },
           {
             "group": "Large (5000+)",
-            "n": 148,
-            "barrier_mean": 2.926,
-            "readiness_mean": 3.2189,
-            "maturity_mean": 3.3093
+            "n": 164,
+            "barrier_mean": 2.9084,
+            "readiness_mean": 3.246,
+            "maturity_mean": 3.3302
           }
         ]
       },
       "inferential": {
         "t_tests_tech_vs_nontech": {
-          "tech_n": 186,
-          "nontech_n": 556,
+          "tech_n": 192,
+          "nontech_n": 610,
           "constructs": {
             "barriers": {
-              "t": -0.793,
-              "p": 0.4284,
-              "df": 299.9,
-              "mean_diff_ci_lower": -0.1887,
-              "mean_diff_ci_upper": 0.0803,
+              "t": -0.7257,
+              "p": 0.4686,
+              "df": 303.36,
+              "mean_diff_ci_lower": -0.1789,
+              "mean_diff_ci_upper": 0.0825,
               "sig": false
             },
             "readiness": {
-              "t": 5.9596,
+              "t": 5.6063,
               "p": 0.0,
-              "df": 328.71,
-              "mean_diff_ci_lower": 0.2333,
-              "mean_diff_ci_upper": 0.4632,
+              "df": 335.41,
+              "mean_diff_ci_lower": 0.2076,
+              "mean_diff_ci_upper": 0.4321,
               "sig": true
             },
             "maturity": {
-              "t": 4.4371,
+              "t": 4.2404,
               "p": 0.0,
-              "df": 327.36,
-              "mean_diff_ci_lower": 0.1633,
-              "mean_diff_ci_upper": 0.4234,
+              "df": 330.42,
+              "mean_diff_ci_lower": 0.1477,
+              "mean_diff_ci_upper": 0.4034,
               "sig": true
             }
           }
         },
         "t_tests_large_vs_small": {
-          "large_n": 148,
-          "small_medium_n": 594,
+          "large_n": 164,
+          "small_medium_n": 638,
           "constructs": {
             "barriers": {
-              "t": 0.4925,
-              "p": 0.6228,
-              "df": 229.66,
-              "mean_diff_ci_lower": -0.1048,
-              "mean_diff_ci_upper": 0.1747,
+              "t": 0.2596,
+              "p": 0.7954,
+              "df": 256.45,
+              "mean_diff_ci_lower": -0.1153,
+              "mean_diff_ci_upper": 0.1504,
               "sig": false
             },
             "readiness": {
-              "t": 0.2075,
-              "p": 0.8358,
-              "df": 220.16,
-              "mean_diff_ci_lower": -0.1194,
-              "mean_diff_ci_upper": 0.1476,
+              "t": 0.6622,
+              "p": 0.5085,
+              "df": 243.34,
+              "mean_diff_ci_lower": -0.0856,
+              "mean_diff_ci_upper": 0.1724,
               "sig": false
             },
             "maturity": {
-              "t": 1.2824,
-              "p": 0.2011,
-              "df": 218.27,
-              "mean_diff_ci_lower": -0.0524,
-              "mean_diff_ci_upper": 0.2479,
+              "t": 1.8142,
+              "p": 0.0709,
+              "df": 247.04,
+              "mean_diff_ci_lower": -0.0112,
+              "mean_diff_ci_upper": 0.2737,
               "sig": false
             }
           }
         },
         "anova_by_role": {
           "groups": ["Technical", "Non-Technical"],
-          "group_ns": [186, 556],
+          "group_ns": [192, 610],
           "constructs": {
             "barriers": {
-              "f": 0.6685,
-              "p": 0.4138,
+              "f": 0.5601,
+              "p": 0.4545,
               "df_between": 1,
-              "df_within": 738,
+              "df_within": 798,
               "sig": false
             },
             "readiness": {
-              "f": 33.9533,
+              "f": 29.5323,
               "p": 0.0,
               "df_between": 1,
-              "df_within": 736,
+              "df_within": 796,
               "sig": true
             },
             "maturity": {
-              "f": 18.907,
+              "f": 17.1955,
               "p": 0.0,
               "df_between": 1,
-              "df_within": 736,
+              "df_within": 796,
               "sig": true
             }
           }
         },
         "anova_by_org_size": {
           "groups": ["Small (<500)", "Medium (500-4999)", "Large (5000+)"],
-          "group_ns": [339, 255, 148],
+          "group_ns": [365, 273, 164],
           "constructs": {
             "barriers": {
-              "f": 3.4088,
-              "p": 0.0336,
+              "f": 3.3958,
+              "p": 0.034,
               "df_between": 2,
-              "df_within": 737,
+              "df_within": 797,
               "sig": true
             },
             "readiness": {
-              "f": 4.7464,
-              "p": 0.009,
+              "f": 6.3621,
+              "p": 0.0018,
               "df_between": 2,
-              "df_within": 735,
+              "df_within": 795,
               "sig": true
             },
             "maturity": {
-              "f": 10.8848,
+              "f": 14.7845,
               "p": 0.0,
               "df_between": 2,
-              "df_within": 735,
+              "df_within": 795,
               "sig": true
             }
           }
@@ -1396,115 +1396,115 @@
     "v2_all": {
       "demographics": {
         "roles": {
-          "Other": 150,
-          "CEO": 116,
-          "CIO": 105,
-          "Unknown": 95,
-          "COO": 78,
-          "CTO": 66,
-          "CSO": 53,
-          "CFO": 51,
-          "CRO": 47,
-          "CHRO": 43,
-          "CMO": 39,
+          "Other": 163,
+          "CEO": 142,
+          "CIO": 108,
+          "Unknown": 96,
+          "COO": 82,
+          "CTO": 69,
+          "CFO": 59,
+          "CSO": 54,
+          "CRO": 48,
+          "CHRO": 44,
+          "CMO": 41,
           "CISO": 13
         },
         "org_sizes": {
-          "<100": 121,
-          "100-499": 228,
-          "500-999": 122,
-          "1000-4999": 138,
-          "5000-9999": 60,
-          "10000+": 92
+          "<100": 139,
+          "100-499": 237,
+          "500-999": 130,
+          "1000-4999": 148,
+          "5000-9999": 65,
+          "10000+": 104
         },
         "profit_models": {
-          "For-Profit": 560,
-          "Non-Profit": 119,
-          "Government/Public Sector": 82
+          "For-Profit": 613,
+          "Non-Profit": 123,
+          "Government/Public Sector": 87
         },
         "tech_vs_nontech": {
-          "technical": 191,
-          "non_technical": 570,
-          "other": 95
+          "technical": 197,
+          "non_technical": 626,
+          "other": 96
         },
         "other_roles": {
-          "total": 150,
+          "total": 163,
           "categories": {
             "Director": 61,
-            "Uncategorized": 27,
-            "VP / SVP": 25,
-            "Manager / Program Lead": 12,
+            "VP / SVP": 32,
+            "Uncategorized": 30,
+            "Manager / Program Lead": 14,
+            "Owner / Founder / President": 12,
             "C-Suite Adjacent": 11,
-            "Owner / Founder / President": 11,
             "Technical Specialist": "<5"
           }
         }
       },
       "effect_sizes": {
         "tech_vs_nontech": {
-          "tech_n": 191,
-          "nontech_n": 570,
+          "tech_n": 197,
+          "nontech_n": 626,
           "constructs": {
             "barriers": {
-              "tech_mean": 2.8622,
-              "tech_mean_ci_lower": 2.7457,
-              "tech_mean_ci_upper": 2.9788,
-              "nontech_mean": 2.9112,
-              "nontech_mean_ci_lower": 2.8474,
-              "nontech_mean_ci_upper": 2.9749,
-              "d": -0.0627,
-              "d_ci_lower": -0.2306,
-              "d_ci_upper": 0.1035
+              "tech_mean": 2.8624,
+              "tech_mean_ci_lower": 2.7483,
+              "tech_mean_ci_upper": 2.9764,
+              "nontech_mean": 2.9061,
+              "nontech_mean_ci_lower": 2.8455,
+              "nontech_mean_ci_upper": 2.9666,
+              "d": -0.0563,
+              "d_ci_lower": -0.2232,
+              "d_ci_upper": 0.1058
             },
             "readiness": {
-              "tech_mean": 3.4671,
-              "tech_mean_ci_lower": 3.369,
-              "tech_mean_ci_upper": 3.5653,
-              "nontech_mean": 3.1204,
-              "nontech_mean_ci_lower": 3.0613,
-              "nontech_mean_ci_upper": 3.1795,
-              "d": 0.4939,
-              "d_ci_lower": 0.3278,
-              "d_ci_upper": 0.6574
+              "tech_mean": 3.4535,
+              "tech_mean_ci_lower": 3.3573,
+              "tech_mean_ci_upper": 3.5497,
+              "nontech_mean": 3.135,
+              "nontech_mean_ci_lower": 3.0779,
+              "nontech_mean_ci_upper": 3.192,
+              "d": 0.45,
+              "d_ci_lower": 0.2958,
+              "d_ci_upper": 0.6017
             },
             "maturity": {
-              "tech_mean": 3.451,
-              "tech_mean_ci_lower": 3.3393,
-              "tech_mean_ci_upper": 3.5628,
-              "nontech_mean": 3.158,
-              "nontech_mean_ci_lower": 3.0911,
-              "nontech_mean_ci_upper": 3.2249,
-              "d": 0.3691,
-              "d_ci_lower": 0.2077,
-              "d_ci_upper": 0.5354
+              "tech_mean": 3.4356,
+              "tech_mean_ci_lower": 3.3249,
+              "tech_mean_ci_upper": 3.5462,
+              "nontech_mean": 3.1603,
+              "nontech_mean_ci_lower": 3.0959,
+              "nontech_mean_ci_upper": 3.2247,
+              "d": 0.3439,
+              "d_ci_lower": 0.1812,
+              "d_ci_upper": 0.5086
             }
           }
         },
         "large_vs_small": {
-          "large_n": 152,
-          "small_medium_n": 704,
+          "large_n": 169,
+          "small_medium_n": 750,
           "constructs": {
             "barriers": {
-              "large_mean": 2.9385,
-              "large_mean_ci_lower": 2.8154,
-              "large_mean_ci_upper": 3.0617,
-              "small_medium_mean": 2.8889,
-              "small_medium_mean_ci_lower": 2.826,
-              "small_medium_mean_ci_upper": 2.9517,
-              "d": 0.0637,
-              "d_ci_lower": -0.1187,
-              "d_ci_upper": 0.2467
+              "large_mean": 2.92,
+              "large_mean_ci_lower": 2.803,
+              "large_mean_ci_upper": 3.037,
+              "small_medium_mean": 2.8893,
+              "small_medium_mean_ci_lower": 2.829,
+              "small_medium_mean_ci_upper": 2.9495,
+              "d": 0.0396,
+              "d_ci_lower": -0.1388,
+              "d_ci_upper": 0.2111
             },
             "readiness": {
-              "large_mean": 3.2189,
-              "large_mean_ci_lower": 3.0983,
-              "large_mean_ci_upper": 3.3395,
-              "small_medium_mean": 3.2044,
-              "small_medium_mean_ci_lower": 3.1471,
-              "small_medium_mean_ci_upper": 3.2618,
-              "d": 0.0202,
-              "d_ci_lower": -0.1611,
-              "d_ci_upper": 0.2039
+              "large_mean": 3.246,
+              "large_mean_ci_lower": 3.1294,
+              "large_mean_ci_upper": 3.3626,
+              "small_medium_mean": 3.2023,
+              "small_medium_mean_ci_lower": 3.147,
+              "small_medium_mean_ci_upper": 3.2575,
+              "d": 0.0607,
+              "d_ci_lower": -0.1091,
+              "d_ci_upper": 0.2384
             }
           }
         }
@@ -1513,21 +1513,21 @@
         "by_role": [
           {
             "group": "Technical",
-            "n": 191,
-            "barrier_mean": 2.8622,
-            "readiness_mean": 3.4671,
-            "maturity_mean": 3.451
+            "n": 197,
+            "barrier_mean": 2.8624,
+            "readiness_mean": 3.4535,
+            "maturity_mean": 3.4356
           },
           {
             "group": "Non-Technical",
-            "n": 570,
-            "barrier_mean": 2.9112,
-            "readiness_mean": 3.1204,
-            "maturity_mean": 3.158
+            "n": 626,
+            "barrier_mean": 2.9061,
+            "readiness_mean": 3.135,
+            "maturity_mean": 3.1603
           },
           {
             "group": "Unclassified",
-            "n": 95,
+            "n": 96,
             "barrier_mean": null,
             "readiness_mean": null,
             "maturity_mean": null
@@ -1536,138 +1536,138 @@
         "by_org_size": [
           {
             "group": "Small (<500)",
-            "n": 349,
-            "barrier_mean": 2.8237,
-            "readiness_mean": 3.1261,
-            "maturity_mean": 3.0851
+            "n": 376,
+            "barrier_mean": 2.8266,
+            "readiness_mean": 3.1164,
+            "maturity_mean": 3.0598
           },
           {
             "group": "Medium (500-4999)",
-            "n": 260,
-            "barrier_mean": 2.9758,
-            "readiness_mean": 3.3092,
-            "maturity_mean": 3.3799
+            "n": 278,
+            "barrier_mean": 2.9736,
+            "readiness_mean": 3.3178,
+            "maturity_mean": 3.3853
           },
           {
             "group": "Large (5000+)",
-            "n": 152,
-            "barrier_mean": 2.9385,
-            "readiness_mean": 3.2189,
-            "maturity_mean": 3.3093
+            "n": 169,
+            "barrier_mean": 2.92,
+            "readiness_mean": 3.246,
+            "maturity_mean": 3.3302
           }
         ]
       },
       "inferential": {
         "t_tests_tech_vs_nontech": {
-          "tech_n": 191,
-          "nontech_n": 570,
+          "tech_n": 197,
+          "nontech_n": 626,
           "constructs": {
             "barriers": {
-              "t": -0.7259,
-              "p": 0.4684,
-              "df": 309.15,
-              "mean_diff_ci_lower": -0.1816,
-              "mean_diff_ci_upper": 0.0837,
+              "t": -0.6672,
+              "p": 0.5051,
+              "df": 312.07,
+              "mean_diff_ci_lower": -0.1727,
+              "mean_diff_ci_upper": 0.0852,
               "sig": false
             },
             "readiness": {
-              "t": 5.9634,
+              "t": 5.6099,
               "p": 0.0,
-              "df": 330.43,
-              "mean_diff_ci_lower": 0.2324,
-              "mean_diff_ci_upper": 0.4611,
+              "df": 337.2,
+              "mean_diff_ci_lower": 0.2068,
+              "mean_diff_ci_upper": 0.4302,
               "sig": true
             },
             "maturity": {
-              "t": 4.4343,
+              "t": 4.2378,
               "p": 0.0,
-              "df": 326.87,
-              "mean_diff_ci_lower": 0.163,
-              "mean_diff_ci_upper": 0.423,
+              "df": 329.97,
+              "mean_diff_ci_lower": 0.1475,
+              "mean_diff_ci_upper": 0.403,
               "sig": true
             }
           }
         },
         "t_tests_large_vs_small": {
-          "large_n": 152,
-          "small_medium_n": 704,
+          "large_n": 169,
+          "small_medium_n": 750,
           "constructs": {
             "barriers": {
-              "t": 0.709,
-              "p": 0.479,
-              "df": 235.45,
-              "mean_diff_ci_lower": -0.0884,
-              "mean_diff_ci_upper": 0.1877,
+              "t": 0.4603,
+              "p": 0.6457,
+              "df": 261.93,
+              "mean_diff_ci_lower": -0.1007,
+              "mean_diff_ci_upper": 0.1621,
               "sig": false
             },
             "readiness": {
-              "t": 0.2144,
-              "p": 0.8304,
-              "df": 219.18,
-              "mean_diff_ci_lower": -0.1188,
-              "mean_diff_ci_upper": 0.1478,
+              "t": 0.6691,
+              "p": 0.5041,
+              "df": 242.34,
+              "mean_diff_ci_lower": -0.0851,
+              "mean_diff_ci_upper": 0.1726,
               "sig": false
             },
             "maturity": {
-              "t": 1.2801,
-              "p": 0.2019,
-              "df": 218.02,
-              "mean_diff_ci_lower": -0.0526,
-              "mean_diff_ci_upper": 0.2476,
+              "t": 1.8118,
+              "p": 0.0712,
+              "df": 246.77,
+              "mean_diff_ci_lower": -0.0114,
+              "mean_diff_ci_upper": 0.2734,
               "sig": false
             }
           }
         },
         "anova_by_role": {
           "groups": ["Technical", "Non-Technical", "Unclassified"],
-          "group_ns": [191, 570, 95],
+          "group_ns": [197, 626, 96],
           "constructs": {
             "barriers": {
-              "f": 0.5561,
-              "p": 0.4561,
+              "f": 0.4703,
+              "p": 0.493,
               "df_between": 1,
-              "df_within": 749,
+              "df_within": 810,
               "sig": false
             },
             "readiness": {
-              "f": 34.0043,
+              "f": 29.572,
               "p": 0.0,
               "df_between": 1,
-              "df_within": 740,
+              "df_within": 800,
               "sig": true
             },
             "maturity": {
-              "f": 18.8991,
+              "f": 17.1873,
               "p": 0.0,
               "df_between": 1,
-              "df_within": 737,
+              "df_within": 797,
               "sig": true
             }
           }
         },
         "anova_by_org_size": {
           "groups": ["Small (<500)", "Medium (500-4999)", "Large (5000+)"],
-          "group_ns": [349, 260, 152],
+          "group_ns": [376, 278, 169],
           "constructs": {
             "barriers": {
-              "f": 3.0489,
-              "p": 0.048,
+              "f": 2.953,
+              "p": 0.0527,
               "df_between": 2,
-              "df_within": 748,
-              "sig": true
+              "df_within": 809,
+              "sig": false
             },
             "readiness": {
-              "f": 4.8065,
-              "p": 0.0084,
+              "f": 6.4306,
+              "p": 0.0017,
               "df_between": 2,
-              "df_within": 739,
+              "df_within": 799,
               "sig": true
             },
             "maturity": {
-              "f": 10.9061,
+              "f": 14.81,
               "p": 0.0,
               "df_between": 2,
-              "df_within": 736,
+              "df_within": 796,
               "sig": true
             }
           }
@@ -1679,21 +1679,21 @@
     "role": {
       "ok": true,
       "chi2": 2.81,
-      "p_value": 0.4221,
+      "p_value": 0.4215,
       "df": 3,
       "error": null
     },
     "organization_size": {
       "ok": true,
-      "chi2": 6.45,
-      "p_value": 0.9712,
+      "chi2": 5.87,
+      "p_value": 0.9818,
       "df": 15,
       "error": null
     },
     "profit_model": {
       "ok": true,
-      "chi2": 3.07,
-      "p_value": 0.8002,
+      "chi2": 3.49,
+      "p_value": 0.7448,
       "df": 6,
       "error": null
     },
@@ -1701,24 +1701,24 @@
       "labels": ["For-Profit", "Non-Profit", "Government/Public Sector"],
       "groups": {
         "Conservative Clean": {
-          "For-Profit": 108,
+          "For-Profit": 117,
           "Non-Profit": 23,
-          "Government/Public Sector": 22
+          "Government/Public Sector": 24
         },
         "Flexible Clean": {
-          "For-Profit": 174,
+          "For-Profit": 189,
           "Non-Profit": 42,
-          "Government/Public Sector": 33
+          "Government/Public Sector": 36
         },
         "Prolific Accepted": {
-          "For-Profit": 335,
+          "For-Profit": 363,
           "Non-Profit": 82,
-          "Government/Public Sector": 52
+          "Government/Public Sector": 57
         },
         "All V2 Finished": {
-          "For-Profit": 544,
-          "Non-Profit": 116,
-          "Government/Public Sector": 82
+          "For-Profit": 595,
+          "Non-Profit": 120,
+          "Government/Public Sector": 87
         }
       }
     }
@@ -1761,225 +1761,225 @@
     }
   ],
   "top3_pick_counts": {
-    "total_n": 469,
+    "total_n": 502,
     "items": [
       {
         "item": "B1",
         "text": "Resistance to change among employees or middle management.",
-        "count": 106,
-        "pct": 22.6
+        "count": 113,
+        "pct": 22.51
       },
       {
         "item": "B2",
         "text": "Lack of support or clear vision from top leadership (including the board, e.g., governing body, oversight committee).",
-        "count": 57,
+        "count": 61,
         "pct": 12.15
       },
       {
         "item": "B3",
         "text": "Organizational culture that discourages risk-taking or experimentation with new technologies.",
-        "count": 35,
-        "pct": 7.46
+        "count": 36,
+        "pct": 7.17
       },
       {
         "item": "B4",
         "text": "Insufficient skills or expertise within the workforce to utilize new technologies effectively.",
-        "count": 78,
-        "pct": 16.63
+        "count": 84,
+        "pct": 16.73
       },
       {
         "item": "B5",
         "text": "Inadequate training programs for new technologies.",
-        "count": 42,
-        "pct": 8.96
+        "count": 47,
+        "pct": 9.36
       },
       {
         "item": "B6",
         "text": "High cost associated with acquiring or implementing new technologies.",
-        "count": 192,
-        "pct": 40.94
+        "count": 207,
+        "pct": 41.24
       },
       {
         "item": "B7",
         "text": "Difficulty integrating new technologies with existing legacy systems.",
-        "count": 158,
-        "pct": 33.69
+        "count": 173,
+        "pct": 34.46
       },
       {
         "item": "B8",
         "text": "Inadequate IT infrastructure (e.g., network, storage, computing power) to support new technologies.",
-        "count": 65,
-        "pct": 13.86
+        "count": 69,
+        "pct": 13.75
       },
       {
         "item": "B9",
         "text": "Difficulty demonstrating clear value (e.g., mission impact, public value, cost-effectiveness) for new technology investments.",
-        "count": 69,
-        "pct": 14.71
+        "count": 74,
+        "pct": 14.74
       },
       {
         "item": "B10",
         "text": "Lack of a clear strategy or roadmap for technology adoption.",
-        "count": 70,
-        "pct": 14.93
+        "count": 73,
+        "pct": 14.54
       },
       {
         "item": "B11",
         "text": "Insufficient governance processes for selecting and managing new technologies.",
         "count": 16,
-        "pct": 3.41
+        "pct": 3.19
       },
       {
         "item": "B12",
         "text": "New technologies disrupting existing workflows or processes significantly.",
-        "count": 91,
-        "pct": 19.4
+        "count": 97,
+        "pct": 19.32
       },
       {
         "item": "B13",
         "text": "Concerns about cybersecurity risks associated with new technologies.",
-        "count": 127,
-        "pct": 27.08
+        "count": 135,
+        "pct": 26.89
       },
       {
         "item": "B14",
         "text": "Concerns about data privacy compliance related to new technologies.",
-        "count": 116,
-        "pct": 24.73
+        "count": 122,
+        "pct": 24.3
       },
       {
         "item": "B15",
         "text": "Lack of trust in the reliability or performance of new technologies or vendors.",
-        "count": 46,
-        "pct": 9.81
+        "count": 52,
+        "pct": 10.36
       },
       {
         "item": "B16",
         "text": "Uncertainty or complexity related to regulatory requirements.",
-        "count": 51,
-        "pct": 10.87
+        "count": 53,
+        "pct": 10.56
       },
       {
         "item": "B17",
         "text": "Pressure to adopt technology due to external factors (e.g., mandates, public expectations, peer agency actions), without adequate internal readiness.",
-        "count": 44,
-        "pct": 9.38
+        "count": 48,
+        "pct": 9.56
       },
       {
         "item": "B18",
         "text": "Difficulty finding reliable technology vendors or partners.",
-        "count": 44,
-        "pct": 9.38
+        "count": 46,
+        "pct": 9.16
       }
     ],
     "items_sorted_desc": [
       {
         "item": "B6",
         "text": "High cost associated with acquiring or implementing new technologies.",
-        "count": 192,
-        "pct": 40.94
+        "count": 207,
+        "pct": 41.24
       },
       {
         "item": "B7",
         "text": "Difficulty integrating new technologies with existing legacy systems.",
-        "count": 158,
-        "pct": 33.69
+        "count": 173,
+        "pct": 34.46
       },
       {
         "item": "B13",
         "text": "Concerns about cybersecurity risks associated with new technologies.",
-        "count": 127,
-        "pct": 27.08
+        "count": 135,
+        "pct": 26.89
       },
       {
         "item": "B14",
         "text": "Concerns about data privacy compliance related to new technologies.",
-        "count": 116,
-        "pct": 24.73
+        "count": 122,
+        "pct": 24.3
       },
       {
         "item": "B1",
         "text": "Resistance to change among employees or middle management.",
-        "count": 106,
-        "pct": 22.6
+        "count": 113,
+        "pct": 22.51
       },
       {
         "item": "B12",
         "text": "New technologies disrupting existing workflows or processes significantly.",
-        "count": 91,
-        "pct": 19.4
+        "count": 97,
+        "pct": 19.32
       },
       {
         "item": "B4",
         "text": "Insufficient skills or expertise within the workforce to utilize new technologies effectively.",
-        "count": 78,
-        "pct": 16.63
-      },
-      {
-        "item": "B10",
-        "text": "Lack of a clear strategy or roadmap for technology adoption.",
-        "count": 70,
-        "pct": 14.93
+        "count": 84,
+        "pct": 16.73
       },
       {
         "item": "B9",
         "text": "Difficulty demonstrating clear value (e.g., mission impact, public value, cost-effectiveness) for new technology investments.",
-        "count": 69,
-        "pct": 14.71
+        "count": 74,
+        "pct": 14.74
+      },
+      {
+        "item": "B10",
+        "text": "Lack of a clear strategy or roadmap for technology adoption.",
+        "count": 73,
+        "pct": 14.54
       },
       {
         "item": "B8",
         "text": "Inadequate IT infrastructure (e.g., network, storage, computing power) to support new technologies.",
-        "count": 65,
-        "pct": 13.86
+        "count": 69,
+        "pct": 13.75
       },
       {
         "item": "B2",
         "text": "Lack of support or clear vision from top leadership (including the board, e.g., governing body, oversight committee).",
-        "count": 57,
+        "count": 61,
         "pct": 12.15
       },
       {
         "item": "B16",
         "text": "Uncertainty or complexity related to regulatory requirements.",
-        "count": 51,
-        "pct": 10.87
+        "count": 53,
+        "pct": 10.56
       },
       {
         "item": "B15",
         "text": "Lack of trust in the reliability or performance of new technologies or vendors.",
-        "count": 46,
-        "pct": 9.81
+        "count": 52,
+        "pct": 10.36
       },
       {
         "item": "B17",
         "text": "Pressure to adopt technology due to external factors (e.g., mandates, public expectations, peer agency actions), without adequate internal readiness.",
-        "count": 44,
-        "pct": 9.38
-      },
-      {
-        "item": "B18",
-        "text": "Difficulty finding reliable technology vendors or partners.",
-        "count": 44,
-        "pct": 9.38
+        "count": 48,
+        "pct": 9.56
       },
       {
         "item": "B5",
         "text": "Inadequate training programs for new technologies.",
-        "count": 42,
-        "pct": 8.96
+        "count": 47,
+        "pct": 9.36
+      },
+      {
+        "item": "B18",
+        "text": "Difficulty finding reliable technology vendors or partners.",
+        "count": 46,
+        "pct": 9.16
       },
       {
         "item": "B3",
         "text": "Organizational culture that discourages risk-taking or experimentation with new technologies.",
-        "count": 35,
-        "pct": 7.46
+        "count": 36,
+        "pct": 7.17
       },
       {
         "item": "B11",
         "text": "Insufficient governance processes for selecting and managing new technologies.",
         "count": 16,
-        "pct": 3.41
+        "pct": 3.19
       }
     ]
   },
@@ -1988,462 +1988,462 @@
       {
         "item": "B1",
         "text": "Resistance to change among employees or middle management.",
-        "mean": 3.0667,
-        "sd": 1.2755,
-        "n": 465
+        "mean": 3.0604,
+        "sd": 1.2606,
+        "n": 497
       },
       {
         "item": "B2",
         "text": "Lack of support or clear vision from top leadership (including the board, e.g., governing body, oversight committee).",
-        "mean": 2.6151,
-        "sd": 1.3131,
-        "n": 465
+        "mean": 2.6265,
+        "sd": 1.3371,
+        "n": 498
       },
       {
         "item": "B3",
         "text": "Organizational culture that discourages risk-taking or experimentation with new technologies.",
-        "mean": 2.5065,
-        "sd": 1.3373,
-        "n": 464
+        "mean": 2.499,
+        "sd": 1.3352,
+        "n": 497
       },
       {
         "item": "B4",
         "text": "Insufficient skills or expertise within the workforce to utilize new technologies effectively.",
-        "mean": 2.9615,
-        "sd": 1.2285,
-        "n": 467
+        "mean": 2.96,
+        "sd": 1.2286,
+        "n": 500
       },
       {
         "item": "B5",
         "text": "Inadequate training programs for new technologies.",
-        "mean": 2.8476,
-        "sd": 1.1933,
-        "n": 466
+        "mean": 2.8377,
+        "sd": 1.1888,
+        "n": 499
       },
       {
         "item": "B6",
         "text": "High cost associated with acquiring or implementing new technologies.",
-        "mean": 3.658,
-        "sd": 1.1446,
-        "n": 462
+        "mean": 3.6579,
+        "sd": 1.1422,
+        "n": 494
       },
       {
         "item": "B7",
         "text": "Difficulty integrating new technologies with existing legacy systems.",
-        "mean": 3.3987,
+        "mean": 3.3883,
         "sd": 1.1914,
-        "n": 464
+        "n": 497
       },
       {
         "item": "B8",
         "text": "Inadequate IT infrastructure (e.g., network, storage, computing power) to support new technologies.",
-        "mean": 2.6998,
-        "sd": 1.2837,
-        "n": 463
+        "mean": 2.6875,
+        "sd": 1.2812,
+        "n": 496
       },
       {
         "item": "B9",
         "text": "Difficulty demonstrating clear value (e.g., mission impact, public value, cost-effectiveness) for new technology investments.",
-        "mean": 2.8323,
-        "sd": 1.1512,
-        "n": 465
+        "mean": 2.8028,
+        "sd": 1.1663,
+        "n": 497
       },
       {
         "item": "B10",
         "text": "Lack of a clear strategy or roadmap for technology adoption.",
-        "mean": 2.8798,
-        "sd": 1.2122,
-        "n": 466
+        "mean": 2.8697,
+        "sd": 1.2194,
+        "n": 499
       },
       {
         "item": "B11",
         "text": "Insufficient governance processes for selecting and managing new technologies.",
-        "mean": 2.4761,
-        "sd": 1.1554,
-        "n": 460
+        "mean": 2.4604,
+        "sd": 1.1551,
+        "n": 493
       },
       {
         "item": "B12",
         "text": "New technologies disrupting existing workflows or processes significantly.",
-        "mean": 2.9312,
-        "sd": 1.2157,
-        "n": 465
+        "mean": 2.9357,
+        "sd": 1.2069,
+        "n": 498
       },
       {
         "item": "B13",
         "text": "Concerns about cybersecurity risks associated with new technologies.",
-        "mean": 3.2694,
-        "sd": 1.2447,
-        "n": 464
+        "mean": 3.256,
+        "sd": 1.2492,
+        "n": 496
       },
       {
         "item": "B14",
         "text": "Concerns about data privacy compliance related to new technologies.",
-        "mean": 3.1961,
-        "sd": 1.2788,
-        "n": 464
+        "mean": 3.1835,
+        "sd": 1.2967,
+        "n": 496
       },
       {
         "item": "B15",
         "text": "Lack of trust in the reliability or performance of new technologies or vendors.",
-        "mean": 2.75,
-        "sd": 1.1125,
-        "n": 464
+        "mean": 2.7545,
+        "sd": 1.1306,
+        "n": 497
       },
       {
         "item": "B16",
         "text": "Uncertainty or complexity related to regulatory requirements.",
-        "mean": 2.7727,
-        "sd": 1.2628,
-        "n": 462
+        "mean": 2.7556,
+        "sd": 1.2609,
+        "n": 495
       },
       {
         "item": "B17",
         "text": "Pressure to adopt technology due to external factors (e.g., mandates, public expectations, peer agency actions), without adequate internal readiness.",
-        "mean": 2.7473,
-        "sd": 1.2531,
-        "n": 463
+        "mean": 2.748,
+        "sd": 1.25,
+        "n": 496
       },
       {
         "item": "B18",
         "text": "Difficulty finding reliable technology vendors or partners.",
-        "mean": 2.4317,
-        "sd": 1.1657,
-        "n": 461
+        "mean": 2.4512,
+        "sd": 1.1715,
+        "n": 492
       }
     ],
     "readiness": [
       {
         "item": "R1",
         "text": "Formal digital or technology strategy",
-        "mean": 3.1674,
-        "sd": 1.0766,
-        "n": 466
+        "mean": 3.1824,
+        "sd": 1.0888,
+        "n": 499
       },
       {
         "item": "R2",
         "text": "Dedicated IT leadership role",
-        "mean": 3.3226,
-        "sd": 1.0099,
-        "n": 468
+        "mean": 3.3453,
+        "sd": 1.025,
+        "n": 501
       },
       {
         "item": "R3",
         "text": "Skilled in-house technology staff",
-        "mean": 3.1015,
-        "sd": 0.9836,
-        "n": 453
+        "mean": 3.0967,
+        "sd": 0.9953,
+        "n": 486
       },
       {
         "item": "R4",
         "text": "Adequate financial resources for technology",
-        "mean": 3.1699,
-        "sd": 1.1272,
-        "n": 465
+        "mean": 3.1727,
+        "sd": 1.1393,
+        "n": 498
       },
       {
         "item": "R5",
         "text": "Willingness to invest in new technologies",
-        "mean": 3.4347,
-        "sd": 1.0469,
-        "n": 467
+        "mean": 3.448,
+        "sd": 1.0457,
+        "n": 500
       },
       {
         "item": "R6",
         "text": "Data and analytics capabilities",
-        "mean": 3.0365,
-        "sd": 1.0435,
-        "n": 466
+        "mean": 3.0481,
+        "sd": 1.0479,
+        "n": 499
       },
       {
         "item": "R7",
         "text": "Cybersecurity and risk management capabilities",
-        "mean": 2.8951,
-        "sd": 1.0398,
-        "n": 467
+        "mean": 2.908,
+        "sd": 1.0515,
+        "n": 500
       },
       {
         "item": "R8",
         "text": "Change management capabilities",
-        "mean": 2.974,
-        "sd": 0.9335,
-        "n": 462
+        "mean": 2.9879,
+        "sd": 0.9458,
+        "n": 495
       },
       {
         "item": "R9",
         "text": "Vendor and partner management capabilities",
-        "mean": 3.1528,
-        "sd": 1.039,
-        "n": 458
+        "mean": 3.1792,
+        "sd": 1.0461,
+        "n": 491
       },
       {
         "item": "R10",
         "text": "Digital infrastructure (cloud, network, devices)",
-        "mean": 2.7591,
-        "sd": 1.0075,
-        "n": 465
+        "mean": 2.7525,
+        "sd": 1.0106,
+        "n": 497
       },
       {
         "item": "R11",
         "text": "Alignment between IT and business strategy",
-        "mean": 3.188,
-        "sd": 1.0587,
-        "n": 468
+        "mean": 3.1836,
+        "sd": 1.0687,
+        "n": 501
       },
       {
         "item": "R12",
         "text": "Cross-functional collaboration on technology",
-        "mean": 3.0154,
-        "sd": 0.9999,
-        "n": 454
+        "mean": 3.0288,
+        "sd": 1.0129,
+        "n": 486
       },
       {
         "item": "R13",
         "text": "Employee digital skills",
-        "mean": 3.0727,
-        "sd": 1.0149,
-        "n": 454
+        "mean": 3.0842,
+        "sd": 1.0339,
+        "n": 487
       },
       {
         "item": "R14",
         "text": "Leadership digital literacy",
-        "mean": 3.2851,
-        "sd": 1.0915,
-        "n": 463
+        "mean": 3.2814,
+        "sd": 1.1049,
+        "n": 494
       },
       {
         "item": "R15",
         "text": "Innovation culture",
-        "mean": 3.0915,
-        "sd": 0.923,
-        "n": 459
+        "mean": 3.0996,
+        "sd": 0.9403,
+        "n": 492
       },
       {
         "item": "R16",
         "text": "Willingness to experiment with new technologies",
-        "mean": 3.0172,
-        "sd": 0.927,
-        "n": 464
+        "mean": 3.0362,
+        "sd": 0.9539,
+        "n": 497
       },
       {
         "item": "R17",
         "text": "Customer or stakeholder demand for technology",
-        "mean": 2.9764,
-        "sd": 1.1195,
-        "n": 466
+        "mean": 3.004,
+        "sd": 1.1158,
+        "n": 499
       }
     ],
     "maturity": [
       {
         "item": "M1",
         "text": "IT Investment & Value Mgmt",
-        "mean": 3.1217,
-        "sd": 1.047,
-        "n": 460
+        "mean": 3.1258,
+        "sd": 1.0517,
+        "n": 493
       },
       {
         "item": "M2",
         "text": "IT-Enabled Innovation",
-        "mean": 3.0515,
-        "sd": 1.1214,
-        "n": 466
+        "mean": 3.0862,
+        "sd": 1.1277,
+        "n": 499
       },
       {
         "item": "M3",
         "text": "Process Mgmt & Standardization",
-        "mean": 3.181,
-        "sd": 0.9419,
-        "n": 464
+        "mean": 3.1851,
+        "sd": 0.9556,
+        "n": 497
       },
       {
         "item": "M4",
         "text": "Data Governance & Analytics",
-        "mean": 3.2121,
-        "sd": 1.0935,
-        "n": 462
+        "mean": 3.2263,
+        "sd": 1.1118,
+        "n": 495
       },
       {
         "item": "M5",
         "text": "Tech Risk & Resilience",
-        "mean": 3.2639,
-        "sd": 1.0458,
-        "n": 466
+        "mean": 3.2751,
+        "sd": 1.0589,
+        "n": 498
       },
       {
         "item": "M6",
         "text": "Strategic IT Planning",
-        "mean": 3.1133,
-        "sd": 1.0533,
-        "n": 459
+        "mean": 3.1159,
+        "sd": 1.0607,
+        "n": 492
       },
       {
         "item": "M7",
         "text": "Workforce Capability",
-        "mean": 3.0215,
-        "sd": 1.0874,
-        "n": 466
+        "mean": 3.0261,
+        "sd": 1.0909,
+        "n": 499
       },
       {
         "item": "M8",
         "text": "Change Leadership",
-        "mean": 3.0043,
-        "sd": 1.0982,
-        "n": 467
+        "mean": 3.006,
+        "sd": 1.0974,
+        "n": 500
       }
     ]
   },
   "construct_grand": {
     "barriers": {
-      "mean": 2.8939,
-      "sd": 0.7236,
-      "n": 469
+      "mean": 2.8884,
+      "sd": 0.7225,
+      "n": 502
     },
     "readiness": {
-      "mean": 3.0958,
-      "sd": 0.6521,
-      "n": 469
+      "mean": 3.1067,
+      "sd": 0.662,
+      "n": 502
     },
     "maturity": {
-      "mean": 3.1193,
-      "sd": 0.7855,
-      "n": 469
+      "mean": 3.1291,
+      "sd": 0.7935,
+      "n": 502
     }
   },
   "demographics_detailed": {
     "roles": [
       {
         "label": "Other (please specify)",
-        "count": 106,
-        "pct": 22.6
-      },
-      {
-        "label": "CIO (e.g., Director of IT)",
-        "count": 61,
-        "pct": 13.01
+        "count": 112,
+        "pct": 22.31
       },
       {
         "label": "CEO (e.g., Agency Director, Secretary, Administrator, City/County Manager)",
-        "count": 60,
-        "pct": 12.79
+        "count": 72,
+        "pct": 14.34
+      },
+      {
+        "label": "CIO (e.g., Director of IT)",
+        "count": 63,
+        "pct": 12.55
       },
       {
         "label": "COO (e.g., Deputy Director, Chief of Staff, Assistant Secretary for Administration)",
-        "count": 55,
-        "pct": 11.73
+        "count": 58,
+        "pct": 11.55
       },
       {
         "label": "CSO (e.g., Director of Strategic Planning, Policy Director, Chief Strategy Officer)",
-        "count": 37,
-        "pct": 7.89
+        "count": 38,
+        "pct": 7.57
+      },
+      {
+        "label": "CTO (e.g., Director of Technology/Innovation, Chief Scientist)",
+        "count": 34,
+        "pct": 6.77
+      },
+      {
+        "label": "CFO (e.g., Director of Finance, Budget Director, Comptroller)",
+        "count": 32,
+        "pct": 6.37
       },
       {
         "label": "CRO (e.g., Director of Budget/Finance, Director of Development/Fundraising, Head of Revenue Operations)",
         "count": 30,
-        "pct": 6.4
-      },
-      {
-        "label": "CTO (e.g., Director of Technology/Innovation, Chief Scientist)",
-        "count": 30,
-        "pct": 6.4
-      },
-      {
-        "label": "CFO (e.g., Director of Finance, Budget Director, Comptroller)",
-        "count": 28,
-        "pct": 5.97
+        "pct": 5.98
       },
       {
         "label": "CHRO (e.g., Chief Human Capital Officer (CHCO), Director of Human Resources, Personnel Director)",
-        "count": 28,
-        "pct": 5.97
+        "count": 29,
+        "pct": 5.78
       },
       {
         "label": "CMO (e.g., Director of Communications, Public Affairs Officer, Chief Marketing & Communications Officer)",
         "count": 26,
-        "pct": 5.54
+        "pct": 5.18
       },
       {
         "label": "CISO (e.g., Director of Cybersecurity, Chief Security Officer)",
         "count": 8,
-        "pct": 1.71
+        "pct": 1.59
       }
     ],
     "org_sizes": [
       {
         "label": "100-499",
-        "count": 141,
-        "pct": 30.06
+        "count": 148,
+        "pct": 29.48
       },
       {
         "label": "1000-4999",
-        "count": 86,
-        "pct": 18.34
+        "count": 89,
+        "pct": 17.73
       },
       {
         "label": "<100",
-        "count": 81,
-        "pct": 17.27
+        "count": 88,
+        "pct": 17.53
       },
       {
         "label": "500-999",
-        "count": 68,
-        "pct": 14.5
+        "count": 73,
+        "pct": 14.54
       },
       {
         "label": "10000+",
-        "count": 56,
-        "pct": 11.94
+        "count": 63,
+        "pct": 12.55
       },
       {
         "label": "5000-9999",
-        "count": 37,
-        "pct": 7.89
+        "count": 41,
+        "pct": 8.17
       }
     ],
     "profit_models": [
       {
         "label": "For-Profit",
-        "count": 335,
-        "pct": 71.43
+        "count": 363,
+        "pct": 72.31
       },
       {
         "label": "Non-Profit",
         "count": 82,
-        "pct": 17.48
+        "pct": 16.33
       },
       {
         "label": "Government/Public Sector",
-        "count": 52,
-        "pct": 11.09
+        "count": 57,
+        "pct": 11.35
       }
     ],
     "decision_authority": [
       {
         "label": "I am one of several key decision-makers who collectively decide on technology adoption",
-        "count": 198,
-        "pct": 42.22
+        "count": 213,
+        "pct": 42.43
       },
       {
         "label": "I am the primary decision-maker for technology adoption in my area of responsibility",
-        "count": 122,
-        "pct": 26.01
+        "count": 136,
+        "pct": 27.09
       },
       {
         "label": "I provide significant input and recommendations, but final decisions are made by others",
-        "count": 104,
-        "pct": 22.17
+        "count": 107,
+        "pct": 21.31
       },
       {
         "label": "I have limited involvement \u2014 I primarily implement technology decisions made by leadership",
-        "count": 32,
-        "pct": 6.82
+        "count": 33,
+        "pct": 6.57
       },
       {
         "label": "I have no direct involvement in technology adoption decisions",
         "count": 13,
-        "pct": 2.77
+        "pct": 2.59
       }
     ]
   },
-  "last_updated": "2026-07-01T11:34:57.173644Z",
-  "extended_last_updated": "2026-07-01T11:34:57.173644Z"
+  "last_updated": "2026-12-13T10:32:16.075877Z",
+  "extended_last_updated": "2026-12-13T10:32:16.075877Z"
 }

@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-06-29T08:05:46Z",
-  "commit_sha": "e79b06fac909587d259127532464cb25aec712ac",
-  "commit_count": 7358,
-  "lines_of_code": 232106,
-  "comments": 13392,
-  "blanks": 26802,
-  "total_lines": 272300,
-  "tracked_files": 797,
+  "as_of": "2026-12-07T06:32:12Z",
+  "commit_sha": "1a91fdbb95bd3abb7f6ddb71129b3080e5191dd5",
+  "commit_count": 8735,
+  "lines_of_code": 226523,
+  "comments": 13589,
+  "blanks": 29621,
+  "total_lines": 269733,
+  "tracked_files": 815,
   "github_workflows": 54,
   "integrations": 8,
   "development_phases": 5,
@@ -15,38 +15,38 @@
   "by_language": [
     {
       "language": "TypeScript",
-      "files": 462,
-      "code": 112082,
-      "comment": 3957,
-      "blank": 7979
+      "files": 465,
+      "code": 112649,
+      "comment": 4016,
+      "blank": 8033
+    },
+    {
+      "language": "Python",
+      "files": 90,
+      "code": 37237,
+      "comment": 7942,
+      "blank": 7319
     },
     {
       "language": "JSON",
       "files": 41,
-      "code": 45325,
+      "code": 29000,
       "comment": 0,
       "blank": 0
     },
     {
-      "language": "Python",
-      "files": 89,
-      "code": 37002,
-      "comment": 7849,
-      "blank": 7276
-    },
-    {
       "language": "Markdown",
       "files": 105,
-      "code": 24809,
+      "code": 24797,
       "comment": 39,
-      "blank": 9740
+      "blank": 9734
     },
     {
       "language": "YAML",
-      "files": 60,
-      "code": 7510,
-      "comment": 1024,
-      "blank": 1210
+      "files": 62,
+      "code": 16632,
+      "comment": 1069,
+      "blank": 3741
     },
     {
       "language": "CSV",
@@ -54,6 +54,13 @@
       "code": 1170,
       "comment": 0,
       "blank": 4
+    },
+    {
+      "language": "Text",
+      "files": 22,
+      "code": 1036,
+      "comment": 0,
+      "blank": 233
     },
     {
       "language": "Bourne Shell",
@@ -96,13 +103,6 @@
       "code": 290,
       "comment": 96,
       "blank": 29
-    },
-    {
-      "language": "Text",
-      "files": 10,
-      "code": 206,
-      "comment": 0,
-      "blank": 36
     },
     {
       "language": "JavaScript",

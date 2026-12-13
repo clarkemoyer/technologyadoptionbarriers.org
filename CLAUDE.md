@@ -32,11 +32,11 @@ Leverage these strengths when working on TABS!
 **Run these in order before every commit:**
 
 ```bash
-npm run format      # Auto-fix formatting (Prettier)
-npm run lint        # Check for errors (some warnings OK)
-npm test            # Unit tests + accessibility (jest-axe)
-npm run build       # Ensure static export works
-npm run test:e2e    # Playwright E2E tests
+pnpm run format      # Auto-fix formatting (Prettier)
+pnpm run lint        # Check for errors (some warnings OK)
+pnpm test            # Unit tests + accessibility (jest-axe)
+pnpm run build       # Ensure static export works
+pnpm run test:e2e    # Playwright E2E tests
 ```
 
 **If any of these fail**, fix the issues before pushing. CI will reject PRs that don't pass these checks.
@@ -281,15 +281,9 @@ You'll see these warnings - **they're acceptable**:
 
 **Don't try to fix these** - they're documented as acceptable. Fix new errors only.
 
-### 2. Google Fonts Network Issue
+### 2. Fonts Are Self-Hosted
 
-On restricted networks, `npm run build` may fail with:
-
-```
-ENOTFOUND fonts.googleapis.com
-```
-
-This is a known limitation. The font imports are in `src/lib/fonts.ts`. In restricted environments, fonts may need to be disabled.
+Fonts are self-hosted: the WOFF2 files are committed in `src/fonts/` and loaded with `next/font/local` from `src/lib/fonts.ts`, so `pnpm run build` needs no network access for fonts (it previously downloaded them from Google Fonts on every build, which intermittently failed CI and skipped deploys). To add a family or change weights, follow `scripts/fonts/build_local_fonts.py`; `__tests__/lib/fonts.test.ts` checks that `fonts.ts` and `src/fonts/manifest.json` stay in sync.
 
 ### 3. Static Export Limitations
 
@@ -306,16 +300,16 @@ Because we use `output: 'export'`:
 
 **During development:**
 
-1. `npm run format` - Auto-fix formatting
-2. `npm run lint` - Check for new errors
-3. `npm test` - Run unit tests (fast feedback)
+1. `pnpm run format` - Auto-fix formatting
+2. `pnpm run lint` - Check for new errors
+3. `pnpm test` - Run unit tests (fast feedback)
 
-**Before committing:** 4. `npm run build` - Ensure static export works 5. `npm run test:e2e` - Full E2E validation
+**Before committing:** 4. `pnpm run build` - Ensure static export works 5. `pnpm run test:e2e` - Full E2E validation
 
 **GitHub Pages basePath testing:**
 
 ```bash
-NEXT_PUBLIC_BASE_PATH='' npm run test:e2e
+NEXT_PUBLIC_BASE_PATH='' pnpm run test:e2e
 ```
 
 This tests the empty basePath scenario (custom domain deployment).
@@ -324,7 +318,7 @@ This tests the empty basePath scenario (custom domain deployment).
 
 When reviewing your own code before committing:
 
-1. **Accessibility**: Run `npm test` - jest-axe will catch ARIA issues
+1. **Accessibility**: Run `pnpm test` - jest-axe will catch ARIA issues
 2. **TypeScript**: No `any` types unless absolutely necessary
 3. **Mobile-first**: Check responsive design at different breakpoints
 4. **Naming**: All folders use kebab-case (not camelCase or PascalCase)
@@ -335,11 +329,11 @@ When reviewing your own code before committing:
 
 When you push to a PR, GitHub Actions runs:
 
-1. **Format check**: `npm run format:check` (must pass)
-2. **Lint**: `npm run lint` (errors must be fixed)
-3. **Unit tests**: `npm test` (including jest-axe)
-4. **Build**: `npm run build` (must succeed)
-5. **E2E tests**: `npm run test:e2e` (must pass)
+1. **Format check**: `pnpm run format:check` (must pass)
+2. **Lint**: `pnpm run lint` (errors must be fixed)
+3. **Unit tests**: `pnpm test` (including jest-axe)
+4. **Build**: `pnpm run build` (must succeed)
+5. **E2E tests**: `pnpm run test:e2e` (must pass)
 6. **CodeQL**: Security scanning
 7. **Lighthouse**: Performance monitoring
 8. **Copilot Code Review**: Automatically triggered when PR is marked ready for review
@@ -367,15 +361,17 @@ When you push to a PR, GitHub Actions runs:
 If you can't use the composite action, add these steps before any commit-creating action:
 
 ```yaml
+- name: Setup pnpm
+  uses: pnpm/action-setup@v6
 - name: Setup Node.js
-  uses: actions/setup-node@v6
+  uses: actions/setup-node@v7
   with:
     node-version: '20'
-    cache: 'npm'
+    cache: 'pnpm'
 - name: Install dependencies
-  run: npm ci --ignore-scripts
+  run: pnpm install --frozen-lockfile --ignore-scripts
 - name: Format files
-  run: npx prettier --write <files>
+  run: pnpm exec prettier --write <files>
 ```
 
 **Safety net**: The `prettier-autofix.yml` workflow monitors CI failures and auto-pushes formatting fixes to PR branches if Prettier is the cause.
@@ -509,9 +505,9 @@ As an IDE-integrated agent, **you have terminal/CLI access** that cloud agents d
 
 ```bash
 # Development workflow
-npm run dev              # Start dev server
-npm test                 # Run tests with output
-npm run build            # Build and see detailed output
+pnpm run dev              # Start dev server
+pnpm test                 # Run tests with output
+pnpm run build            # Build and see detailed output
 
 # Git operations
 git status               # Check working tree
@@ -1081,7 +1077,7 @@ Project-level hooks in `.claude/settings.json`:
 | ------------- | ------------- | --------------------------------- |
 | `PostToolUse` | `Write\|Edit` | Auto-run Prettier on edited files |
 
-Hooks run automatically - no approval needed. They ensure formatting compliance without manual `npm run format`.
+Hooks run automatically - no approval needed. They ensure formatting compliance without manual `pnpm run format`.
 
 ### Available Hook Events
 
@@ -1128,8 +1124,6 @@ Claude Code operates under a tiered permission system configured in `~/.claude/s
 ### Dependency Risk Chart
 
 _(Metrics snapshot as of April 2026. See tracking [issue #783](https://github.com/clarkemoyer/technologyadoptionbarriers.org/issues/783) for the original source.)_
-
-<<<<<<< HEAD
 
 #### MCP Servers
 
@@ -1218,11 +1212,11 @@ While coding:
 
 Before committing:
 
-- [ ] Run `npm run format`
-- [ ] Run `npm run lint` (fix errors)
-- [ ] Run `npm test` (all pass, including accessibility)
-- [ ] Run `npm run build` (succeeds)
-- [ ] Run `npm run test:e2e` (all pass)
+- [ ] Run `pnpm run format`
+- [ ] Run `pnpm run lint` (fix errors)
+- [ ] Run `pnpm test` (all pass, including accessibility)
+- [ ] Run `pnpm run build` (succeeds)
+- [ ] Run `pnpm run test:e2e` (all pass)
 - [ ] Review your own changes in git diff
 
 When opening PR:

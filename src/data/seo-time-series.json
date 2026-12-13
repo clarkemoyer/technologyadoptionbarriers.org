@@ -1,345 +1,730 @@
 [
   {
-    "date": "2026-03-23T12:52:28.828Z",
-    "sessions": 4250,
-    "impressions": 38500,
-    "clicks": 2180,
-    "averagePosition": 28.4
+    "date": "2026-08-28T12:52:52.248Z",
+    "sessions": 109776,
+    "impressions": 47854,
+    "clicks": 351,
+    "averagePosition": 8.2
   },
   {
-    "date": "2026-05-15T20:15:22.755Z",
-    "sessions": 182748,
-    "impressions": 31589,
-    "clicks": 59,
-    "averagePosition": 8.6
+    "date": "2026-08-29T09:08:49.111Z",
+    "sessions": 109279,
+    "impressions": 46629,
+    "clicks": 336,
+    "averagePosition": 8.2
   },
   {
-    "date": "2026-05-16T09:34:04.871Z",
-    "sessions": 149534,
-    "impressions": 31059,
-    "clicks": 59,
-    "averagePosition": 8.6
+    "date": "2026-08-30T09:08:50.203Z",
+    "sessions": 111104,
+    "impressions": 47407,
+    "clicks": 342,
+    "averagePosition": 8.1
   },
   {
-    "date": "2026-05-17T09:35:53.868Z",
-    "sessions": 141534,
-    "impressions": 35636,
-    "clicks": 74,
-    "averagePosition": 8.6
+    "date": "2026-08-31T09:13:16.112Z",
+    "sessions": 110245,
+    "impressions": 47236,
+    "clicks": 349,
+    "averagePosition": 8
   },
   {
-    "date": "2026-05-18T10:30:09.011Z",
-    "sessions": 141913,
-    "impressions": 37207,
-    "clicks": 84,
-    "averagePosition": 8.5
+    "date": "2026-09-01T09:11:25.048Z",
+    "sessions": 105316,
+    "impressions": 46767,
+    "clicks": 354,
+    "averagePosition": 8
   },
   {
-    "date": "2026-05-19T10:19:06.200Z",
-    "sessions": 143878,
-    "impressions": 39072,
-    "clicks": 93,
-    "averagePosition": 8.5
+    "date": "2026-09-02T09:11:03.568Z",
+    "sessions": 105035,
+    "impressions": 46984,
+    "clicks": 356,
+    "averagePosition": 8
   },
   {
-    "date": "2026-05-20T10:09:49.089Z",
-    "sessions": 144141,
-    "impressions": 40352,
-    "clicks": 93,
-    "averagePosition": 8.5
+    "date": "2026-09-03T09:11:12.177Z",
+    "sessions": 105713,
+    "impressions": 46962,
+    "clicks": 377,
+    "averagePosition": 7.9
   },
   {
-    "date": "2026-05-21T10:17:47.280Z",
-    "sessions": 143395,
-    "impressions": 41952,
-    "clicks": 91,
-    "averagePosition": 8.6
+    "date": "2026-09-04T09:13:22.578Z",
+    "sessions": 108605,
+    "impressions": 47476,
+    "clicks": 372,
+    "averagePosition": 7.8
   },
   {
-    "date": "2026-05-22T10:07:14.857Z",
-    "sessions": 136946,
-    "impressions": 43455,
-    "clicks": 99,
-    "averagePosition": 8.6
+    "date": "2026-09-05T09:08:46.626Z",
+    "sessions": 109145,
+    "impressions": 51009,
+    "clicks": 396,
+    "averagePosition": 7.7
   },
   {
-    "date": "2026-05-23T09:36:15.484Z",
-    "sessions": 136694,
-    "impressions": 44811,
-    "clicks": 104,
-    "averagePosition": 8.6
+    "date": "2026-09-06T09:08:50.137Z",
+    "sessions": 108364,
+    "impressions": 51143,
+    "clicks": 401,
+    "averagePosition": 7.7
   },
   {
-    "date": "2026-05-24T09:39:00.279Z",
-    "sessions": 133142,
-    "impressions": 43769,
-    "clicks": 101,
-    "averagePosition": 8.6
+    "date": "2026-09-07T09:13:25.509Z",
+    "sessions": 110048,
+    "impressions": 51042,
+    "clicks": 407,
+    "averagePosition": 7.7
   },
   {
-    "date": "2026-05-25T10:34:28.468Z",
-    "sessions": 135023,
-    "impressions": 46833,
-    "clicks": 104,
-    "averagePosition": 8.6
+    "date": "2026-09-08T09:11:15.173Z",
+    "sessions": 110886,
+    "impressions": 51041,
+    "clicks": 418,
+    "averagePosition": 7.7
   },
   {
-    "date": "2026-05-26T10:25:34.632Z",
-    "sessions": 131331,
-    "impressions": 47796,
-    "clicks": 107,
-    "averagePosition": 8.7
+    "date": "2026-09-09T09:10:22.645Z",
+    "sessions": 112637,
+    "impressions": 48828,
+    "clicks": 407,
+    "averagePosition": 7.6
   },
   {
-    "date": "2026-05-27T10:25:59.892Z",
-    "sessions": 131330,
-    "impressions": 48885,
-    "clicks": 107,
-    "averagePosition": 8.7
+    "date": "2026-09-10T09:10:27.765Z",
+    "sessions": 112649,
+    "impressions": 48995,
+    "clicks": 407,
+    "averagePosition": 7.6
   },
   {
-    "date": "2026-05-28T10:28:17.646Z",
-    "sessions": 131654,
-    "impressions": 49412,
-    "clicks": 111,
-    "averagePosition": 8.7
+    "date": "2026-09-11T09:10:09.217Z",
+    "sessions": 110207,
+    "impressions": 49049,
+    "clicks": 424,
+    "averagePosition": 7.6
   },
   {
-    "date": "2026-05-29T10:21:41.285Z",
-    "sessions": 132870,
-    "impressions": 49674,
-    "clicks": 111,
-    "averagePosition": 8.7
+    "date": "2026-09-12T09:09:09.064Z",
+    "sessions": 112220,
+    "impressions": 49480,
+    "clicks": 446,
+    "averagePosition": 7.6
   },
   {
-    "date": "2026-05-30T09:38:35.266Z",
-    "sessions": 128841,
-    "impressions": 49914,
-    "clicks": 111,
-    "averagePosition": 8.8
+    "date": "2026-09-14T09:13:12.642Z",
+    "sessions": 114740,
+    "impressions": 49921,
+    "clicks": 475,
+    "averagePosition": 7.5
   },
   {
-    "date": "2026-05-31T09:53:57.223Z",
-    "sessions": 123176,
-    "impressions": 50299,
-    "clicks": 115,
-    "averagePosition": 8.8
+    "date": "2026-09-15T09:10:21.690Z",
+    "sessions": 112791,
+    "impressions": 50117,
+    "clicks": 488,
+    "averagePosition": 7.5
   },
   {
-    "date": "2026-06-01T10:46:22.693Z",
-    "sessions": 114391,
-    "impressions": 50665,
-    "clicks": 115,
-    "averagePosition": 8.7
+    "date": "2026-09-16T09:10:14.504Z",
+    "sessions": 112458,
+    "impressions": 50641,
+    "clicks": 490,
+    "averagePosition": 7.4
   },
   {
-    "date": "2026-06-02T10:34:45.094Z",
-    "sessions": 115670,
-    "impressions": 51435,
-    "clicks": 118,
-    "averagePosition": 8.7
+    "date": "2026-09-17T09:10:52.610Z",
+    "sessions": 113418,
+    "impressions": 51303,
+    "clicks": 506,
+    "averagePosition": 7.4
   },
   {
-    "date": "2026-06-03T10:35:41.651Z",
-    "sessions": 111213,
-    "impressions": 52198,
-    "clicks": 122,
-    "averagePosition": 8.6
+    "date": "2026-09-18T09:09:55.719Z",
+    "sessions": 113068,
+    "impressions": 52658,
+    "clicks": 512,
+    "averagePosition": 7.4
   },
   {
-    "date": "2026-06-04T10:19:51.456Z",
-    "sessions": 101591,
-    "impressions": 50974,
-    "clicks": 119,
-    "averagePosition": 8.6
+    "date": "2026-09-19T09:08:57.610Z",
+    "sessions": 113209,
+    "impressions": 54049,
+    "clicks": 519,
+    "averagePosition": 7.4
   },
   {
-    "date": "2026-06-05T10:23:28.001Z",
-    "sessions": 100372,
-    "impressions": 49852,
-    "clicks": 118,
-    "averagePosition": 8.6
+    "date": "2026-09-20T09:09:41.294Z",
+    "sessions": 113281,
+    "impressions": 55314,
+    "clicks": 534,
+    "averagePosition": 7.4
   },
   {
-    "date": "2026-06-06T09:43:02.816Z",
-    "sessions": 100372,
-    "impressions": 48668,
-    "clicks": 118,
-    "averagePosition": 8.6
+    "date": "2026-09-21T09:13:46.284Z",
+    "sessions": 113224,
+    "impressions": 56667,
+    "clicks": 549,
+    "averagePosition": 7.4
   },
   {
-    "date": "2026-06-07T10:02:03.542Z",
-    "sessions": 99254,
-    "impressions": 51472,
-    "clicks": 125,
-    "averagePosition": 8.6
+    "date": "2026-09-22T09:10:16.287Z",
+    "sessions": 112985,
+    "impressions": 55264,
+    "clicks": 529,
+    "averagePosition": 7.4
   },
   {
-    "date": "2026-06-08T10:37:24.263Z",
-    "sessions": 99846,
-    "impressions": 54483,
-    "clicks": 139,
-    "averagePosition": 8.6
+    "date": "2026-09-23T09:10:34.080Z",
+    "sessions": 113675,
+    "impressions": 54829,
+    "clicks": 536,
+    "averagePosition": 7.3
   },
   {
-    "date": "2026-06-09T10:16:22.485Z",
-    "sessions": 96834,
-    "impressions": 54006,
-    "clicks": 142,
-    "averagePosition": 8.6
+    "date": "2026-09-24T09:10:21.785Z",
+    "sessions": 113409,
+    "impressions": 54249,
+    "clicks": 546,
+    "averagePosition": 7.3
   },
   {
-    "date": "2026-06-10T10:27:21.457Z",
-    "sessions": 93408,
-    "impressions": 51685,
-    "clicks": 136,
-    "averagePosition": 8.6
+    "date": "2026-09-25T09:10:26.311Z",
+    "sessions": 110956,
+    "impressions": 53279,
+    "clicks": 549,
+    "averagePosition": 7.3
   },
   {
-    "date": "2026-06-11T10:33:16.828Z",
-    "sessions": 92520,
-    "impressions": 51484,
-    "clicks": 141,
-    "averagePosition": 8.6
+    "date": "2026-09-26T09:09:26.872Z",
+    "sessions": 110906,
+    "impressions": 53140,
+    "clicks": 549,
+    "averagePosition": 7.3
   },
   {
-    "date": "2026-06-12T10:32:28.481Z",
-    "sessions": 91001,
-    "impressions": 52934,
-    "clicks": 153,
-    "averagePosition": 8.5
+    "date": "2026-09-27T09:09:44.686Z",
+    "sessions": 108383,
+    "impressions": 53075,
+    "clicks": 555,
+    "averagePosition": 7.2
   },
   {
-    "date": "2026-06-13T10:01:19.008Z",
-    "sessions": 87195,
-    "impressions": 52570,
-    "clicks": 151,
-    "averagePosition": 8.5
+    "date": "2026-09-29T09:11:26.251Z",
+    "sessions": 111798,
+    "impressions": 51263,
+    "clicks": 553,
+    "averagePosition": 7.2
   },
   {
-    "date": "2026-06-14T10:11:46.727Z",
-    "sessions": 85139,
-    "impressions": 52207,
-    "clicks": 153,
-    "averagePosition": 8.5
+    "date": "2026-09-30T09:10:21.699Z",
+    "sessions": 111384,
+    "impressions": 49987,
+    "clicks": 565,
+    "averagePosition": 7.2
   },
   {
-    "date": "2026-06-15T11:05:41.356Z",
-    "sessions": 84741,
-    "impressions": 51455,
-    "clicks": 147,
-    "averagePosition": 8.5
+    "date": "2026-10-01T09:12:12.156Z",
+    "sessions": 111460,
+    "impressions": 48504,
+    "clicks": 567,
+    "averagePosition": 7.2
   },
   {
-    "date": "2026-06-16T10:38:13.463Z",
-    "sessions": 85197,
-    "impressions": 50834,
-    "clicks": 149,
-    "averagePosition": 8.5
+    "date": "2026-10-02T09:10:53.906Z",
+    "sessions": 111812,
+    "impressions": 47264,
+    "clicks": 577,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-17T10:34:55.231Z",
-    "sessions": 87292,
-    "impressions": 50113,
-    "clicks": 153,
-    "averagePosition": 8.5
+    "date": "2026-10-03T09:10:22.381Z",
+    "sessions": 110509,
+    "impressions": 45161,
+    "clicks": 561,
+    "averagePosition": 7.2
   },
   {
-    "date": "2026-06-18T10:32:41.162Z",
-    "sessions": 87876,
-    "impressions": 49579,
-    "clicks": 149,
-    "averagePosition": 8.5
+    "date": "2026-10-04T10:54:57.732Z",
+    "sessions": 109289,
+    "impressions": 43181,
+    "clicks": 550,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-19T10:32:52.340Z",
-    "sessions": 94197,
-    "impressions": 49172,
-    "clicks": 146,
-    "averagePosition": 8.5
+    "date": "2026-10-05T09:18:35.618Z",
+    "sessions": 111676,
+    "impressions": 43695,
+    "clicks": 606,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-20T10:03:04.315Z",
-    "sessions": 90402,
-    "impressions": 48384,
-    "clicks": 146,
-    "averagePosition": 8.6
+    "date": "2026-10-06T09:11:41.934Z",
+    "sessions": 111299,
+    "impressions": 42255,
+    "clicks": 601,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-21T10:16:29.423Z",
-    "sessions": 90085,
-    "impressions": 47702,
-    "clicks": 147,
-    "averagePosition": 8.6
+    "date": "2026-10-07T09:12:07.536Z",
+    "sessions": 111500,
+    "impressions": 41093,
+    "clicks": 602,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-22T10:56:22.626Z",
-    "sessions": 91109,
-    "impressions": 46760,
-    "clicks": 143,
-    "averagePosition": 8.6
+    "date": "2026-10-08T09:13:26.453Z",
+    "sessions": 110916,
+    "impressions": 39770,
+    "clicks": 593,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-23T10:17:29.935Z",
-    "sessions": 90205,
-    "impressions": 46221,
-    "clicks": 145,
-    "averagePosition": 8.7
+    "date": "2026-10-09T09:13:54.687Z",
+    "sessions": 112712,
+    "impressions": 38336,
+    "clicks": 593,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-24T10:06:36.337Z",
-    "sessions": 91386,
-    "impressions": 46219,
-    "clicks": 149,
-    "averagePosition": 8.6
+    "date": "2026-10-10T09:10:03.494Z",
+    "sessions": 111340,
+    "impressions": 35909,
+    "clicks": 564,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-25T10:05:20.538Z",
-    "sessions": 91632,
-    "impressions": 46272,
-    "clicks": 156,
-    "averagePosition": 8.6
+    "date": "2026-10-11T09:09:46.024Z",
+    "sessions": 113023,
+    "impressions": 35718,
+    "clicks": 594,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-26T10:06:38.486Z",
-    "sessions": 91906,
-    "impressions": 46247,
-    "clicks": 162,
-    "averagePosition": 8.6
+    "date": "2026-10-12T09:22:50.961Z",
+    "sessions": 113620,
+    "impressions": 33787,
+    "clicks": 609,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-27T09:44:38.460Z",
-    "sessions": 94473,
-    "impressions": 46353,
-    "clicks": 164,
-    "averagePosition": 8.6
+    "date": "2026-10-13T09:15:10.026Z",
+    "sessions": 111805,
+    "impressions": 32032,
+    "clicks": 602,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-28T10:01:30.372Z",
-    "sessions": 96325,
-    "impressions": 46524,
-    "clicks": 169,
-    "averagePosition": 8.7
+    "date": "2026-10-14T09:10:54.178Z",
+    "sessions": 112711,
+    "impressions": 30024,
+    "clicks": 608,
+    "averagePosition": 7.1
   },
   {
-    "date": "2026-06-29T10:37:03.304Z",
-    "sessions": 99809,
-    "impressions": 46072,
-    "clicks": 172,
-    "averagePosition": 8.7
+    "date": "2026-10-15T09:10:34.035Z",
+    "sessions": 114813,
+    "impressions": 28410,
+    "clicks": 615,
+    "averagePosition": 7
   },
   {
-    "date": "2026-06-30T10:14:26.051Z",
-    "sessions": 97951,
-    "impressions": 45883,
-    "clicks": 173,
-    "averagePosition": 8.7
+    "date": "2026-10-16T09:10:11.510Z",
+    "sessions": 115527,
+    "impressions": 27368,
+    "clicks": 603,
+    "averagePosition": 7
   },
   {
-    "date": "2026-07-01T10:22:25.671Z",
-    "sessions": 102213,
-    "impressions": 45607,
-    "clicks": 178,
-    "averagePosition": 8.7
+    "date": "2026-10-17T09:08:48.539Z",
+    "sessions": 114345,
+    "impressions": 27097,
+    "clicks": 611,
+    "averagePosition": 7
+  },
+  {
+    "date": "2026-10-18T09:08:40.824Z",
+    "sessions": 113791,
+    "impressions": 28138,
+    "clicks": 632,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-10-19T09:15:31.638Z",
+    "sessions": 113285,
+    "impressions": 27940,
+    "clicks": 627,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-10-20T09:10:15.215Z",
+    "sessions": 114071,
+    "impressions": 26512,
+    "clicks": 597,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-10-21T09:10:34.707Z",
+    "sessions": 113493,
+    "impressions": 26528,
+    "clicks": 612,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-10-22T09:10:28.816Z",
+    "sessions": 116137,
+    "impressions": 26241,
+    "clicks": 612,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-10-23T09:10:28.548Z",
+    "sessions": 117945,
+    "impressions": 27188,
+    "clicks": 631,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-10-24T09:08:38.360Z",
+    "sessions": 118879,
+    "impressions": 27456,
+    "clicks": 635,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-10-25T09:08:42.442Z",
+    "sessions": 118191,
+    "impressions": 27616,
+    "clicks": 636,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-10-26T09:17:08.064Z",
+    "sessions": 121327,
+    "impressions": 27500,
+    "clicks": 635,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-10-27T09:11:08.607Z",
+    "sessions": 116262,
+    "impressions": 27711,
+    "clicks": 636,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-10-28T09:08:07.707Z",
+    "sessions": 115996,
+    "impressions": 27773,
+    "clicks": 647,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-10-29T09:07:52.849Z",
+    "sessions": 116910,
+    "impressions": 27663,
+    "clicks": 644,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-10-30T09:07:45.937Z",
+    "sessions": 115936,
+    "impressions": 26775,
+    "clicks": 611,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-10-31T09:05:46.301Z",
+    "sessions": 117947,
+    "impressions": 26962,
+    "clicks": 622,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-01T09:05:42.830Z",
+    "sessions": 118026,
+    "impressions": 28036,
+    "clicks": 662,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-02T09:08:35.318Z",
+    "sessions": 118338,
+    "impressions": 27771,
+    "clicks": 658,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-03T09:06:44.623Z",
+    "sessions": 116242,
+    "impressions": 26757,
+    "clicks": 636,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-04T09:06:42.846Z",
+    "sessions": 115932,
+    "impressions": 26628,
+    "clicks": 647,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-05T09:06:55.541Z",
+    "sessions": 114645,
+    "impressions": 27540,
+    "clicks": 675,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-06T09:07:21.719Z",
+    "sessions": 114207,
+    "impressions": 26569,
+    "clicks": 658,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-07T09:05:36.856Z",
+    "sessions": 113619,
+    "impressions": 26542,
+    "clicks": 660,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-08T09:06:05.665Z",
+    "sessions": 114737,
+    "impressions": 27556,
+    "clicks": 693,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-09T09:08:33.016Z",
+    "sessions": 116679,
+    "impressions": 27463,
+    "clicks": 693,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-10T09:06:56.725Z",
+    "sessions": 117061,
+    "impressions": 27151,
+    "clicks": 682,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-11T09:06:54.348Z",
+    "sessions": 115072,
+    "impressions": 26733,
+    "clicks": 685,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-12T09:06:49.467Z",
+    "sessions": 115624,
+    "impressions": 26562,
+    "clicks": 711,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-14T09:05:30.851Z",
+    "sessions": 117052,
+    "impressions": 24285,
+    "clicks": 673,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-15T09:05:42.206Z",
+    "sessions": 111274,
+    "impressions": 26081,
+    "clicks": 739,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-11-16T09:09:15.256Z",
+    "sessions": 124190,
+    "impressions": 25781,
+    "clicks": 741,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-11-17T09:07:17.832Z",
+    "sessions": 123785,
+    "impressions": 25575,
+    "clicks": 772,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-11-18T09:06:35.263Z",
+    "sessions": 123510,
+    "impressions": 25459,
+    "clicks": 795,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-11-19T09:06:45.834Z",
+    "sessions": 122875,
+    "impressions": 25413,
+    "clicks": 819,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-11-20T09:07:09.446Z",
+    "sessions": 122605,
+    "impressions": 25247,
+    "clicks": 814,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-11-21T09:05:57.054Z",
+    "sessions": 122390,
+    "impressions": 25206,
+    "clicks": 826,
+    "averagePosition": 7.2
+  },
+  {
+    "date": "2026-11-22T09:06:20.064Z",
+    "sessions": 122791,
+    "impressions": 25107,
+    "clicks": 832,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-11-23T09:08:26.449Z",
+    "sessions": 124207,
+    "impressions": 24590,
+    "clicks": 826,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-11-24T09:07:11.076Z",
+    "sessions": 124061,
+    "impressions": 24335,
+    "clicks": 822,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-11-25T09:07:00.104Z",
+    "sessions": 123185,
+    "impressions": 24526,
+    "clicks": 827,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-11-26T09:07:02.412Z",
+    "sessions": 121749,
+    "impressions": 24645,
+    "clicks": 841,
+    "averagePosition": 7
+  },
+  {
+    "date": "2026-11-27T09:06:55.131Z",
+    "sessions": 120471,
+    "impressions": 24939,
+    "clicks": 841,
+    "averagePosition": 7
+  },
+  {
+    "date": "2026-11-28T09:05:57.178Z",
+    "sessions": 120610,
+    "impressions": 25385,
+    "clicks": 854,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-11-29T09:06:17.929Z",
+    "sessions": 121950,
+    "impressions": 25697,
+    "clicks": 860,
+    "averagePosition": 7.1
+  },
+  {
+    "date": "2026-11-30T09:09:07.598Z",
+    "sessions": 120179,
+    "impressions": 26221,
+    "clicks": 862,
+    "averagePosition": 7.3
+  },
+  {
+    "date": "2026-12-02T09:09:08.388Z",
+    "sessions": 121272,
+    "impressions": 26722,
+    "clicks": 860,
+    "averagePosition": 7.4
+  },
+  {
+    "date": "2026-12-03T09:09:04.975Z",
+    "sessions": 120935,
+    "impressions": 27359,
+    "clicks": 866,
+    "averagePosition": 7.5
+  },
+  {
+    "date": "2026-12-04T09:07:14.070Z",
+    "sessions": 122738,
+    "impressions": 27958,
+    "clicks": 872,
+    "averagePosition": 7.6
+  },
+  {
+    "date": "2026-12-05T09:05:59.677Z",
+    "sessions": 123094,
+    "impressions": 28100,
+    "clicks": 870,
+    "averagePosition": 7.7
+  },
+  {
+    "date": "2026-12-06T09:06:05.105Z",
+    "sessions": 121145,
+    "impressions": 28679,
+    "clicks": 875,
+    "averagePosition": 7.8
+  },
+  {
+    "date": "2026-12-07T09:08:48.858Z",
+    "sessions": 122031,
+    "impressions": 28930,
+    "clicks": 879,
+    "averagePosition": 7.8
+  },
+  {
+    "date": "2026-12-08T09:07:04.702Z",
+    "sessions": 123337,
+    "impressions": 29615,
+    "clicks": 903,
+    "averagePosition": 7.9
+  },
+  {
+    "date": "2026-12-09T09:08:29.788Z",
+    "sessions": 124370,
+    "impressions": 30364,
+    "clicks": 887,
+    "averagePosition": 8
+  },
+  {
+    "date": "2026-12-10T09:07:58.775Z",
+    "sessions": 125099,
+    "impressions": 29437,
+    "clicks": 850,
+    "averagePosition": 8.1
+  },
+  {
+    "date": "2026-12-11T09:07:37.636Z",
+    "sessions": 119576,
+    "impressions": 31453,
+    "clicks": 880,
+    "averagePosition": 8.1
+  },
+  {
+    "date": "2026-12-12T09:07:22.634Z",
+    "sessions": 120877,
+    "impressions": 31744,
+    "clicks": 876,
+    "averagePosition": 8.1
+  },
+  {
+    "date": "2026-12-13T09:07:13.776Z",
+    "sessions": 120780,
+    "impressions": 31727,
+    "clicks": 870,
+    "averagePosition": 8.1
   }
 ]

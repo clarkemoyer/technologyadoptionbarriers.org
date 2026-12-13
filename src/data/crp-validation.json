@@ -3303,12 +3303,12 @@
             "total_criteria": 4
           }
         },
-        "last_run_utc": "2026-07-01T11:52:54.098958+00:00"
+        "last_run_utc": "2026-12-13T10:49:43.328692+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-07-01T11:52:54.099372+00:00",
+        "last_run_utc": "2026-12-13T10:49:43.329139+00:00",
         "all_passing": null
       },
       "factor_analysis": {
