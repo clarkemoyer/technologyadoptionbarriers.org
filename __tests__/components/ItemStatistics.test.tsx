@@ -96,9 +96,9 @@ describe('ItemStatistics', () => {
   })
 
   it('shows a pending note, not the sentinel, when no group has data yet', () => {
-    render(<ItemStatistics groups={GROUPS} blocksByGroup={{}} />)
+    const { container } = render(<ItemStatistics groups={GROUPS} blocksByGroup={{}} />)
     expect(screen.getByText(/after the next daily analysis run/)).toBeInTheDocument()
-    expect(screen.queryByText(new RegExp(DATA_UNAVAILABLE.replace(/[[\]]/g, '\\$&')))).toBeNull()
+    expect(container).not.toHaveTextContent(DATA_UNAVAILABLE)
     expect(screen.queryByRole('table')).toBeNull()
   })
 
