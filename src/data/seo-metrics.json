@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-17T09:05:53.418Z",
-  "dashboardSyncedAt": "2026-12-17T09:05:53.418Z",
+  "generatedAt": "2026-12-18T09:05:53.620Z",
+  "dashboardSyncedAt": "2026-12-18T09:05:53.620Z",
   "dateRange": {
-    "startDate": "2026-11-19",
-    "endDate": "2026-12-17"
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-18"
   },
   "overview": {
-    "organicSessions": 121814,
-    "organicSessionsChange": 165,
-    "totalImpressions": 30889,
-    "totalImpressionsChange": 13,
-    "totalClicks": 817,
-    "totalClicksChange": 12,
-    "averageCTR": 2.64,
+    "organicSessions": 121749,
+    "organicSessionsChange": -65,
+    "totalImpressions": 30829,
+    "totalImpressionsChange": -60,
+    "totalClicks": 825,
+    "totalClicksChange": 8,
+    "averageCTR": 2.68,
     "averageCTRUnit": "percent",
-    "averageCTRChange": 0.03,
+    "averageCTRChange": 0.04,
     "averageCTRChangeUnit": "percentagePoints",
-    "averagePosition": 8.2,
-    "averagePositionChange": 0,
+    "averagePosition": 8.3,
+    "averagePositionChange": 0.1,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
     "indexedPages": 47,
@@ -28,30 +28,30 @@
   "topKeywords": [
     {
       "keyword": "toe framework",
-      "position": 4.4,
+      "position": 4.3,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 27,
-      "impressions": 1234,
-      "ctr": 2.2
+      "clicks": 25,
+      "impressions": 1215,
+      "ctr": 2.1
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990",
-      "position": 1.8,
+      "position": 1.6,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 12,
-      "impressions": 29,
-      "ctr": 41.4
+      "clicks": 11,
+      "impressions": 28,
+      "ctr": 39.3
     },
     {
       "keyword": "technology organization environment framework",
-      "position": 3.7,
+      "position": 3.4,
       "previousPosition": null,
       "volume": 0,
       "clicks": 9,
-      "impressions": 119,
-      "ctr": 7.6
+      "impressions": 115,
+      "ctr": 7.8
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990)",
@@ -59,30 +59,30 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 9,
-      "impressions": 26,
-      "ctr": 34.6
+      "impressions": 27,
+      "ctr": 33.3
     },
     {
       "keyword": "tornatzky and fleischer (1990)",
-      "position": 2.9,
+      "position": 2.8,
       "previousPosition": null,
       "volume": 0,
       "clicks": 9,
-      "impressions": 66,
-      "ctr": 13.6
+      "impressions": 68,
+      "ctr": 13.2
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
-      "position": 2.4,
+      "position": 2.2,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 7,
-      "impressions": 68,
-      "ctr": 10.3
+      "clicks": 8,
+      "impressions": 70,
+      "ctr": 11.4
     },
     {
       "keyword": "the technology–organization–environment framework",
-      "position": 6.7,
+      "position": 6.6,
       "previousPosition": null,
       "volume": 0,
       "clicks": 5,
@@ -91,16 +91,16 @@
     },
     {
       "keyword": "tornatzky, l. g., & fleischer, m. (1990). the processes of technological innovation. lexington books.",
-      "position": 4.6,
+      "position": 4.4,
       "previousPosition": null,
       "volume": 0,
       "clicks": 5,
-      "impressions": 104,
-      "ctr": 4.8
+      "impressions": 102,
+      "ctr": 4.9
     },
     {
       "keyword": "an updated and streamlined technology readiness index: tri 2.0",
-      "position": 7,
+      "position": 6.9,
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
@@ -109,11 +109,11 @@
     },
     {
       "keyword": "tam 2",
-      "position": 4.6,
+      "position": 4.4,
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
-      "impressions": 108,
+      "impressions": 107,
       "ctr": 3.7
     }
   ],
