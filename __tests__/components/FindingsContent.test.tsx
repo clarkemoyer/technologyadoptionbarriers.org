@@ -8,7 +8,7 @@
  */
 
 import React from 'react'
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import '@testing-library/jest-dom'
 import { axe, toHaveNoViolations } from 'jest-axe'
 import { FindingsContent, type FindingsData } from '@/components/results/findings/FindingsContent'
@@ -337,5 +337,62 @@ describe('FindingsContent — empty / DATA_UNAVAILABLE', () => {
     expect(screen.getAllByText(/Effect size data missing/).length).toBeGreaterThan(0)
     expect(screen.getAllByText(/Cross-tabulation data missing/).length).toBeGreaterThan(0)
     expect(screen.getAllByText(/Inferential statistics missing/).length).toBeGreaterThan(0)
+  })
+})
+
+describe('FindingsContent — per-item statistics', () => {
+  const ITEMS = {
+    barriers: [{ item: 'B1', text: 'Resistance to change.', mean: 3.06, sd: 1.26, n: 197 }],
+    readiness: [],
+    maturity: [],
+  }
+  const withItems = (keys: string[]): FindingsData => ({
+    ...MOCK_DATA,
+    sample_details: Object.fromEntries(
+      Object.entries(MOCK_DATA.sample_details ?? {}).map(([k, v]) => [
+        k,
+        keys.includes(k) ? { ...v, item_descriptives: ITEMS } : v,
+      ])
+    ),
+  })
+
+  it('shows a pending note when the pipeline has not emitted item stats yet', () => {
+    render(<FindingsContent variant="live" data={MOCK_DATA} validationData={{}} />)
+    expect(screen.getByRole('heading', { name: 'Per-Item Statistics' })).toBeInTheDocument()
+    expect(screen.getByText(/after the next daily analysis run/)).toBeInTheDocument()
+  })
+
+  it('live variant shows one column per primary group (four)', () => {
+    render(
+      <FindingsContent
+        variant="live"
+        data={withItems([
+          'conservative_clean',
+          'flexible_clean',
+          'prolific_accepted',
+          'v2_finished',
+        ])}
+        validationData={{}}
+      />
+    )
+    const row = screen.getByRole('row', { name: /B1 Resistance to change/ })
+    expect(within(row).getAllByText('n=197')).toHaveLength(4)
+  })
+
+  it('crp variant shows only the three CRP groups', () => {
+    render(
+      <FindingsContent
+        variant="crp"
+        data={withItems([
+          'conservative_clean',
+          'flexible_clean',
+          'prolific_accepted',
+          'v2_finished',
+        ])}
+        validationData={{}}
+      />
+    )
+    const row = screen.getByRole('row', { name: /B1 Resistance to change/ })
+    expect(within(row).getAllByText('n=197')).toHaveLength(3)
   })
 })

@@ -13,6 +13,10 @@ import EffectSizeChart from '@/components/effect-size-chart'
 import { DATA_UNAVAILABLE } from '@/lib/sentinelMarker'
 import { InferentialExtensions } from '@/components/results/findings/InferentialExtensions'
 import { buildInferentialExtensionsProps } from '@/lib/results/buildInferentialExtensionsProps'
+import {
+  ItemStatistics,
+  type ItemDescriptivesBlock,
+} from '@/components/results/findings/ItemStatistics'
 
 interface EffectSizeConstruct {
   tech_mean?: number | null
@@ -72,6 +76,7 @@ interface SampleDetail {
   effect_sizes?: Record<string, EffectSizeGroup>
   cross_tabs?: { by_role?: CrossTabRow[]; by_org_size?: CrossTabRow[] }
   inferential?: InferentialDataBlock
+  item_descriptives?: ItemDescriptivesBlock
 }
 
 type Sample = {
@@ -611,6 +616,13 @@ export const FindingsContent = ({ variant, data, validationData }: FindingsConte
         </section>
 
         <InferentialExtensions {...inferentialExtensionsProps} />
+
+        <ItemStatistics
+          groups={config.groups}
+          blocksByGroup={Object.fromEntries(
+            config.groups.map((g) => [g.key, sampleDetails[g.key]?.item_descriptives])
+          )}
+        />
 
         <section className="mb-12 text-gray-800">
           <h2 className={H2_CLASSES}>Completed Analyses</h2>
