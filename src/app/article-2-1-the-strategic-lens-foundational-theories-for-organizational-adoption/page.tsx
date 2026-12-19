@@ -10,6 +10,7 @@ import {
 } from '@/lib/articleStyles'
 import SeriesNavigation from '@/components/series-navigation'
 import ArticleTOC from '@/components/article-toc'
+import Citation from '@/components/ui/citation'
 
 export const metadata: Metadata = {
   title: 'Article 2.1: The Strategic Lens - Foundational Theories for Organizational Adoption',
@@ -304,14 +305,17 @@ const Article21Page = () => {
             <li>
               Wernerfelt, B. (1984). A resource-based view of the firm. Strategic Management
               Journal, 5(2), 171-180.
+              <Citation doi="10.1002/smj.4250050207" />
             </li>
             <li>
               Barney, J. B. (1991). Firm resources and sustained competitive advantage. Journal of
               Management, 17(1), 99-120.
+              <Citation doi="10.1177/014920639101700108" />
             </li>
             <li>
               Teece, D. J., Pisano, G., &amp; Shuen, A. (1997). Dynamic capabilities and strategic
-              management. Strategic Management Journal, 18(S1), 509-533.
+              management. Strategic Management Journal, 18(7), 509-533.
+              <Citation doi="10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z" />
             </li>
             <li>
               Davenport, T. H., &amp; Short, J. E. (1990). The new industrial engineering:
