@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-19T09:05:22.106Z",
-  "dashboardSyncedAt": "2026-12-19T09:05:22.106Z",
+  "generatedAt": "2026-12-20T09:05:49.198Z",
+  "dashboardSyncedAt": "2026-12-20T09:05:49.198Z",
   "dateRange": {
-    "startDate": "2026-11-21",
-    "endDate": "2026-12-19"
+    "startDate": "2026-11-22",
+    "endDate": "2026-12-20"
   },
   "overview": {
-    "organicSessions": 121336,
-    "organicSessionsChange": -413,
-    "totalImpressions": 30849,
-    "totalImpressionsChange": 20,
-    "totalClicks": 821,
-    "totalClicksChange": -4,
+    "organicSessions": 120584,
+    "organicSessionsChange": -752,
+    "totalImpressions": 30977,
+    "totalImpressionsChange": 128,
+    "totalClicks": 824,
+    "totalClicksChange": 3,
     "averageCTR": 2.66,
     "averageCTRUnit": "percent",
-    "averageCTRChange": -0.02,
+    "averageCTRChange": 0,
     "averageCTRChangeUnit": "percentagePoints",
     "averagePosition": 8.3,
     "averagePositionChange": 0,
@@ -31,9 +31,18 @@
       "position": 4.2,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 24,
-      "impressions": 1202,
-      "ctr": 2
+      "clicks": 26,
+      "impressions": 1210,
+      "ctr": 2.1
+    },
+    {
+      "keyword": "toe framework (tornatzky and fleischer 1990)",
+      "position": 1.3,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 10,
+      "impressions": 28,
+      "ctr": 35.7
     },
     {
       "keyword": "technology organization environment framework",
@@ -41,17 +50,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 9,
-      "impressions": 111,
-      "ctr": 8.1
-    },
-    {
-      "keyword": "toe framework (tornatzky and fleischer 1990)",
-      "position": 1.3,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 9,
-      "impressions": 27,
-      "ctr": 33.3
+      "impressions": 108,
+      "ctr": 8.3
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990",
@@ -77,8 +77,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 8,
-      "impressions": 66,
-      "ctr": 12.1
+      "impressions": 67,
+      "ctr": 11.9
     },
     {
       "keyword": "the technology–organization–environment framework",
@@ -95,8 +95,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 5,
-      "impressions": 46,
-      "ctr": 10.9
+      "impressions": 47,
+      "ctr": 10.6
     },
     {
       "keyword": "tam 2",
@@ -104,16 +104,16 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
-      "impressions": 107,
-      "ctr": 3.7
+      "impressions": 104,
+      "ctr": 3.8
     },
     {
       "keyword": "tam2",
-      "position": 5.3,
+      "position": 5.4,
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
-      "impressions": 346,
+      "impressions": 343,
       "ctr": 1.2
     }
   ],
