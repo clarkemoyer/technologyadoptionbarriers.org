@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T10:45:14.006287+00:00",
-  "last_updated": "2026-12-20T10:45:14.006289+00:00",
+  "updatedAt": "2026-12-21T10:42:27.254290+00:00",
+  "last_updated": "2026-12-21T10:42:27.254292+00:00",
   "study": {
     "id": "69c17630acada6abeead2da5",
     "name": "Technology Adoption Barriers Survey (2026)",
@@ -98,7 +98,7 @@
   },
   "autoApproveRunway": {
     "thresholdDays": 21,
-    "computedAt": "2026-12-20T10:45:14.006202+00:00",
+    "computedAt": "2026-12-21T10:42:27.254217+00:00",
     "totalAwaitingReview": 0,
     "evaluatedCount": 0,
     "skippedMissingCompletedAt": 0,
