@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-14T06:37:17Z",
-  "commit_sha": "63a172d90acae23130fdd5390bd33e6a3562b4be",
-  "commit_count": 8803,
-  "lines_of_code": 226562,
+  "as_of": "2026-12-21T06:28:15Z",
+  "commit_sha": "6a61fe38532fb17d7869adf78228f42b5bb83aa0",
+  "commit_count": 8864,
+  "lines_of_code": 226579,
   "comments": 13601,
-  "blanks": 29624,
-  "total_lines": 269787,
+  "blanks": 29630,
+  "total_lines": 269810,
   "tracked_files": 815,
   "github_workflows": 54,
   "integrations": 8,
@@ -44,9 +44,9 @@
     {
       "language": "YAML",
       "files": 62,
-      "code": 16639,
+      "code": 16656,
       "comment": 1071,
-      "blank": 3742
+      "blank": 3748
     },
     {
       "language": "CSV",
