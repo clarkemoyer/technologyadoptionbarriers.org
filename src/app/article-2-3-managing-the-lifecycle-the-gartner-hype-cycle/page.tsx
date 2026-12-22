@@ -10,6 +10,7 @@ import {
 } from '@/lib/articleStyles'
 import SeriesNavigation from '@/components/series-navigation'
 import ArticleTOC from '@/components/article-toc'
+import Citation from '@/components/ui/citation'
 
 export const metadata: Metadata = {
   title: 'Article 2.3: Managing the Lifecycle - The Gartner Hype Cycle',
@@ -299,15 +300,8 @@ const Article23Page = () => {
           <ol className={REFERENCES_OL_CLASSES}>
             <li>Fenn, J. (1995). When to leap on the hype cycle. Gartner.</li>
             <li>
-              Gartner. (2025). Gartner Hype Cycle research methodology. Retrieved from{' '}
-              <a
-                href="https://www.gartner.com/en/research/methodologies/gartner-hype-cycle"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                https://www.gartner.com/en/research/methodologies/gartner-hype-cycle
-              </a>
+              Gartner. (2025). Gartner Hype Cycle research methodology.
+              <Citation url="https://www.gartner.com/en/research/methodologies/gartner-hype-cycle" />
             </li>
             <li>
               Linden, A., &amp; Fenn, J. (2003). Understanding Gartner&apos;s Hype Cycles. Gartner.
@@ -319,7 +313,8 @@ const Article23Page = () => {
             </li>
             <li>
               Teece, D. J., Pisano, G., &amp; Shuen, A. (1997). Dynamic capabilities and strategic
-              management. Strategic Management Journal, 18(S1), 509-533.
+              management. Strategic Management Journal, 18(7), 509-533.
+              <Citation doi="10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z" />
             </li>
           </ol>
         </section>

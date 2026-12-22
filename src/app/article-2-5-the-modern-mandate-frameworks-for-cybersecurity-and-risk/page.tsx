@@ -10,6 +10,7 @@ import {
 } from '@/lib/articleStyles'
 import SeriesNavigation from '@/components/series-navigation'
 import ArticleTOC from '@/components/article-toc'
+import Citation from '@/components/ui/citation'
 
 export const metadata: Metadata = {
   title: 'Article 2.5: The Modern Mandate - Frameworks for Cybersecurity and Risk',
@@ -306,18 +307,22 @@ const Article25Page = () => {
             <li>
               NIST. (2018). Risk Management Framework for Information Systems and Organizations (SP
               800-37, Rev. 2). National Institute of Standards and Technology.
+              <Citation doi="10.6028/NIST.SP.800-37r2" />
             </li>
             <li>
               NIST. (2018). Framework for Improving Critical Infrastructure Cybersecurity, Version
               1.1. National Institute of Standards and Technology.
+              <Citation doi="10.6028/NIST.CSWP.04162018" />
             </li>
             <li>
               U.S. Department of Defense. (n.d.). Cybersecurity Maturity Model Certification (CMMC)
               2.0. DoD Contract Management Guidance.
+              <Citation url="https://dodcio.defense.gov/CMMC/About/" />
             </li>
             <li>
               ISO/IEC. (2022). ISO/IEC 27001:2022 - Information Security Management Systems.
               International Organization for Standardization.
+              <Citation url="https://www.iso.org/standard/27001" />
             </li>
           </ol>
         </section>

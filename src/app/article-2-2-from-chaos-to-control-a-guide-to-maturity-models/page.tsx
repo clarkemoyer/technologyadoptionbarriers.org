@@ -10,6 +10,7 @@ import {
 } from '@/lib/articleStyles'
 import SeriesNavigation from '@/components/series-navigation'
 import ArticleTOC from '@/components/article-toc'
+import Citation from '@/components/ui/citation'
 
 export const metadata: Metadata = {
   title: 'Article 2.2: From Chaos to Control - A Guide to Maturity Models',
@@ -407,10 +408,13 @@ const Article22Page = () => {
             <li>
               Cooper, R. B., &amp; Zmud, R. W. (1990). Information technology implementation
               research: A technological diffusion approach. Management Science, 36(2), 123-139.
+              <Citation doi="10.1287/mnsc.36.2.123" />
             </li>
             <li>
-              Paulk, M. C., et al. (1993). Capability maturity model for software, version 1.1.
-              Carnegie Mellon.
+              Paulk, M. C., Curtis, B., Chrissis, M. B., &amp; Weber, C. V. (1993). Capability
+              maturity model for software, version 1.1 (CMU/SEI-93-TR-024). Software Engineering
+              Institute, Carnegie Mellon University.
+              <Citation url="https://www.sei.cmu.edu/reports/93tr024.pdf" />
             </li>
           </ol>
         </section>
