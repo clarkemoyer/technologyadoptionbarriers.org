@@ -3300,12 +3300,12 @@
             "total_criteria": 4
           }
         },
-        "last_run_utc": "2026-12-25T10:33:22.323950+00:00"
+        "last_run_utc": "2026-12-26T10:33:35.321106+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-25T10:33:22.324376+00:00",
+        "last_run_utc": "2026-12-26T10:33:35.321515+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -5843,12 +5843,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-25T10:34:20.977801+00:00"
+        "last_run_utc": "2026-12-26T10:34:55.426401+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-25T10:34:20.978098+00:00",
+        "last_run_utc": "2026-12-26T10:34:55.426703+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -8408,12 +8408,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-25T10:35:19.597994+00:00"
+        "last_run_utc": "2026-12-26T10:36:19.605596+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-25T10:35:19.598239+00:00",
+        "last_run_utc": "2026-12-26T10:36:19.605884+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -10973,12 +10973,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-25T10:36:21.026387+00:00"
+        "last_run_utc": "2026-12-26T10:37:47.887208+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-25T10:36:21.026639+00:00",
+        "last_run_utc": "2026-12-26T10:37:47.887509+00:00",
         "all_passing": null
       },
       "factor_analysis": {
@@ -13538,12 +13538,12 @@
             "total_criteria": 10
           }
         },
-        "last_run_utc": "2026-12-25T10:37:21.983411+00:00"
+        "last_run_utc": "2026-12-26T10:39:16.707199+00:00"
       },
       "r_parity_tests": {
         "count": 16,
         "ci_workflow": ".github/workflows/validate-analysis.yml",
-        "last_run_utc": "2026-12-25T10:37:21.983660+00:00",
+        "last_run_utc": "2026-12-26T10:39:16.707493+00:00",
         "all_passing": null
       },
       "factor_analysis": {
