@@ -5,8 +5,10 @@ import io
 import json
 import sys
 import zipfile
+from http.client import IncompleteRead
 from pathlib import Path
 from unittest.mock import patch, MagicMock
+from urllib.error import HTTPError, URLError
 
 import pytest
 
@@ -165,6 +167,111 @@ class TestQualtricsExport:
                         "token", "https://q.example.com", "SV_1",
                         str(tmp_path / "out.csv"),
                     )
+
+
+class TestQualtricsExportRetry:
+    """Transient-failure handling, exercised through the real _http wrapper."""
+
+    RATE_LIMIT_BODY = (
+        b'{"meta":{"httpStatus":"429 - Too many requests",'
+        b'"error":{"errorCode":"RL_1.0"}}}'
+    )
+
+    def _error(self, code, headers=None):
+        return HTTPError(
+            "https://q.example.com", code, "error", headers or {},
+            io.BytesIO(self.RATE_LIMIT_BODY),
+        )
+
+    def _ok(self, body):
+        resp = MagicMock()
+        resp.__enter__.return_value.read.return_value = body
+        return resp
+
+    def _success(self):
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as zf:
+            zf.writestr("responses.csv", "ResponseId\nR_001\n")
+        return [
+            self._ok(b'{"result": {"progressId": "p1"}}'),
+            self._ok(b'{"result": {"percentComplete": 100, "fileId": "f1"}}'),
+            self._ok(buf.getvalue()),
+        ]
+
+    def _run(self, tmp_path, outcomes):
+        """Run the export; return (urlopen mock, sleep durations, error)."""
+        from tabs_api import qualtrics_export_csv
+
+        error = None
+        with patch("tabs_api.urlopen", side_effect=outcomes) as mock_open:
+            with patch("tabs_api.time.sleep") as mock_sleep:
+                try:
+                    qualtrics_export_csv(
+                        "token", "https://q.example.com", "SV_1",
+                        str(tmp_path / "out.csv"),
+                    )
+                except Exception as exc:
+                    error = exc
+        return mock_open, [c.args[0] for c in mock_sleep.call_args_list], error
+
+    @pytest.mark.parametrize("failed_step", [0, 1, 2])
+    @pytest.mark.parametrize(
+        "make_error",
+        [
+            lambda self: self._error(429),
+            lambda self: self._error(503),
+            lambda self: URLError("connection refused"),
+            lambda self: ConnectionResetError("reset"),
+            lambda self: TimeoutError("timed out"),
+            lambda self: IncompleteRead(b"partial"),
+        ],
+        ids=["429", "503", "urlerror", "reset", "timeout", "incomplete"],
+    )
+    def test_recovers_from_transient_error(self, tmp_path, failed_step, make_error):
+        """One transient failure on POST, poll, or download is retried."""
+        outcomes = self._success()
+        outcomes.insert(failed_step, make_error(self))
+        mock_open, _, error = self._run(tmp_path, outcomes)
+        assert error is None
+        assert mock_open.call_count == 4
+        assert "R_001" in (tmp_path / "out.csv").read_text()
+
+    def test_backoff_grows_then_raises_original_error(self, tmp_path):
+        """A persistent 429 backs off exponentially, then surfaces the 429."""
+        mock_open, sleeps, error = self._run(
+            tmp_path, [self._error(429) for _ in range(6)]
+        )
+        assert mock_open.call_count == 6
+        assert sleeps == [5, 10, 20, 40, 60]
+        assert isinstance(error, RuntimeError)
+        assert "HTTP 429 POST" in str(error)
+        assert "RL_1.0" in str(error)
+
+    @pytest.mark.parametrize("code", [400, 401, 403, 404])
+    def test_permanent_errors_fail_immediately(self, tmp_path, code):
+        """Bad credentials or requests are not retried."""
+        mock_open, sleeps, error = self._run(tmp_path, [self._error(code)])
+        assert mock_open.call_count == 1
+        assert sleeps == []
+        assert f"HTTP {code}" in str(error)
+
+    @pytest.mark.parametrize(
+        "retry_after, expected",
+        [
+            ("30", 30),
+            ("1", 5),
+            ("9999", 120),
+            ("Mon, 28 Dec 2026 10:32:00 GMT", 5),
+        ],
+    )
+    def test_retry_after_header(self, tmp_path, retry_after, expected):
+        """Retry-After can lengthen the wait, up to a cap."""
+        outcomes = [
+            self._error(429, {"Retry-After": retry_after}), *self._success()
+        ]
+        _, sleeps, error = self._run(tmp_path, outcomes)
+        assert error is None
+        assert sleeps[0] == expected
 
 
 # ── Prolific auth checks (mocked) ───────────────────────────
