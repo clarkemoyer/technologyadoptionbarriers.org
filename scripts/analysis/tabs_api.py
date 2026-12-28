@@ -28,10 +28,11 @@ import os
 import sys
 import time
 import zipfile
+from http.client import HTTPException
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Callable, Dict, List, Optional, TypeVar
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 
 # ---------------------------------------------------------------------------
@@ -184,6 +185,63 @@ def _json_request(method: str, url: str, headers: Dict[str, str],
     return json.loads(raw)
 
 
+_T = TypeVar("_T")
+
+# Six attempts wait 5+10+20+40+60 = 135s in total, long enough to outlast a
+# per-minute rate-limit window.
+_RETRY_MAX_ATTEMPTS = 6
+_RETRY_BASE_DELAY = 5
+_RETRY_MAX_DELAY = 60
+# Upper bound on a server-supplied Retry-After, so a large value cannot hang the job.
+_RETRY_AFTER_CAP = 120
+
+
+def _is_transient_error(exc: Exception) -> bool:
+    """True for HTTP 429/5xx and connection-level failures."""
+    # _http wraps HTTPError in RuntimeError and keeps the original as __cause__.
+    cause = exc.__cause__ if isinstance(exc, RuntimeError) else exc
+    if isinstance(cause, HTTPError):  # check before URLError, its parent class
+        return cause.code == 429 or 500 <= cause.code < 600
+    return isinstance(
+        cause, (URLError, TimeoutError, ConnectionError, HTTPException)
+    )
+
+
+def _retry_delay(exc: Exception, attempt: int) -> int:
+    """Seconds to wait after failed attempt number ``attempt`` (1-based)."""
+    delay = min(_RETRY_BASE_DELAY * 2 ** (attempt - 1), _RETRY_MAX_DELAY)
+    cause = exc.__cause__
+    if isinstance(cause, HTTPError) and cause.headers is not None:
+        retry_after = str(cause.headers.get("Retry-After") or "").strip()
+        # The HTTP-date form is ignored; exponential backoff still applies.
+        if retry_after.isdecimal():
+            delay = max(delay, min(int(retry_after), _RETRY_AFTER_CAP))
+    return delay
+
+
+def _with_retry(label: str, request: Callable[[], _T]) -> _T:
+    """Call ``request``, retrying transient failures with exponential backoff.
+
+    Only use for requests that are safe to repeat. Non-transient errors
+    (e.g. 401/403) and the final transient failure propagate unchanged.
+    """
+    attempt = 1
+    while True:
+        try:
+            return request()
+        except Exception as exc:
+            if attempt >= _RETRY_MAX_ATTEMPTS or not _is_transient_error(exc):
+                raise
+            delay = _retry_delay(exc, attempt)
+            print(
+                f"  {label}: transient failure on attempt "
+                f"{attempt}/{_RETRY_MAX_ATTEMPTS}, retrying in {delay}s: {exc}",
+                file=sys.stderr,
+            )
+            time.sleep(delay)
+            attempt += 1
+
+
 # ---------------------------------------------------------------------------
 # Qualtrics API
 # ---------------------------------------------------------------------------
@@ -202,6 +260,9 @@ def qualtrics_export_csv(
       2. GET  /export-responses/{progressId}  → poll until fileId
       3. GET  /export-responses/{fileId}/file → download ZIP → extract CSV
 
+    Each request retries on 429/5xx/connection errors. Repeating the POST is
+    safe: it only starts another export job and does not change survey data.
+
     Args:
         api_token: Qualtrics API token
         base_url: Qualtrics base URL (e.g. https://smeal.yul1.qualtrics.com)
@@ -219,7 +280,10 @@ def qualtrics_export_csv(
     # Step 1: Start export
     print(f"Starting Qualtrics export for survey {survey_id}...")
     body = {"format": "csv", "useLabels": use_labels, "compress": True}
-    resp = _json_request("POST", export_url, headers, body)
+    resp = _with_retry(
+        "Start export",
+        lambda: _json_request("POST", export_url, headers, body),
+    )
     progress_id = resp["result"]["progressId"]
     print(f"  Export started: progressId={progress_id}")
 
@@ -228,7 +292,10 @@ def qualtrics_export_csv(
     file_id = None
     for attempt in range(120):  # max 10 minutes
         time.sleep(5)
-        resp = _json_request("GET", poll_url, headers)
+        resp = _with_retry(
+            "Poll export",
+            lambda: _json_request("GET", poll_url, headers),
+        )
         pct = resp["result"].get("percentComplete", 0)
         print(f"  Progress: {pct}%", end="\r")
         if pct >= 100:
@@ -242,7 +309,10 @@ def qualtrics_export_csv(
 
     # Step 3: Download ZIP and extract CSV
     download_url = f"{export_url}/{file_id}/file"
-    zip_bytes = _http("GET", download_url, headers, timeout=120)
+    zip_bytes = _with_retry(
+        "Download export",
+        lambda: _http("GET", download_url, headers, timeout=120),
+    )
 
     with zipfile.ZipFile(io.BytesIO(zip_bytes)) as zf:
         csv_names = [n for n in zf.namelist() if n.endswith(".csv")]
