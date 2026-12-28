@@ -29,7 +29,7 @@
   "dependencies": {
     "@google-analytics/data": "^7.4.0",
     "exceljs": "^4.4.0",
-    "framer-motion": "^14.9.1",
+    "framer-motion": "^15.0.3",
     "googleapis": "^189.0.0",
     "lightningcss": "^1.33.0",
     "lucide-react": "^1.91.0",
