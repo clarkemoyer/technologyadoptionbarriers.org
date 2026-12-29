@@ -975,6 +975,17 @@ jobs:
             echo "::warning::classify_replies_for_action.py not present on main; skipping recommendations step (likely mid-rollout of PR #2638)"
             exit 0
           fi
+          # Both inputs are artifacts from earlier phases. If Phase 2 or 3f
+          # failed or was skipped they do not exist, so skip instead of
+          # letting the script exit 2.
+          missing=()
+          [ -f "$DISPOSITION_CSV" ] || missing+=("disposition.csv (Phase 2)")
+          [ -f "$INBOUND_CSV" ] || missing+=("participant_messages.csv (Phase 3f)")
+          if [ "${#missing[@]}" -gt 0 ]; then
+            printf -v missing_list '%s, ' "${missing[@]}"
+            echo "::warning::Skipping reply classification; missing upstream input: ${missing_list%, }"
+            exit 0
+          fi
           python3 scripts/analysis/classify_replies_for_action.py
         env:
           INBOUND_CSV: ${{ runner.temp }}/artifacts/prolific-messages-inbound-csv/participant_messages.csv
