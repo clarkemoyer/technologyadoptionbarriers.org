@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-29T09:06:01.244Z",
-  "dashboardSyncedAt": "2026-12-29T09:06:01.244Z",
+  "generatedAt": "2026-12-30T09:06:12.148Z",
+  "dashboardSyncedAt": "2026-12-30T09:06:12.148Z",
   "dateRange": {
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-29"
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-30"
   },
   "overview": {
-    "organicSessions": 121302,
-    "organicSessionsChange": -223,
-    "totalImpressions": 28839,
-    "totalImpressionsChange": -447,
-    "totalClicks": 718,
-    "totalClicksChange": -8,
-    "averageCTR": 2.49,
+    "organicSessions": 124318,
+    "organicSessionsChange": 3016,
+    "totalImpressions": 27932,
+    "totalImpressionsChange": -907,
+    "totalClicks": 697,
+    "totalClicksChange": -21,
+    "averageCTR": 2.5,
     "averageCTRUnit": "percent",
     "averageCTRChange": 0.01,
     "averageCTRChangeUnit": "percentagePoints",
-    "averagePosition": 8.2,
-    "averagePositionChange": 0,
+    "averagePosition": 8.1,
+    "averagePositionChange": -0.1,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
     "indexedPages": 47,
@@ -31,27 +31,27 @@
       "position": 3.9,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 22,
-      "impressions": 957,
-      "ctr": 2.3
+      "clicks": 20,
+      "impressions": 930,
+      "ctr": 2.2
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990)",
       "position": 1.3,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 14,
-      "impressions": 33,
-      "ctr": 42.4
+      "clicks": 13,
+      "impressions": 31,
+      "ctr": 41.9
     },
     {
       "keyword": "tornatzky and fleischer (1990)",
-      "position": 2.8,
+      "position": 2.7,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 12,
-      "impressions": 64,
-      "ctr": 18.8
+      "clicks": 11,
+      "impressions": 63,
+      "ctr": 17.5
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
@@ -59,8 +59,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 8,
-      "impressions": 50,
-      "ctr": 16
+      "impressions": 47,
+      "ctr": 17
     },
     {
       "keyword": "technology organization environment framework",
@@ -68,44 +68,26 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 76,
-      "ctr": 7.9
-    },
-    {
-      "keyword": "toe framework tornatzky and fleischer 1990",
-      "position": 1.9,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 5,
-      "impressions": 14,
-      "ctr": 35.7
+      "impressions": 72,
+      "ctr": 8.3
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990 pdf",
       "position": 2.2,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 5,
-      "impressions": 23,
-      "ctr": 21.7
+      "clicks": 6,
+      "impressions": 25,
+      "ctr": 24
     },
     {
-      "keyword": "tam 2",
-      "position": 4.9,
+      "keyword": "toe framework tornatzky and fleischer 1990",
+      "position": 2,
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
-      "impressions": 82,
-      "ctr": 4.9
-    },
-    {
-      "keyword": "technology–organization–environment (toe) framework",
-      "position": 2.1,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 4,
-      "impressions": 47,
-      "ctr": 8.5
+      "impressions": 13,
+      "ctr": 30.8
     },
     {
       "keyword": "tornatzky, l. g., & fleischer, m. (1990). the processes of technological innovation. lexington books.",
@@ -113,8 +95,26 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
-      "impressions": 69,
-      "ctr": 5.8
+      "impressions": 66,
+      "ctr": 6.1
+    },
+    {
+      "keyword": "an updated and streamlined technology readiness index: tri 2.0",
+      "position": 7.1,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 3,
+      "impressions": 41,
+      "ctr": 7.3
+    },
+    {
+      "keyword": "fishbein & ajzen, 1975",
+      "position": 5.6,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 3,
+      "impressions": 22,
+      "ctr": 13.6
     }
   ],
   "topPages": [
