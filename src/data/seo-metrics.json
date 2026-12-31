@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-30T09:06:12.148Z",
-  "dashboardSyncedAt": "2026-12-30T09:06:12.148Z",
+  "generatedAt": "2026-12-31T09:05:57.298Z",
+  "dashboardSyncedAt": "2026-12-31T09:05:57.298Z",
   "dateRange": {
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-30"
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31"
   },
   "overview": {
-    "organicSessions": 124318,
-    "organicSessionsChange": 3016,
-    "totalImpressions": 27932,
-    "totalImpressionsChange": -907,
-    "totalClicks": 697,
-    "totalClicksChange": -21,
-    "averageCTR": 2.5,
+    "organicSessions": 122791,
+    "organicSessionsChange": -1527,
+    "totalImpressions": 27148,
+    "totalImpressionsChange": -784,
+    "totalClicks": 681,
+    "totalClicksChange": -16,
+    "averageCTR": 2.51,
     "averageCTRUnit": "percent",
     "averageCTRChange": 0.01,
     "averageCTRChangeUnit": "percentagePoints",
     "averagePosition": 8.1,
-    "averagePositionChange": -0.1,
+    "averagePositionChange": 0,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
     "indexedPages": 47,
@@ -28,12 +28,12 @@
   "topKeywords": [
     {
       "keyword": "toe framework",
-      "position": 3.9,
+      "position": 3.8,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 20,
-      "impressions": 930,
-      "ctr": 2.2
+      "clicks": 19,
+      "impressions": 901,
+      "ctr": 2.1
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990)",
@@ -46,12 +46,12 @@
     },
     {
       "keyword": "tornatzky and fleischer (1990)",
-      "position": 2.7,
+      "position": 2.5,
       "previousPosition": null,
       "volume": 0,
       "clicks": 11,
-      "impressions": 63,
-      "ctr": 17.5
+      "impressions": 59,
+      "ctr": 18.6
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
@@ -59,62 +59,62 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 8,
-      "impressions": 47,
-      "ctr": 17
+      "impressions": 45,
+      "ctr": 17.8
     },
     {
       "keyword": "technology organization environment framework",
-      "position": 3.1,
+      "position": 3.2,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 72,
-      "ctr": 8.3
+      "impressions": 74,
+      "ctr": 8.1
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990 pdf",
-      "position": 2.2,
+      "position": 2.3,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 25,
-      "ctr": 24
-    },
-    {
-      "keyword": "toe framework tornatzky and fleischer 1990",
-      "position": 2,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 4,
-      "impressions": 13,
-      "ctr": 30.8
-    },
-    {
-      "keyword": "tornatzky, l. g., & fleischer, m. (1990). the processes of technological innovation. lexington books.",
-      "position": 3.8,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 4,
-      "impressions": 66,
-      "ctr": 6.1
+      "impressions": 24,
+      "ctr": 25
     },
     {
       "keyword": "an updated and streamlined technology readiness index: tri 2.0",
-      "position": 7.1,
+      "position": 7.2,
       "previousPosition": null,
       "volume": 0,
       "clicks": 3,
-      "impressions": 41,
-      "ctr": 7.3
+      "impressions": 42,
+      "ctr": 7.1
     },
     {
       "keyword": "fishbein & ajzen, 1975",
-      "position": 5.6,
+      "position": 5.7,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 3,
+      "impressions": 23,
+      "ctr": 13
+    },
+    {
+      "keyword": "goodhue & thompson (1995)",
+      "position": 7.1,
       "previousPosition": null,
       "volume": 0,
       "clicks": 3,
       "impressions": 22,
       "ctr": 13.6
+    },
+    {
+      "keyword": "technology–organization–environment (toe) framework",
+      "position": 2.3,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 3,
+      "impressions": 40,
+      "ctr": 7.5
     }
   ],
   "topPages": [
