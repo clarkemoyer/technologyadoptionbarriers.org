@@ -1,0 +1,3 @@
+# Shared Zotero toolkit (scripts/zotero). Pinned to match CLAUDE.md and the
+# existing validate-bibliography-zotero workflow.
+pyzotero==1.11.0

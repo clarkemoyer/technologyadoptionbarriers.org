@@ -1,0 +1,52 @@
+name: Zotero - Duplicate Report
+
+# Read-only: scans the library for duplicate items (same DOI, or near-identical
+# title in the same year) and uploads a JSON report. It never edits Zotero;
+# the CLI refuses --apply when CI is set. Merge duplicates in Zotero desktop.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    environment: zotero-prod
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install Zotero toolkit dependencies
+        run: python -m pip install -r scripts/zotero/requirements.txt
+
+      - name: Build duplicate report
+        env:
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+          ZOTERO_USER_ID: ${{ vars.ZOTERO_USER_ID }}
+          ZOTERO_BASE_URL: ${{ vars.ZOTERO_BASE_URL }}
+        run: |
+          python -m scripts.zotero dedup --output zotero-dedup-report.json
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          r = json.load(open("zotero-dedup-report.json"))
+          print("## Zotero duplicate report\n")
+          print(f"- Items scanned: {r['itemsScanned']}")
+          print(f"- Duplicate groups: {r['duplicateGroups']}")
+          print(f"- Extra copies: {r['duplicateItems']}")
+          print("\nFull list in the `zotero-dedup-report` artifact.")
+          PY
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: zotero-dedup-report
+          path: zotero-dedup-report.json
+          retention-days: 30

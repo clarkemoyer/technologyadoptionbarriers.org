@@ -1,0 +1,87 @@
+name: Zotero - Bibliography Sync
+
+# Regenerates src/data/bibliography.json from the "Website Citations" Zotero
+# collection (APA 7 strings from Zotero's own CSL engine) and opens a data PR
+# through the format-and-pr action when anything changed. The output has no
+# timestamps, so an unchanged library produces no PR.
+
+on:
+  schedule:
+    # Weekly, Monday 11:17 UTC (after the 10:30 daily pipeline).
+    - cron: '17 11 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  generate:
+    name: Generate bibliography.json
+    runs-on: ubuntu-latest
+    environment: zotero-prod
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install Zotero toolkit dependencies
+        run: python -m pip install -r scripts/zotero/requirements.txt
+
+      - name: Build bibliography from Zotero
+        env:
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+          ZOTERO_USER_ID: ${{ vars.ZOTERO_USER_ID }}
+          ZOTERO_BASE_URL: ${{ vars.ZOTERO_BASE_URL }}
+        run: |
+          python -m scripts.zotero bibliography --output "${{ runner.temp }}/bibliography.json"
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          doc = json.load(open(os.path.join(os.environ["RUNNER_TEMP"], "bibliography.json")))
+          fallback = sum(1 for i in doc["items"] if i["apaSource"] == "fallback")
+          print("## Zotero bibliography sync\n")
+          print(f"- Items: {doc['itemCount']}")
+          print(f"- Collections: {len(doc['collections'])}")
+          print(f"- Items using local APA fallback: {fallback}")
+          PY
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: zotero-bibliography
+          path: ${{ runner.temp }}/bibliography.json
+          retention-days: 7
+
+  commit:
+    name: Open data PR
+    needs: generate
+    runs-on: ubuntu-latest
+    environment: copilot
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: zotero-bibliography
+          path: src/data
+
+      - uses: ./.github/actions/format-and-pr
+        with:
+          token: ${{ secrets.COPILOT_MCP_GITHUB_PERSONAL_ACCESS_TOKEN }}
+          files: src/data/bibliography.json
+          commit-message: 'chore: sync bibliography from Zotero'
+          pr-title: 'Sync bibliography from Zotero'
+          pr-body: |
+            Automated weekly sync of `src/data/bibliography.json` from the
+            "Website Citations" Zotero collection (`zotero-bibliography-sync.yml`).
+
+            APA 7 strings come from Zotero's CSL engine. No participant data.
+          branch: chore/zotero-bibliography-sync

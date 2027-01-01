@@ -732,6 +732,8 @@ const response = await gaClient.runReport({
 
 #### Zotero Web API v3
 
+**Shared toolkit**: all Zotero jobs (collections, bibliography validation, `bibliography.json` sync, duplicate report) live in `scripts/zotero/`. Use `python -m scripts.zotero <command>` and see `scripts/zotero/README.md`; don't add new standalone Zotero scripts or inline Python in workflows.
+
 **Reference library management - vetted sources of truth for the CRP:**
 
 - **Base URL**: `https://api.zotero.org`

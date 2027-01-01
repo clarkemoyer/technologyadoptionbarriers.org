@@ -1,0 +1,48 @@
+name: Zotero Toolkit Tests
+
+# Unit tests for scripts/zotero with a fake client. No secrets, no network.
+
+on:
+  pull_request:
+    branches: ['main']
+    paths:
+      - 'scripts/zotero/**'
+      - 'scripts/validate-bibliography-references.py'
+      - '.github/workflows/zotero-*.yml'
+      - '.github/workflows/validate-bibliography-zotero.yml'
+  push:
+    branches: ['main']
+    paths:
+      - 'scripts/zotero/**'
+      - 'scripts/validate-bibliography-references.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: python -m pip install -r scripts/zotero/requirements.txt pytest
+
+      - name: Run tests
+        run: python -m pytest scripts/zotero/tests -q
+
+      - name: Bibliography reference extraction (dry run)
+        run: python scripts/validate-bibliography-references.py --dry-run > /dev/null
