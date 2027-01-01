@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-31T09:05:57.298Z",
-  "dashboardSyncedAt": "2026-12-31T09:05:57.298Z",
+  "generatedAt": "2027-01-01T09:06:18.928Z",
+  "dashboardSyncedAt": "2027-01-01T09:06:18.928Z",
   "dateRange": {
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-31"
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-01"
   },
   "overview": {
-    "organicSessions": 122791,
-    "organicSessionsChange": -1527,
-    "totalImpressions": 27148,
-    "totalImpressionsChange": -784,
-    "totalClicks": 681,
-    "totalClicksChange": -16,
-    "averageCTR": 2.51,
+    "organicSessions": 120499,
+    "organicSessionsChange": -2292,
+    "totalImpressions": 26488,
+    "totalImpressionsChange": -660,
+    "totalClicks": 688,
+    "totalClicksChange": 7,
+    "averageCTR": 2.6,
     "averageCTRUnit": "percent",
-    "averageCTRChange": 0.01,
+    "averageCTRChange": 0.09,
     "averageCTRChangeUnit": "percentagePoints",
-    "averagePosition": 8.1,
-    "averagePositionChange": 0,
+    "averagePosition": 8,
+    "averagePositionChange": -0.1,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
     "indexedPages": 47,
@@ -32,7 +32,7 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 19,
-      "impressions": 901,
+      "impressions": 889,
       "ctr": 2.1
     },
     {
@@ -41,8 +41,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 13,
-      "impressions": 31,
-      "ctr": 41.9
+      "impressions": 32,
+      "ctr": 40.6
     },
     {
       "keyword": "tornatzky and fleischer (1990)",
@@ -50,17 +50,17 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 11,
-      "impressions": 59,
-      "ctr": 18.6
+      "impressions": 60,
+      "ctr": 18.3
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
       "position": 2.2,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 8,
-      "impressions": 45,
-      "ctr": 17.8
+      "clicks": 9,
+      "impressions": 46,
+      "ctr": 19.6
     },
     {
       "keyword": "technology organization environment framework",
@@ -68,53 +68,53 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 74,
-      "ctr": 8.1
+      "impressions": 73,
+      "ctr": 8.2
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990 pdf",
-      "position": 2.3,
+      "position": 2.2,
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 24,
-      "ctr": 25
-    },
-    {
-      "keyword": "an updated and streamlined technology readiness index: tri 2.0",
-      "position": 7.2,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 3,
-      "impressions": 42,
-      "ctr": 7.1
+      "impressions": 25,
+      "ctr": 24
     },
     {
       "keyword": "fishbein & ajzen, 1975",
-      "position": 5.7,
+      "position": 5.8,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 4,
+      "impressions": 24,
+      "ctr": 16.7
+    },
+    {
+      "keyword": "toe framework tornatzky and fleischer 1990",
+      "position": 1.9,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 4,
+      "impressions": 12,
+      "ctr": 33.3
+    },
+    {
+      "keyword": "fishbein and ajzen 1975",
+      "position": 6.5,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 3,
+      "impressions": 28,
+      "ctr": 10.7
+    },
+    {
+      "keyword": "goodhue & thompson (1995)",
+      "position": 6.9,
       "previousPosition": null,
       "volume": 0,
       "clicks": 3,
       "impressions": 23,
       "ctr": 13
-    },
-    {
-      "keyword": "goodhue & thompson (1995)",
-      "position": 7.1,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 3,
-      "impressions": 22,
-      "ctr": 13.6
-    },
-    {
-      "keyword": "technology–organization–environment (toe) framework",
-      "position": 2.3,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 3,
-      "impressions": 40,
-      "ctr": 7.5
     }
   ],
   "topPages": [
