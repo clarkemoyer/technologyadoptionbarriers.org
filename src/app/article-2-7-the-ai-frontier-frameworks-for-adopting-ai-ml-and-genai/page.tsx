@@ -10,6 +10,7 @@ import {
 } from '@/lib/articleStyles'
 import SeriesNavigation from '@/components/series-navigation'
 import ArticleTOC from '@/components/article-toc'
+import Citation from '@/components/ui/citation'
 
 export const metadata: Metadata = {
   title: 'Article 2.7: The AI Frontier - Frameworks for Adopting AI, ML, and GenAI',
@@ -407,20 +408,24 @@ const Article27Page = () => {
             <li>
               Amazon Web Services. (2024). AWS Cloud Adoption Framework for Artificial Intelligence,
               Machine Learning, and Generative AI. AWS Whitepaper, November 2024.
+              <Citation url="https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/aws-caf-for-ai.html" />
             </li>
             <li>
               NIST. (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). National
               Institute of Standards and Technology.
+              <Citation doi="10.6028/NIST.AI.100-1" />
             </li>
             <li>
               Microsoft. (2025). Microsoft AI adoption - Cloud Adoption Framework. Microsoft Learn
               and AI Adoption Guidance.
+              <Citation url="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/ai" />
             </li>
             <li>Rogers, E. M. (1962). Diffusion of Innovations. Free Press.</li>
             <li>
               Venkatesh, V., Morris, M. G., Davis, G. B., &amp; Davis, F. D. (2003). User acceptance
               of information technology: Toward a unified view. <em>MIS Quarterly</em>, 27(3),
               425-478.
+              <Citation doi="10.2307/30036540" />
             </li>
           </ol>
         </section>

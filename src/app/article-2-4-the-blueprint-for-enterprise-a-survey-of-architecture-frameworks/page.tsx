@@ -10,6 +10,7 @@ import {
 } from '@/lib/articleStyles'
 import SeriesNavigation from '@/components/series-navigation'
 import ArticleTOC from '@/components/article-toc'
+import Citation from '@/components/ui/citation'
 
 export const metadata: Metadata = {
   title: 'Article 2.4: The Blueprint for Enterprise - A Survey of Architecture Frameworks',
@@ -322,7 +323,10 @@ const Article24Page = () => {
               Management (TAFIM) Version 3.0. Volume 2: Technical Reference Model. Defense
               Information Systems Agency.
             </li>
-            <li>The Open Group. (2018). The TOGAF Standard, Version 9.2. Van Haren Publishing.</li>
+            <li>
+              The Open Group. (2018). The TOGAF Standard, Version 9.2. Van Haren Publishing.
+              <Citation url="https://www.opengroup.org/togaf" />
+            </li>
             <li>
               U.S. Department of Defense. (2003). Department of Defense Architecture Framework
               (DoDAF) Version 1.0. Office of the Deputy Secretary of Defense.
@@ -330,10 +334,12 @@ const Article24Page = () => {
             <li>
               Object Management Group. (2017). Unified Architecture Framework (UAF) Specification.
               OMG.
+              <Citation url="https://www.omg.org/spec/UAF/" />
             </li>
             <li>
               Zachman, J. A. (1987). A framework for information systems architecture. IBM Systems
               Journal, 26(3), 276-292.
+              <Citation doi="10.1147/sj.263.0276" />
             </li>
           </ol>
         </section>

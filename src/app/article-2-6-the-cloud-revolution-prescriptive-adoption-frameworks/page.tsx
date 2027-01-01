@@ -10,6 +10,7 @@ import {
 } from '@/lib/articleStyles'
 import SeriesNavigation from '@/components/series-navigation'
 import ArticleTOC from '@/components/article-toc'
+import Citation from '@/components/ui/citation'
 
 export const metadata: Metadata = {
   title: 'Article 2.6: The Cloud Revolution - Prescriptive Adoption Frameworks',
@@ -358,14 +359,17 @@ const Article26Page = () => {
             <li>
               Amazon Web Services. (2009/2024). AWS Cloud Adoption Framework. AWS Whitepaper and
               Framework Documentation.
+              <Citation url="https://aws.amazon.com/cloud-adoption-framework/" />
             </li>
             <li>
               Amazon Web Services. (2024). Accelerating your return on cloud investment by adopting
               a strategic transformation and change methodology. AWS Prescriptive Guidance.
+              <Citation url="https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-enterprise-transformation/introduction.html" />
             </li>
             <li>
               Microsoft. (2025). Microsoft Cloud Adoption Framework for Azure. Microsoft Learn
               Documentation.
+              <Citation url="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/overview" />
             </li>
           </ol>
         </section>
