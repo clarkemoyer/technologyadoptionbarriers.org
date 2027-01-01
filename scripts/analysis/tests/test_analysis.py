@@ -1314,6 +1314,34 @@ class TestExtendedOutputBlocks:
         assert isinstance(ts, str)
         assert ts.endswith("Z")
 
+    def test_sensitivity_to_json_item_descriptives_per_sample(self):
+        """Each sample in sample_details carries aggregate item descriptives
+        (mean/SD/N per item), and the primary sample's block matches the
+        top-level item_descriptives exactly."""
+        from tabs_v2_unified_data_analysis import sensitivity_to_json
+
+        idx, rows = self._build_synthetic_data()
+        cuts = [("Conservative Clean", rows[:2]), ("Prolific Accepted", rows)]
+        result = sensitivity_to_json(cuts, idx)
+
+        details = result["sample_details"]
+        for key in ("conservative_clean", "prolific_accepted"):
+            block = details[key]["item_descriptives"]
+            assert set(block) == {"barriers", "readiness", "maturity"}
+            assert len(block["barriers"]) == 18
+            assert len(block["readiness"]) == 17
+            assert len(block["maturity"]) == 8
+            for construct in block.values():
+                for item in construct:
+                    # Aggregate-only schema: no per-respondent fields.
+                    assert set(item) == {"item", "text", "mean", "sd", "n"}
+
+        assert details["prolific_accepted"]["item_descriptives"] == result["item_descriptives"]
+        cons_b = details["conservative_clean"]["item_descriptives"]["barriers"]
+        prim_b = details["prolific_accepted"]["item_descriptives"]["barriers"]
+        assert all(c["n"] <= p["n"] for c, p in zip(cons_b, prim_b))
+        assert max(c["n"] for c in cons_b) <= 2
+
     def test_sensitivity_to_json_raises_when_cuts_empty(self):
         """FAIL-FAST: calling sensitivity_to_json() with zero cuts must
         raise RuntimeError. It must NOT return a timestamp-only result
