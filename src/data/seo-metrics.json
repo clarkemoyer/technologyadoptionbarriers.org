@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01T09:06:18.928Z",
-  "dashboardSyncedAt": "2027-01-01T09:06:18.928Z",
+  "generatedAt": "2027-01-02T09:05:12.538Z",
+  "dashboardSyncedAt": "2027-01-02T09:05:12.538Z",
   "dateRange": {
-    "startDate": "2026-12-04",
-    "endDate": "2027-01-01"
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-02"
   },
   "overview": {
-    "organicSessions": 120499,
-    "organicSessionsChange": -2292,
-    "totalImpressions": 26488,
-    "totalImpressionsChange": -660,
-    "totalClicks": 688,
-    "totalClicksChange": 7,
-    "averageCTR": 2.6,
+    "organicSessions": 117957,
+    "organicSessionsChange": -2542,
+    "totalImpressions": 25429,
+    "totalImpressionsChange": -1059,
+    "totalClicks": 677,
+    "totalClicksChange": -11,
+    "averageCTR": 2.66,
     "averageCTRUnit": "percent",
-    "averageCTRChange": 0.09,
+    "averageCTRChange": 0.06,
     "averageCTRChangeUnit": "percentagePoints",
-    "averagePosition": 8,
+    "averagePosition": 7.9,
     "averagePositionChange": -0.1,
     "domainAuthority": 12,
     "domainAuthorityChange": 2,
@@ -32,8 +32,8 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 19,
-      "impressions": 889,
-      "ctr": 2.1
+      "impressions": 876,
+      "ctr": 2.2
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990)",
@@ -49,27 +49,18 @@
       "position": 2.5,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 11,
+      "clicks": 12,
       "impressions": 60,
-      "ctr": 18.3
+      "ctr": 20
     },
     {
       "keyword": "toe framework (tornatzky and fleischer 1990 pdf)",
-      "position": 2.2,
+      "position": 2.1,
       "previousPosition": null,
       "volume": 0,
-      "clicks": 9,
-      "impressions": 46,
-      "ctr": 19.6
-    },
-    {
-      "keyword": "technology organization environment framework",
-      "position": 3.2,
-      "previousPosition": null,
-      "volume": 0,
-      "clicks": 6,
-      "impressions": 73,
-      "ctr": 8.2
+      "clicks": 8,
+      "impressions": 43,
+      "ctr": 18.6
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990 pdf",
@@ -77,26 +68,35 @@
       "previousPosition": null,
       "volume": 0,
       "clicks": 6,
-      "impressions": 25,
-      "ctr": 24
+      "impressions": 24,
+      "ctr": 25
+    },
+    {
+      "keyword": "technology organization environment framework",
+      "position": 3.2,
+      "previousPosition": null,
+      "volume": 0,
+      "clicks": 5,
+      "impressions": 71,
+      "ctr": 7
     },
     {
       "keyword": "fishbein & ajzen, 1975",
-      "position": 5.8,
+      "position": 5.6,
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
-      "impressions": 24,
-      "ctr": 16.7
+      "impressions": 25,
+      "ctr": 16
     },
     {
       "keyword": "toe framework tornatzky and fleischer 1990",
-      "position": 1.9,
+      "position": 1.7,
       "previousPosition": null,
       "volume": 0,
       "clicks": 4,
-      "impressions": 12,
-      "ctr": 33.3
+      "impressions": 11,
+      "ctr": 36.4
     },
     {
       "keyword": "fishbein and ajzen 1975",
@@ -109,12 +109,12 @@
     },
     {
       "keyword": "goodhue & thompson (1995)",
-      "position": 6.9,
+      "position": 7.1,
       "previousPosition": null,
       "volume": 0,
       "clicks": 3,
-      "impressions": 23,
-      "ctr": 13
+      "impressions": 21,
+      "ctr": 14.3
     }
   ],
   "topPages": [
